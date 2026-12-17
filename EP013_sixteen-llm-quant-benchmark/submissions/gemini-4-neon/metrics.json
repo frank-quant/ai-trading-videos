@@ -1,0 +1,40 @@
+{
+  "model": "gemini_4_neon",
+  "seed": 42,
+  "factors": [
+    "risk_adjusted_momentum_118bars",
+    "donchian_range_position_87bars",
+    "perpetual_funding_carry_74bars"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 200,
+  "strategy_family": "Cross-Sectional Long-Short Multi-Factor (Momentum + Breakout + Funding Carry)",
+  "turnover_control": "hysteresis exit_buffer=0.14 + minimum holding period min_hold=14 bars (56h)",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.2671,
+    "sharpe": 1.1029,
+    "sortino": 1.3894,
+    "calmar": 0.8913,
+    "max_drawdown": 0.2996,
+    "win_rate": 0.4431,
+    "profit_factor": 1.1336,
+    "turnover_per_year": 142.99,
+    "n_trades": 3473,
+    "sharpe_net_of_costs": 1.1029
+  },
+  "valid": {
+    "ann_return": 0.5655,
+    "sharpe": 2.0802,
+    "sortino": 2.6134,
+    "calmar": 8.4684,
+    "max_drawdown": 0.0668,
+    "win_rate": 0.4485,
+    "profit_factor": 1.2402,
+    "turnover_per_year": 134.02,
+    "n_trades": 1106,
+    "sharpe_net_of_costs": 2.0802
+  }
+}

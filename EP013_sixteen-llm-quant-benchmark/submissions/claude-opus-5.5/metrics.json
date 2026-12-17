@@ -1,0 +1,42 @@
+{
+  "model": "anthropic/claude-opus-5-5",
+  "seed": 42,
+  "strategy_class": "ResidualMomentumLS",
+  "factors": [
+    "residual_momentum: 17天累计残差对数收益（残差=币种收益-beta*20币等权市场收益，beta用86天滚动窗口估计）",
+    "risk_adjusted: 残差动量除以同窗口残差波动（risk_adj=true，即残差动量的信息比率）",
+    "cross_sectional_rank: 20币横截面百分位排名，前6做多/后4做空"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 300,
+  "strategy_family": "横截面残差（特质）动量多空，1x逐仓，近似市场中性",
+  "turnover_control": "滞后带exit_buffer=0.02 + 最短持仓min_hold=42根4h(7天)；4h周期；平均持仓约9.6天",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "_calc_note": "train/valid 分别为 run_freqtrade.py backtest --period train / --period valid 的独立回测（逐笔结果见 run.md 所列 zip）。sharpe 按 EP004ValidLoss 口径：按平仓日归集 profit_abs / 初始资金10000，无交易日补0，sqrt(365) 年化，区间 train=[2021-01-01,2024-07-01]，valid=[2024-07-01,2025-06-30]。profit_abs 已扣除手续费和资金费，因此 sharpe 与 sharpe_net_of_costs 相同（扣费前夏普：train 0.657，valid 2.296）。ann_return=(1+区间已实现总收益/初始资金)^(365/天数)-1；max_drawdown 基于按初始资金计的已实现日收益累加净值；calmar=ann_return/|max_drawdown|；sortino 用日收益下行半方差；turnover_per_year=(Σ开仓+平仓名义金额)/初始资金/年数；win_rate、profit_factor 按逐笔 profit_abs。联合回测(--period combined)按平仓日拆分：train 夏普 0.5009（与独立回测一致），valid 夏普 2.1305，EP004 loss=-2.1305。",
+  "train": {
+    "ann_return": 0.0922,
+    "sharpe": 0.5009,
+    "sortino": 0.7107,
+    "calmar": 0.333,
+    "max_drawdown": -0.2767,
+    "win_rate": 0.4693,
+    "profit_factor": 1.0781,
+    "turnover_per_year": 53.54,
+    "n_trades": 1924,
+    "sharpe_net_of_costs": 0.5009
+  },
+  "valid": {
+    "ann_return": 0.7147,
+    "sharpe": 2.1565,
+    "sortino": 6.1553,
+    "calmar": 7.9529,
+    "max_drawdown": -0.0899,
+    "win_rate": 0.5032,
+    "profit_factor": 1.4415,
+    "turnover_per_year": 77.92,
+    "n_trades": 632,
+    "sharpe_net_of_costs": 2.1565
+  }
+}

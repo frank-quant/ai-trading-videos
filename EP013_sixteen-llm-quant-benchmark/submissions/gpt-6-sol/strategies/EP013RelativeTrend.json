@@ -1,0 +1,30 @@
+{
+  "strategy_name": "EP013RelativeTrend",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.25
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "exit_buffer": 0.19,
+      "min_hold": 36,
+      "n_long": 6,
+      "n_short": 3,
+      "reversal_weight": 0.5,
+      "trend_bars": 83
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-11-30 15:11:04.777524+00:00"
+}

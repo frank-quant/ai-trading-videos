@@ -1,0 +1,1122 @@
+{
+  "model": "gpt_6_2_astra",
+  "n_epochs": 78,
+  "trials": [
+    {
+      "epoch": 1,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": -0.4652,
+      "valid_sharpe": 0.7353,
+      "loss": -0.7352560214328425,
+      "round": "round1",
+      "source_epoch": 1,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 2,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": -0.4155,
+      "valid_sharpe": 0.1938,
+      "loss": -0.19378269732350878,
+      "round": "round1",
+      "source_epoch": 2,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 3,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 0.4881,
+      "valid_sharpe": 0.7028,
+      "loss": -0.702817424285178,
+      "round": "round1",
+      "source_epoch": 3,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 4,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": -0.4652,
+      "valid_sharpe": 0.7353,
+      "loss": -0.7352560214328425,
+      "round": "round1",
+      "source_epoch": 4,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 5,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 0.4881,
+      "valid_sharpe": 0.7028,
+      "loss": -0.702817424285178,
+      "round": "round1",
+      "source_epoch": 5,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 6,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 0.5375,
+      "valid_sharpe": 0.3201,
+      "loss": -0.2114158879715145,
+      "round": "round1",
+      "source_epoch": 6,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 7,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "width": 5
+      },
+      "train_sharpe": 0.4623,
+      "valid_sharpe": 0.6754,
+      "loss": -0.6754038630209048,
+      "round": "round1",
+      "source_epoch": 7,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 8,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.0572,
+      "valid_sharpe": 1.2526,
+      "loss": -1.2526021963044456,
+      "round": "round1",
+      "source_epoch": 8,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 9,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": -0.1623,
+      "valid_sharpe": 0.833,
+      "loss": -0.8330391339481343,
+      "round": "round1",
+      "source_epoch": 9,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 10,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 0.5375,
+      "valid_sharpe": 0.3201,
+      "loss": -0.2114158879715145,
+      "round": "round1",
+      "source_epoch": 10,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 11,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.0572,
+      "valid_sharpe": 1.2526,
+      "loss": -1.2526021963044456,
+      "round": "round1",
+      "source_epoch": 11,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 12,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "width": 5
+      },
+      "train_sharpe": 0.3017,
+      "valid_sharpe": 0.8278,
+      "loss": -0.8278080822840429,
+      "round": "round1",
+      "source_epoch": 12,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 13,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": -0.0169,
+      "valid_sharpe": 1.1732,
+      "loss": -1.1731545116572306,
+      "round": "round1",
+      "source_epoch": 13,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 14,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": -0.1623,
+      "valid_sharpe": 0.833,
+      "loss": -0.8330391339481343,
+      "round": "round1",
+      "source_epoch": 14,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 15,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": -0.3684,
+      "valid_sharpe": 0.0711,
+      "loss": -0.07113919556221357,
+      "round": "round1",
+      "source_epoch": 15,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 16,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": -0.0169,
+      "valid_sharpe": 1.1732,
+      "loss": -1.1731545116572306,
+      "round": "round1",
+      "source_epoch": 16,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 17,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.25,
+        "width": 3
+      },
+      "train_sharpe": -0.0236,
+      "valid_sharpe": 0.4927,
+      "loss": -0.4926969334772964,
+      "round": "round1",
+      "source_epoch": 17,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 18,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": -0.0104,
+      "valid_sharpe": 0.772,
+      "loss": -0.772026816216169,
+      "round": "round1",
+      "source_epoch": 18,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 19,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": -0.4579,
+      "valid_sharpe": -0.3404,
+      "loss": 0.3403753567685621,
+      "round": "round1",
+      "source_epoch": 19,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 20,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 0.7256,
+      "valid_sharpe": 0.9763,
+      "loss": -0.9763409045554822,
+      "round": "round1",
+      "source_epoch": 20,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 21,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.75,
+        "width": 3
+      },
+      "train_sharpe": 0.4127,
+      "valid_sharpe": 0.7991,
+      "loss": -0.7991368519333851,
+      "round": "round1",
+      "source_epoch": 21,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 22,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": -0.1101,
+      "valid_sharpe": 0.5616,
+      "loss": -0.5615669258221035,
+      "round": "round1",
+      "source_epoch": 22,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 23,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.0175,
+      "valid_sharpe": 1.162,
+      "loss": -1.1619793407210817,
+      "round": "round1",
+      "source_epoch": 23,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 24,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": -0.1191,
+      "valid_sharpe": 0.5851,
+      "loss": -0.5851230006519783,
+      "round": "round1",
+      "source_epoch": 24,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 25,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.25,
+        "width": 3
+      },
+      "train_sharpe": -0.1948,
+      "valid_sharpe": 0.1927,
+      "loss": -0.19270066711828548,
+      "round": "round1",
+      "source_epoch": 25,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 26,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.75,
+        "width": 3
+      },
+      "train_sharpe": 0.4127,
+      "valid_sharpe": 0.7991,
+      "loss": -0.7991368519333851,
+      "round": "round1",
+      "source_epoch": 26,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 27,
+      "params": {
+        "buffer": 2,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": -0.5191,
+      "valid_sharpe": 0.4971,
+      "loss": -0.49707989755483983,
+      "round": "round1",
+      "source_epoch": 27,
+      "source": "hyperopt_results/round1/strategy_CarryPullback_2026-11-30_15-20-38.fthypt"
+    },
+    {
+      "epoch": 28,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": 0.4682,
+      "valid_sharpe": 0.4679,
+      "loss": -0.46773935905805375,
+      "round": "round2",
+      "source_epoch": 1,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 29,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": 0.1216,
+      "valid_sharpe": 0.013,
+      "loss": 0.04125471593484702,
+      "round": "round2",
+      "source_epoch": 2,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 30,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 1.1995,
+      "valid_sharpe": 0.6603,
+      "loss": -0.39066296927643834,
+      "round": "round2",
+      "source_epoch": 3,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 31,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": 0.4682,
+      "valid_sharpe": 0.4679,
+      "loss": -0.46773935905805375,
+      "round": "round2",
+      "source_epoch": 4,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 32,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 1.1995,
+      "valid_sharpe": 0.6603,
+      "loss": -0.39066296927643834,
+      "round": "round2",
+      "source_epoch": 5,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 33,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 1.4758,
+      "valid_sharpe": 1.0725,
+      "loss": -0.8709278619041837,
+      "round": "round2",
+      "source_epoch": 6,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 34,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.75,
+        "width": 5
+      },
+      "train_sharpe": 1.2395,
+      "valid_sharpe": 0.2316,
+      "loss": 0.2723309749053069,
+      "round": "round2",
+      "source_epoch": 7,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 35,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.4835,
+      "valid_sharpe": 0.8541,
+      "loss": -0.8540576930610733,
+      "round": "round2",
+      "source_epoch": 8,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 36,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": 0.78,
+      "valid_sharpe": 0.6037,
+      "loss": -0.5155227036914807,
+      "round": "round2",
+      "source_epoch": 9,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 37,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 1.4758,
+      "valid_sharpe": 1.0725,
+      "loss": -0.8709278619041837,
+      "round": "round2",
+      "source_epoch": 10,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 38,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.4835,
+      "valid_sharpe": 0.8541,
+      "loss": -0.8540576930610733,
+      "round": "round2",
+      "source_epoch": 11,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 39,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.75,
+        "width": 5
+      },
+      "train_sharpe": 0.8992,
+      "valid_sharpe": 0.3808,
+      "loss": -0.1215981851211756,
+      "round": "round2",
+      "source_epoch": 12,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 40,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.3702,
+      "valid_sharpe": 1.068,
+      "loss": -1.0680148019671052,
+      "round": "round2",
+      "source_epoch": 13,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 41,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": 0.78,
+      "valid_sharpe": 0.6037,
+      "loss": -0.5155227036914807,
+      "round": "round2",
+      "source_epoch": 14,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 42,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": 0.6135,
+      "valid_sharpe": 0.0027,
+      "loss": 0.3027826032978769,
+      "round": "round2",
+      "source_epoch": 15,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 43,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.3702,
+      "valid_sharpe": 1.068,
+      "loss": -1.0680148019671052,
+      "round": "round2",
+      "source_epoch": 16,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 44,
+      "params": {
+        "breadth_limit": 0.85,
+        "carry_weight": 0.25,
+        "width": 3
+      },
+      "train_sharpe": 0.0298,
+      "valid_sharpe": 0.2865,
+      "loss": -0.28653470826053956,
+      "round": "round2",
+      "source_epoch": 17,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 45,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.8363,
+      "valid_sharpe": 0.6789,
+      "loss": -0.600183139978324,
+      "round": "round2",
+      "source_epoch": 18,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 46,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.25,
+        "width": 5
+      },
+      "train_sharpe": 0.9028,
+      "valid_sharpe": 0.2719,
+      "loss": 0.043556670181908175,
+      "round": "round2",
+      "source_epoch": 19,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 47,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.75,
+        "width": 4
+      },
+      "train_sharpe": 1.4554,
+      "valid_sharpe": 0.609,
+      "loss": -0.18581609286602485,
+      "round": "round2",
+      "source_epoch": 20,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 48,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.75,
+        "width": 3
+      },
+      "train_sharpe": 1.4559,
+      "valid_sharpe": 1.2117,
+      "loss": -1.0895916515751085,
+      "round": "round2",
+      "source_epoch": 21,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 49,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.8471,
+      "valid_sharpe": 0.5875,
+      "loss": -0.4577485146640615,
+      "round": "round2",
+      "source_epoch": 22,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 50,
+      "params": {
+        "breadth_limit": 0.7,
+        "carry_weight": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.7655,
+      "valid_sharpe": 0.4234,
+      "loss": -0.25237409115750464,
+      "round": "round2",
+      "source_epoch": 23,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 51,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.5,
+        "width": 5
+      },
+      "train_sharpe": 0.9948,
+      "valid_sharpe": 0.86,
+      "loss": -0.7926293286556992,
+      "round": "round2",
+      "source_epoch": 24,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 52,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.25,
+        "width": 3
+      },
+      "train_sharpe": 0.4816,
+      "valid_sharpe": 0.448,
+      "loss": -0.43120178575667095,
+      "round": "round2",
+      "source_epoch": 25,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 53,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.75,
+        "width": 3
+      },
+      "train_sharpe": 1.4559,
+      "valid_sharpe": 1.2117,
+      "loss": -1.0895916515751085,
+      "round": "round2",
+      "source_epoch": 26,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 54,
+      "params": {
+        "breadth_limit": 0.55,
+        "carry_weight": 0.25,
+        "width": 4
+      },
+      "train_sharpe": 0.6937,
+      "valid_sharpe": 0.6135,
+      "loss": -0.5733891700948566,
+      "round": "round2",
+      "source_epoch": 27,
+      "source": "hyperopt_results/round2/strategy_CarryPullback_2026-11-30_15-23-33.fthypt"
+    },
+    {
+      "epoch": 55,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.4581,
+      "valid_sharpe": 1.1781,
+      "loss": -1.17807567940583,
+      "round": "round3",
+      "source_epoch": 1,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 56,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.118,
+      "valid_sharpe": 0.9463,
+      "loss": -0.9463485172332202,
+      "round": "round3",
+      "source_epoch": 2,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 57,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.1358,
+      "valid_sharpe": 0.7775,
+      "loss": -0.7774863259231494,
+      "round": "round3",
+      "source_epoch": 3,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 58,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.9103,
+      "valid_sharpe": 0.5054,
+      "loss": -0.3028856670711336,
+      "round": "round3",
+      "source_epoch": 4,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 59,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.4092,
+      "valid_sharpe": 0.7918,
+      "loss": -0.7917900961884731,
+      "round": "round3",
+      "source_epoch": 5,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 60,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.9405,
+      "valid_sharpe": 0.4866,
+      "loss": -0.2596083471031886,
+      "round": "round3",
+      "source_epoch": 6,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 61,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.903,
+      "valid_sharpe": 0.4803,
+      "loss": -0.2689807271972965,
+      "round": "round3",
+      "source_epoch": 7,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 62,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.6088,
+      "valid_sharpe": 0.6753,
+      "loss": -0.6752617558387728,
+      "round": "round3",
+      "source_epoch": 8,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 63,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.8092,
+      "valid_sharpe": 1.3753,
+      "loss": -1.3752803975140366,
+      "round": "round3",
+      "source_epoch": 9,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 64,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.7653,
+      "valid_sharpe": 0.2695,
+      "loss": -0.021630906220159313,
+      "round": "round3",
+      "source_epoch": 10,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 65,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.7565,
+      "valid_sharpe": 0.6507,
+      "loss": -0.5977849054752866,
+      "round": "round3",
+      "source_epoch": 11,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 66,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 0.357,
+      "valid_sharpe": 0.7947,
+      "loss": -0.7946647683872984,
+      "round": "round3",
+      "source_epoch": 12,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 67,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.7653,
+      "valid_sharpe": 0.2695,
+      "loss": -0.021630906220159313,
+      "round": "round3",
+      "source_epoch": 13,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 68,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 0.939,
+      "valid_sharpe": 1.1136,
+      "loss": -1.1136059119721966,
+      "round": "round3",
+      "source_epoch": 14,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 69,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 1.047,
+      "valid_sharpe": 0.3164,
+      "loss": 0.04883073798333759,
+      "round": "round3",
+      "source_epoch": 15,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 70,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 0.8762,
+      "valid_sharpe": 0.3483,
+      "loss": -0.08436395275678188,
+      "round": "round3",
+      "source_epoch": 16,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 71,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.5,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.1358,
+      "valid_sharpe": 0.7775,
+      "loss": -0.7774863259231494,
+      "round": "round3",
+      "source_epoch": 17,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 72,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 0.8092,
+      "valid_sharpe": 1.3753,
+      "loss": -1.3752803975140366,
+      "round": "round3",
+      "source_epoch": 18,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 73,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 1.1315,
+      "valid_sharpe": 0.5164,
+      "loss": -0.20892740084456557,
+      "round": "round3",
+      "source_epoch": 19,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 74,
+      "params": {
+        "buffer": 6,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.2,
+        "width": 3
+      },
+      "train_sharpe": 1.0,
+      "valid_sharpe": 0.1328,
+      "loss": 0.3007282885941321,
+      "round": "round3",
+      "source_epoch": 20,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 75,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.5,
+        "width": 4
+      },
+      "train_sharpe": 1.0039,
+      "valid_sharpe": 0.7484,
+      "loss": -0.620625795301757,
+      "round": "round3",
+      "source_epoch": 21,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 76,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 0.9604,
+      "valid_sharpe": 0.5847,
+      "loss": -0.3968296054072656,
+      "round": "round3",
+      "source_epoch": 22,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 77,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.9,
+        "countertrend_floor": 0.2,
+        "width": 4
+      },
+      "train_sharpe": 0.9604,
+      "valid_sharpe": 0.5847,
+      "loss": -0.3968296054072656,
+      "round": "round3",
+      "source_epoch": 23,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    },
+    {
+      "epoch": 78,
+      "params": {
+        "buffer": 4,
+        "carry_weight": 0.75,
+        "countertrend_floor": 0.5,
+        "width": 3
+      },
+      "train_sharpe": 0.7849,
+      "valid_sharpe": 0.6789,
+      "loss": -0.6259085526067436,
+      "round": "round3",
+      "source_epoch": 24,
+      "source": "hyperopt_results/round3/strategy_CarryPullback_2026-11-30_15-26-05.fthypt"
+    }
+  ]
+}

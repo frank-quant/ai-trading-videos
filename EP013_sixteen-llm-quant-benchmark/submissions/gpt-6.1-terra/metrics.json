@@ -1,0 +1,38 @@
+{
+  "model": "DualTrend",
+  "seed": 42,
+  "factors": [
+    "33日均线与100日均线偏离"
+  ],
+  "timeframe": "1d",
+  "epochs_used": 40,
+  "strategy_family": "双向时间序列趋势",
+  "turnover_control": "日线、均线平滑及阈值；优化结果退出阈值高于入场阈值，存在重叠并不构成滞后带",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": -0.32256136914118716,
+    "sharpe": -1.405668767956746,
+    "sortino": -3.5244514815369348,
+    "calmar": -1.4504495011179632,
+    "max_drawdown": 0.8071637360270009,
+    "win_rate": 0.36323851203501095,
+    "profit_factor": 0.46116813007191215,
+    "turnover_per_year": 5.121909224765345,
+    "n_trades": 457,
+    "sharpe_net_of_costs": -1.405668767956746
+  },
+  "valid": {
+    "ann_return": 0.2693285460338348,
+    "sharpe": 1.6918479684141163,
+    "sortino": 2.728297735861793,
+    "calmar": 16.39390457954124,
+    "max_drawdown": 0.08593271815918206,
+    "win_rate": 0.5471698113207547,
+    "profit_factor": 1.7419093384684163,
+    "turnover_per_year": 11.557981325650657,
+    "n_trades": 106,
+    "sharpe_net_of_costs": 1.6918479684141163
+  }
+}

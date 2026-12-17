@@ -1,0 +1,33 @@
+{
+  "strategy_name": "XSMomCarry4h",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.25
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "donch_bars": 87,
+      "exit_buffer": 0.14,
+      "fund_bars": 74,
+      "min_hold": 14,
+      "mom_bars": 118,
+      "n_long": 8,
+      "n_short": 7,
+      "w_carry": 1.88,
+      "w_donch": 1.79
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-01 08:59:08.641037+00:00"
+}

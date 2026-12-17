@@ -1,0 +1,2320 @@
+{
+  "model": "gpt_6_1_sol",
+  "n_epochs": 120,
+  "trials": [
+    {
+      "epoch": 1,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.3281175560556284,
+      "valid_sharpe": 1.0698588516757384,
+      "loss": -1.0698588516757384,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 1,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3281,
+      "logged_valid_sharpe": 1.0699,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 2,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.8,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.9153324006183253,
+      "valid_sharpe": 0.7881620143757272,
+      "loss": -0.7245768212544281,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 2,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9153,
+      "logged_valid_sharpe": 0.7882,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 3,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.1,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.4282156645222995,
+      "valid_sharpe": -1.4199477126879096,
+      "loss": 2.3440294012930143,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 3,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4282,
+      "logged_valid_sharpe": -1.4199,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 4,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.1,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.70986562189045,
+      "valid_sharpe": 0.09333252105917257,
+      "loss": 0.21493402935646616,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 4,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7099,
+      "logged_valid_sharpe": 0.0933,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 5,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.5,
+        "exit_z": 0.2,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.6289247298828768,
+      "valid_sharpe": 0.27456833925083307,
+      "loss": -0.09739014393481119,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 5,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6289,
+      "logged_valid_sharpe": 0.2746,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 6,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.45381959315757037,
+      "valid_sharpe": 0.9789363331523092,
+      "loss": -0.9789363331523092,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 6,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4538,
+      "logged_valid_sharpe": 0.9789,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 7,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.35320388617321397,
+      "valid_sharpe": 0.611939348243603,
+      "loss": -0.611939348243603,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 7,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3532,
+      "logged_valid_sharpe": 0.6119,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 8,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.3,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.565335757545582,
+      "valid_sharpe": -0.05064678164212035,
+      "loss": 0.3586380512359715,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 8,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5653,
+      "logged_valid_sharpe": -0.0506,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 9,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.30000000000000004,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.27239377949153937,
+      "valid_sharpe": 0.19503741608785796,
+      "loss": -0.15635923438601726,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 9,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2724,
+      "logged_valid_sharpe": 0.195,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 10,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.1,
+        "exit_z": 0.2,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.8484839375284996,
+      "valid_sharpe": 0.00823295192397321,
+      "loss": 0.41189254087828997,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 10,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8485,
+      "logged_valid_sharpe": 0.0082,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 11,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.1,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.6143419468890559,
+      "valid_sharpe": 0.11069308341122525,
+      "loss": 0.1411313483276901,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 11,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6143,
+      "logged_valid_sharpe": 0.1107,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 12,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.9,
+        "exit_z": 0.2,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 1.2130440402561342,
+      "valid_sharpe": 0.2909604284024352,
+      "loss": 0.17008137752441432,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 12,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 1.213,
+      "logged_valid_sharpe": 0.291,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 13,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.1,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.13947920750581438,
+      "valid_sharpe": -0.4889498214446913,
+      "loss": 0.8031643359199441,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 13,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.1395,
+      "logged_valid_sharpe": -0.4889,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 14,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5440860308147552,
+      "valid_sharpe": 1.0822774520055631,
+      "loss": -1.0822774520055631,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 14,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5441,
+      "logged_valid_sharpe": 1.0823,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 15,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.0,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.9350711963892695,
+      "valid_sharpe": -0.018227691575957595,
+      "loss": 0.49487713555857116,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 15,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9351,
+      "logged_valid_sharpe": -0.0182,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 16,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.2,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.7675155996701792,
+      "valid_sharpe": 0.056912898983385224,
+      "loss": 0.2983884513600118,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 16,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7675,
+      "logged_valid_sharpe": 0.0569,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 17,
+      "params": {
+        "breakout": 48,
+        "entry_z": 0.7,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5521592006869951,
+      "valid_sharpe": 0.3461553069251655,
+      "loss": -0.2431533600442507,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 17,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5522,
+      "logged_valid_sharpe": 0.3462,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 18,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.6,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.7832382738700586,
+      "valid_sharpe": 0.44396616491304297,
+      "loss": -0.27433011043453515,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 18,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7832,
+      "logged_valid_sharpe": 0.444,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 19,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.6,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.8230010184028138,
+      "valid_sharpe": 0.030557781339370878,
+      "loss": 0.36566383719235057,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 19,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.823,
+      "logged_valid_sharpe": 0.0306,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 20,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.8,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.4716712336889163,
+      "valid_sharpe": 0.10364685630419324,
+      "loss": 0.08036533238816829,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 20,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4717,
+      "logged_valid_sharpe": 0.1036,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 21,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.2000000000000002,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.8366346323323064,
+      "valid_sharpe": 0.13171734414656747,
+      "loss": 0.220741299946302,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 21,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8366,
+      "logged_valid_sharpe": 0.1317,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 22,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.9,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5052866536389202,
+      "valid_sharpe": 0.4976270919347322,
+      "loss": -0.4937973110826382,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 22,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5053,
+      "logged_valid_sharpe": 0.4976,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 23,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.4000000000000004,
+        "exit_z": 0.2,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.6421011160064757,
+      "valid_sharpe": 0.20878745625559786,
+      "loss": 0.007869373619841052,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 23,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6421,
+      "logged_valid_sharpe": 0.2088,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 24,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.4000000000000004,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": null,
+      "valid_sharpe": null,
+      "loss": 1000.0,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 24,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": null,
+      "logged_valid_sharpe": null,
+      "score_status": "original_loss_trade_count_penalty"
+    },
+    {
+      "epoch": 25,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.2306654433826209,
+      "valid_sharpe": 0.8166445962613298,
+      "loss": -0.8166445962613298,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 25,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2307,
+      "logged_valid_sharpe": 0.8166,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 26,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.7319463321308507,
+      "valid_sharpe": -0.1281034313954315,
+      "loss": 0.5581283131585726,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 26,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7319,
+      "logged_valid_sharpe": -0.1281,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 27,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5173110122602472,
+      "valid_sharpe": 0.5647391656327289,
+      "loss": -0.5647391656327289,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 27,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5173,
+      "logged_valid_sharpe": 0.5647,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 28,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.6,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.7384587287940977,
+      "valid_sharpe": -0.35458688242405845,
+      "loss": 0.9011096880331365,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 28,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7385,
+      "logged_valid_sharpe": -0.3546,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 29,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.6,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.8915067383102623,
+      "valid_sharpe": 0.13679849211362838,
+      "loss": 0.24055563098468857,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 29,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8915,
+      "logged_valid_sharpe": 0.1368,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 30,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.8,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.762546325917263,
+      "valid_sharpe": -0.44753168966256607,
+      "loss": 1.0525706974524807,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 30,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7625,
+      "logged_valid_sharpe": -0.4475,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 31,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.6028991600954215,
+      "valid_sharpe": 0.6377791737503923,
+      "loss": -0.6377791737503923,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 31,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6029,
+      "logged_valid_sharpe": 0.6378,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 32,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.3,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.6621855445228982,
+      "valid_sharpe": 0.291509417207167,
+      "loss": -0.10617135354930138,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 32,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6622,
+      "logged_valid_sharpe": 0.2915,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 33,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.8,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.4379026004189,
+      "valid_sharpe": 0.4693307807069916,
+      "loss": -0.4693307807069916,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 33,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4379,
+      "logged_valid_sharpe": 0.4693,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 34,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.5897878604767643,
+      "valid_sharpe": 0.1711514723631528,
+      "loss": 0.038166721693652955,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 34,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5898,
+      "logged_valid_sharpe": 0.1712,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 35,
+      "params": {
+        "breakout": 48,
+        "entry_z": 0.5,
+        "exit_z": 0.4,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.5899011952806809,
+      "valid_sharpe": 0.3515273752246417,
+      "loss": -0.23234046519662216,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 35,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5899,
+      "logged_valid_sharpe": 0.3515,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 36,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.0,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.6633606304698235,
+      "valid_sharpe": 0.5288659457839846,
+      "loss": -0.46161860344106515,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 36,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6634,
+      "logged_valid_sharpe": 0.5289,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 37,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.0,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.7164852475513258,
+      "valid_sharpe": 0.04129479656059374,
+      "loss": 0.29630042893477226,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 37,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7165,
+      "logged_valid_sharpe": 0.0413,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 38,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.1,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.9468922256600308,
+      "valid_sharpe": 0.053613509465247206,
+      "loss": 0.3930258486321446,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 38,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9469,
+      "logged_valid_sharpe": 0.0536,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 39,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.1,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": -0.1993793773158333,
+      "valid_sharpe": -0.8085413608528241,
+      "loss": 1.1131223526213194,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 39,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": -0.1994,
+      "logged_valid_sharpe": -0.8085,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 40,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.05282947183536703,
+      "valid_sharpe": 0.4308980112875233,
+      "loss": -0.4308980112875233,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 40,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.0528,
+      "logged_valid_sharpe": 0.4309,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 41,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.5,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.858558142092923,
+      "valid_sharpe": 0.9282980426191395,
+      "loss": -0.9282980426191395,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 41,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8586,
+      "logged_valid_sharpe": 0.9283,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 42,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.5,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.31693486954036887,
+      "valid_sharpe": 0.6448862682631837,
+      "loss": -0.6448862682631837,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 42,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3169,
+      "logged_valid_sharpe": 0.6449,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 43,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.8971759888446582,
+      "valid_sharpe": -0.1520063639109288,
+      "loss": 0.6765975402887223,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 43,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8972,
+      "logged_valid_sharpe": -0.152,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 44,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.5128175274983692,
+      "valid_sharpe": 0.1188400581526092,
+      "loss": 0.07814867652027077,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 44,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5128,
+      "logged_valid_sharpe": 0.1188,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 45,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.1,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.6690119903934142,
+      "valid_sharpe": 0.08272516544435596,
+      "loss": 0.21041824703017317,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 45,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.669,
+      "logged_valid_sharpe": 0.0827,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 46,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.0,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.48006086080994104,
+      "valid_sharpe": 1.0567110596112241,
+      "loss": -1.0567110596112241,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 46,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4801,
+      "logged_valid_sharpe": 1.0567,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 47,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.5,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.5098117286693785,
+      "valid_sharpe": 0.19152881376729736,
+      "loss": -0.03238735631625678,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 47,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5098,
+      "logged_valid_sharpe": 0.1915,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 48,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.30000000000000004,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5218062401597001,
+      "valid_sharpe": 1.0829141311305388,
+      "loss": -1.0829141311305388,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 48,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5218,
+      "logged_valid_sharpe": 1.0829,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 49,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.1,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.754114323872145,
+      "valid_sharpe": 0.06646242422809166,
+      "loss": 0.277363525593935,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 49,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7541,
+      "logged_valid_sharpe": 0.0665,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 50,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.2000000000000002,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.502558121538879,
+      "valid_sharpe": 0.5168161105584971,
+      "loss": -0.5168161105584971,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 50,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5026,
+      "logged_valid_sharpe": 0.5168,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 51,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5108137970479916,
+      "valid_sharpe": 0.9961573855537714,
+      "loss": -0.9961573855537714,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 51,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5108,
+      "logged_valid_sharpe": 0.9962,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 52,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.49932250754229124,
+      "valid_sharpe": 1.1483417469693664,
+      "loss": -1.1483417469693664,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 52,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4993,
+      "logged_valid_sharpe": 1.1483,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 53,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.1917186271289569,
+      "valid_sharpe": 0.7682704521813173,
+      "loss": -0.7682704521813173,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 53,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.1917,
+      "logged_valid_sharpe": 0.7683,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 54,
+      "params": {
+        "breakout": 48,
+        "entry_z": 2.1,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.6830029333865331,
+      "valid_sharpe": -0.12208997860340977,
+      "loss": 0.5246364345983812,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 54,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.683,
+      "logged_valid_sharpe": -0.1221,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 55,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.34543184209484545,
+      "valid_sharpe": -0.9839432090506579,
+      "loss": 1.6486307346234095,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 55,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3454,
+      "logged_valid_sharpe": -0.9839,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 56,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.5421685450761168,
+      "valid_sharpe": 0.05542856383766347,
+      "loss": 0.18794142678156317,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 56,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5422,
+      "logged_valid_sharpe": 0.0554,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 57,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.3,
+        "exit_z": 0.2,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.6375597385221171,
+      "valid_sharpe": 0.18238151475014874,
+      "loss": 0.04520759713583544,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 57,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6376,
+      "logged_valid_sharpe": 0.1824,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 58,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.4,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5572637120094267,
+      "valid_sharpe": 1.244196414427789,
+      "loss": -1.244196414427789,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 58,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5573,
+      "logged_valid_sharpe": 1.2442,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 59,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.30000000000000004,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.4605286952677586,
+      "valid_sharpe": 0.5479496439089712,
+      "loss": -0.5479496439089712,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 59,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4605,
+      "logged_valid_sharpe": 0.5479,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 60,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.9,
+        "exit_z": 0.4,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5226024985308854,
+      "valid_sharpe": 0.5594985738036934,
+      "loss": -0.5594985738036934,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 60,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5226,
+      "logged_valid_sharpe": 0.5595,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 61,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.9291488072284234,
+      "valid_sharpe": 0.7096002465528679,
+      "loss": -0.5998259662150902,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 61,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9291,
+      "logged_valid_sharpe": 0.7096,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 62,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.8,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.6860236074245369,
+      "valid_sharpe": 0.7691982095397367,
+      "loss": -0.7691982095397367,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 62,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.686,
+      "logged_valid_sharpe": 0.7692,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 63,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.9,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.43083266962084055,
+      "valid_sharpe": 0.7971264885587352,
+      "loss": -0.7971264885587352,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 63,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4308,
+      "logged_valid_sharpe": 0.7971,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 64,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.2510932436546296,
+      "valid_sharpe": 0.7564337782785164,
+      "loss": -0.7564337782785164,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 64,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2511,
+      "logged_valid_sharpe": 0.7564,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 65,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.6085770309303072,
+      "valid_sharpe": 0.2825953760100099,
+      "loss": -0.11960454854986122,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 65,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6086,
+      "logged_valid_sharpe": 0.2826,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 66,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.6,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.9016798665036991,
+      "valid_sharpe": 0.25162187621847204,
+      "loss": 0.07340711892414148,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 66,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9017,
+      "logged_valid_sharpe": 0.2516,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 67,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.1,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.535526652293915,
+      "valid_sharpe": 0.1101371848171272,
+      "loss": 0.10255754892126673,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 67,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5355,
+      "logged_valid_sharpe": 0.1101,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 68,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.6192796936723257,
+      "valid_sharpe": 1.3671693039214932,
+      "loss": -1.3671693039214932,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 68,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6193,
+      "logged_valid_sharpe": 1.3672,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 69,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": -0.20117067873355646,
+      "valid_sharpe": null,
+      "loss": 100.20117067873356,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 69,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": -0.2012,
+      "logged_valid_sharpe": null,
+      "score_status": "original_loss_trade_count_penalty"
+    },
+    {
+      "epoch": 70,
+      "params": {
+        "breakout": 48,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.7144942453920159,
+      "valid_sharpe": -0.03120830746474853,
+      "loss": 0.40405958389313074,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 70,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7145,
+      "logged_valid_sharpe": -0.0312,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 71,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.3,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.924406538409626,
+      "valid_sharpe": -0.10210303888835316,
+      "loss": 0.6153578275373428,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 71,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9244,
+      "logged_valid_sharpe": -0.1021,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 72,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.5,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.7613465884900602,
+      "valid_sharpe": -0.4616440576002272,
+      "loss": 1.0731393806453708,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 72,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7613,
+      "logged_valid_sharpe": -0.4616,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 73,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.8,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.351636127018028,
+      "valid_sharpe": 0.31423739282283286,
+      "loss": -0.2955380257252353,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 73,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3516,
+      "logged_valid_sharpe": 0.3142,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 74,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.2000000000000002,
+        "exit_z": 0.4,
+        "fast": 24,
+        "slow": 120
+      },
+      "train_sharpe": 0.9092379389307916,
+      "valid_sharpe": 0.07722126243787769,
+      "loss": 0.3387870758085793,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 74,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.9092,
+      "logged_valid_sharpe": 0.0772,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 75,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 0.23451598681653033,
+      "valid_sharpe": -1.011543964121704,
+      "loss": 1.6345739395908212,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 75,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2345,
+      "logged_valid_sharpe": -1.0115,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 76,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.3886763261499718,
+      "valid_sharpe": 0.9640420282336901,
+      "loss": -0.9640420282336901,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 76,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3887,
+      "logged_valid_sharpe": 0.964,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 77,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.8,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.2972069640769357,
+      "valid_sharpe": 0.37259346100308144,
+      "loss": -0.37259346100308144,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 77,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2972,
+      "logged_valid_sharpe": 0.3726,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 78,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.9,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.6017769407456454,
+      "valid_sharpe": 0.5953688241718915,
+      "loss": -0.5921647658850147,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 78,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6018,
+      "logged_valid_sharpe": 0.5954,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 79,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.4,
+        "fast": 48,
+        "slow": 120
+      },
+      "train_sharpe": 1.0603769370293388,
+      "valid_sharpe": 0.2411186954970508,
+      "loss": 0.16851042526909318,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 79,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 1.0604,
+      "logged_valid_sharpe": 0.2411,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 80,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.3,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.649793330011061,
+      "valid_sharpe": 0.16541159306632866,
+      "loss": 0.07677927540603749,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 80,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6498,
+      "logged_valid_sharpe": 0.1654,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 81,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.3147285015090547,
+      "valid_sharpe": 0.8735467441551789,
+      "loss": -0.8735467441551789,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 81,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3147,
+      "logged_valid_sharpe": 0.8735,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 82,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.8893342939095258,
+      "valid_sharpe": 1.0031918524912593,
+      "loss": -1.0031918524912593,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 82,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8893,
+      "logged_valid_sharpe": 1.0032,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 83,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.2,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5429968227542482,
+      "valid_sharpe": 0.6075970676487605,
+      "loss": -0.6075970676487605,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 83,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.543,
+      "logged_valid_sharpe": 0.6076,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 84,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.5645193719919668,
+      "valid_sharpe": -0.2178234459834237,
+      "loss": 0.6089948549711189,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 84,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5645,
+      "logged_valid_sharpe": -0.2178,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 85,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.0,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": -0.5592105817616758,
+      "valid_sharpe": null,
+      "loss": 100.55921058176168,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 85,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": -0.5592,
+      "logged_valid_sharpe": null,
+      "score_status": "original_loss_trade_count_penalty"
+    },
+    {
+      "epoch": 86,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.2899255099047624,
+      "valid_sharpe": 0.9743011221044382,
+      "loss": -0.9743011221044382,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 86,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2899,
+      "logged_valid_sharpe": 0.9743,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 87,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": -0.06458509653113052,
+      "valid_sharpe": null,
+      "loss": 100.06458509653113,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 87,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": -0.0646,
+      "logged_valid_sharpe": null,
+      "score_status": "original_loss_trade_count_penalty"
+    },
+    {
+      "epoch": 88,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.3530893632867881,
+      "valid_sharpe": 0.5673647366085491,
+      "loss": -0.5673647366085491,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 88,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3531,
+      "logged_valid_sharpe": 0.5674,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 89,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.1,
+        "exit_z": 0.30000000000000004,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.7225243857336681,
+      "valid_sharpe": 0.30867058022026117,
+      "loss": -0.10174367746355772,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 89,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7225,
+      "logged_valid_sharpe": 0.3087,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 90,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.2899255099047624,
+      "valid_sharpe": 0.9743011221044382,
+      "loss": -0.9743011221044382,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 90,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2899,
+      "logged_valid_sharpe": 0.9743,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 91,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.2000000000000002,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.3960493283225964,
+      "valid_sharpe": 0.72040641089784,
+      "loss": -0.72040641089784,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 91,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.396,
+      "logged_valid_sharpe": 0.7204,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 92,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.8038377273194449,
+      "valid_sharpe": -0.007209485436453266,
+      "loss": 0.4127330918144024,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 92,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8038,
+      "logged_valid_sharpe": -0.0072,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 93,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5046434940713123,
+      "valid_sharpe": 0.7182887477802795,
+      "loss": -0.7182887477802795,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 93,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5046,
+      "logged_valid_sharpe": 0.7183,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 94,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.07075989822010759,
+      "valid_sharpe": null,
+      "loss": 99.9292401017799,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 94,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.0708,
+      "logged_valid_sharpe": null,
+      "score_status": "original_loss_trade_count_penalty"
+    },
+    {
+      "epoch": 95,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5131066735876963,
+      "valid_sharpe": 0.9082090819838265,
+      "loss": -0.9082090819838265,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 95,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5131,
+      "logged_valid_sharpe": 0.9082,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 96,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.7,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.78505712043184,
+      "valid_sharpe": 0.5341290025949976,
+      "loss": -0.40866494367657646,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 96,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7851,
+      "logged_valid_sharpe": 0.5341,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 97,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.5,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.5683533303824878,
+      "valid_sharpe": 0.7307691629416453,
+      "loss": -0.7307691629416453,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 97,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5684,
+      "logged_valid_sharpe": 0.7308,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 98,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.8,
+        "exit_z": 0.30000000000000004,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5262712268550429,
+      "valid_sharpe": 1.1283932705657345,
+      "loss": -1.1283932705657345,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 98,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5263,
+      "logged_valid_sharpe": 1.1284,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 99,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.6,
+        "exit_z": 0.4,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.7311821368620204,
+      "valid_sharpe": 0.7163833102961495,
+      "loss": -0.7089838970132141,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 99,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.7312,
+      "logged_valid_sharpe": 0.7164,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 100,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.8,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.4881325927698785,
+      "valid_sharpe": 0.4660086236797266,
+      "loss": -0.45494663913465067,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 100,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4881,
+      "logged_valid_sharpe": 0.466,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 101,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.9,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 120
+      },
+      "train_sharpe": 0.5069532922313937,
+      "valid_sharpe": 0.12294493822183315,
+      "loss": 0.06905923878294713,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 101,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.507,
+      "logged_valid_sharpe": 0.1229,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 102,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5883381522063301,
+      "valid_sharpe": 1.403069885717365,
+      "loss": -1.403069885717365,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 102,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5883,
+      "logged_valid_sharpe": 1.4031,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 103,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.5,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.1829596625930994,
+      "valid_sharpe": 0.9210106205131061,
+      "loss": -0.9210106205131061,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 103,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.183,
+      "logged_valid_sharpe": 0.921,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 104,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.4827938596469235,
+      "valid_sharpe": 1.3533465287462665,
+      "loss": -1.3533465287462665,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 104,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4828,
+      "logged_valid_sharpe": 1.3533,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 105,
+      "params": {
+        "breakout": 12,
+        "entry_z": 0.5,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 180
+      },
+      "train_sharpe": 0.834920635104462,
+      "valid_sharpe": 1.042033995554172,
+      "loss": -1.042033995554172,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 105,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.8349,
+      "logged_valid_sharpe": 1.042,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 106,
+      "params": {
+        "breakout": 48,
+        "entry_z": 0.7,
+        "exit_z": 0.2,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.603788281743477,
+      "valid_sharpe": 0.2722719842494367,
+      "loss": -0.10651383550241658,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 106,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6038,
+      "logged_valid_sharpe": 0.2723,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 107,
+      "params": {
+        "breakout": 48,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.2,
+        "fast": 24,
+        "slow": 240
+      },
+      "train_sharpe": 0.49068698830879093,
+      "valid_sharpe": 0.0901042765790613,
+      "loss": 0.11018707928580353,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 107,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4907,
+      "logged_valid_sharpe": 0.0901,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 108,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.4,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5156667769351673,
+      "valid_sharpe": 0.4711757875305521,
+      "loss": -0.44893029282824454,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 108,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5157,
+      "logged_valid_sharpe": 0.4712,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 109,
+      "params": {
+        "breakout": 24,
+        "entry_z": 2.0,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.48260391663938335,
+      "valid_sharpe": 0.8001952409489269,
+      "loss": -0.8001952409489269,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 109,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4826,
+      "logged_valid_sharpe": 0.8002,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 110,
+      "params": {
+        "breakout": 48,
+        "entry_z": 0.5,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.19931268145341882,
+      "valid_sharpe": 0.47477606775179254,
+      "loss": -0.47477606775179254,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 110,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.1993,
+      "logged_valid_sharpe": 0.4748,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 111,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.2,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5575412076104316,
+      "valid_sharpe": 1.4659943284612456,
+      "loss": -1.4659943284612456,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 111,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5575,
+      "logged_valid_sharpe": 1.466,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 112,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.0,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.49252123330620107,
+      "valid_sharpe": 1.031154639027371,
+      "loss": -1.031154639027371,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 112,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4925,
+      "logged_valid_sharpe": 1.0312,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 113,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.3135750219244296,
+      "valid_sharpe": 1.0703575880998735,
+      "loss": -1.0703575880998735,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 113,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.3136,
+      "logged_valid_sharpe": 1.0704,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 114,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.7000000000000002,
+        "exit_z": 0.1,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.5568925678953703,
+      "valid_sharpe": 1.2730284882310947,
+      "loss": -1.2730284882310947,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 114,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.5569,
+      "logged_valid_sharpe": 1.273,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 115,
+      "params": {
+        "breakout": 12,
+        "entry_z": 1.9000000000000001,
+        "exit_z": 0.1,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.4774805787640959,
+      "valid_sharpe": 0.6060043267808001,
+      "loss": -0.6060043267808001,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 115,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.4775,
+      "logged_valid_sharpe": 0.606,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 116,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.8,
+        "exit_z": 0.0,
+        "fast": 72,
+        "slow": 240
+      },
+      "train_sharpe": 0.36200916758157453,
+      "valid_sharpe": 0.5294185154750202,
+      "loss": -0.5294185154750202,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 116,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.362,
+      "logged_valid_sharpe": 0.5294,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 117,
+      "params": {
+        "breakout": 24,
+        "entry_z": 1.2000000000000002,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.553983280507652,
+      "valid_sharpe": 0.21904998661080205,
+      "loss": -0.051583339662377076,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 117,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.554,
+      "logged_valid_sharpe": 0.219,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 118,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.5,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 180
+      },
+      "train_sharpe": 0.2868356185000251,
+      "valid_sharpe": 0.8714074591161012,
+      "loss": -0.8714074591161012,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 118,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.2868,
+      "logged_valid_sharpe": 0.8714,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 119,
+      "params": {
+        "breakout": 12,
+        "entry_z": 2.3,
+        "exit_z": 0.0,
+        "fast": 48,
+        "slow": 240
+      },
+      "train_sharpe": 0.5480428311557085,
+      "valid_sharpe": 1.4228672552621775,
+      "loss": -1.4228672552621775,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 119,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.548,
+      "logged_valid_sharpe": 1.4229,
+      "score_status": "scored"
+    },
+    {
+      "epoch": 120,
+      "params": {
+        "breakout": 24,
+        "entry_z": 0.5,
+        "exit_z": 0.0,
+        "fast": 24,
+        "slow": 180
+      },
+      "train_sharpe": 0.6475547715474633,
+      "valid_sharpe": -0.02138266351274426,
+      "loss": 0.355851381042848,
+      "source_file": "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt",
+      "source_epoch": 120,
+      "score_match": "recomputed_from_raw_epoch_trades_and_verified_loss",
+      "logged_train_sharpe": 0.6476,
+      "logged_valid_sharpe": -0.0214,
+      "score_status": "scored"
+    }
+  ],
+  "audit": {
+    "raw_search_files": [
+      "strategy_VolatilityTrend_2026-11-30_14-23-35.fthypt"
+    ],
+    "raw_trials_log": "hyperopt_trials.jsonl",
+    "ambiguous_score_epochs": [],
+    "penalized_epochs_without_valid_sharpe": [
+      24,
+      69,
+      85,
+      87,
+      94
+    ],
+    "manual_parameter_evaluations": [
+      {
+        "label": "default_baseline",
+        "params": {
+          "fast": 48,
+          "slow": 180,
+          "entry_z": 1.0,
+          "exit_z": 0.3,
+          "breakout": 24
+        },
+        "source": "backtest-result-2026-11-30_14-23-02.zip",
+        "train_sharpe": 0.673493954648418,
+        "valid_sharpe": 0.21215472330334376,
+        "loss": 0.018514892369193375
+      }
+    ],
+    "hyperopt_epochs": 120,
+    "total_parameter_evaluations_including_baseline": 121,
+    "unique_hyperopt_parameter_sets": 119,
+    "note": "Final train/valid/combined reproductions are checks of the selected parameters, not new search."
+  }
+}

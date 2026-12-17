@@ -1,0 +1,40 @@
+{
+  "model": "gpt_6_2_sol",
+  "seed": 42,
+  "factors": [
+    "84d volatility-scaled relative momentum",
+    "28d low realized volatility",
+    "28d market breadth"
+  ],
+  "timeframe": "1d",
+  "epochs_used": 154,
+  "strategy_family": "日线横截面多空轮动",
+  "turnover_control": "按 UTC 日线检查，排名退出缓冲 5 名",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.11889980160269165,
+    "sharpe": 0.4892665896864193,
+    "sortino": 1.70044281207155,
+    "calmar": 0.6182719842084476,
+    "max_drawdown": 0.19230986465433164,
+    "win_rate": 0.40064102564102566,
+    "profit_factor": 1.2919644575462697,
+    "turnover_per_year": 10.299455319029365,
+    "n_trades": 312,
+    "sharpe_net_of_costs": 0.4892665896864193
+  },
+  "valid": {
+    "ann_return": 0.35071408672590687,
+    "sharpe": 1.455016553631912,
+    "sortino": 3.232702574792289,
+    "calmar": 2.9335315400583735,
+    "max_drawdown": 0.11955354218517389,
+    "win_rate": 0.48936170212765956,
+    "profit_factor": 1.6941572318817668,
+    "turnover_per_year": 13.877372054409339,
+    "n_trades": 94,
+    "sharpe_net_of_costs": 1.455016553631912
+  }
+}

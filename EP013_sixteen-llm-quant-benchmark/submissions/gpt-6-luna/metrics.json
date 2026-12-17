@@ -1,0 +1,40 @@
+{
+  "model": "gpt_6_luna",
+  "seed": 42,
+  "factors": [
+    "4h横截面多期限动量（24–72根、72–192根参数范围）",
+    "60根滚动实现波动率标准化",
+    "滞后横截面百分位排名"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 100,
+  "strategy_family": "波动率标准化的横截面趋势跟踪（多空）",
+  "turnover_control": "4h决策；横截面持仓滞后带 exit_buffer=0.15；最短持仓40根（160小时）；每次持有多4空2个排名币种。",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.2811023625038289,
+    "sharpe": 1.2054273518098073,
+    "sortino": 2.5026044872178725,
+    "calmar": 7.2148039083941935,
+    "max_drawdown": 0.28047751881337424,
+    "win_rate": 0.4741318214032601,
+    "profit_factor": 1.226445481356879,
+    "turnover_per_year": 62.83271872164945,
+    "n_trades": 1411,
+    "sharpe_net_of_costs": 1.2054273518098073
+  },
+  "valid": {
+    "ann_return": 0.6846414719594316,
+    "sharpe": 2.3666019383615273,
+    "sortino": 7.507127907613439,
+    "calmar": 58.305752811028746,
+    "max_drawdown": 0.061366483948516654,
+    "win_rate": 0.5105882352941177,
+    "profit_factor": 1.6197761593015054,
+    "turnover_per_year": 52.816299640000004,
+    "n_trades": 425,
+    "sharpe_net_of_costs": 2.3666019383615273
+  }
+}

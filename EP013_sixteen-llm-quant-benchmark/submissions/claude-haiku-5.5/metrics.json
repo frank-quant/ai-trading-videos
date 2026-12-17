@@ -1,0 +1,22 @@
+{
+  "model": "anthropic/claude-haiku-5-5",
+  "seed": 42,
+  "factors": ["波动率调整动量 score=(close_t/close_{t-N}-1)/(std(日收益,N)*sqrt(N))，N=115（横截面百分位排名，shift(1)）"],
+  "timeframe": "1d",
+  "epochs_used": 200,
+  "strategy_family": "横截面趋势/动量多空（脚手架CrossSectionalBase，多空对称按排名选股）",
+  "turnover_control": "滞后带exit_buffer=0.01（进榜即买、跌出阈值才平）+最短持仓min_hold=18天；日线周期，单日换手受限",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": false,
+  "train": {
+    "ann_return": 0.1917, "sharpe": 0.4419, "sortino": 0.59, "calmar": 1.74,
+    "max_drawdown": 0.2619, "win_rate": 0.493, "profit_factor": 1.37,
+    "turnover_per_year": 129, "n_trades": 381, "sharpe_net_of_costs": 0.56
+  },
+  "valid": {
+    "ann_return": 0.5152, "sharpe": 2.5694, "sortino": 2.25, "calmar": 40.29,
+    "max_drawdown": 0.0608, "win_rate": 0.545, "profit_factor": 2.12,
+    "turnover_per_year": 122, "n_trades": 121, "sharpe_net_of_costs": 2.10
+  }
+}

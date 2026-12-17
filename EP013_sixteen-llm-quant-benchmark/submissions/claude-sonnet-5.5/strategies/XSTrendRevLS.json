@@ -1,0 +1,1 @@
+{"strategy_name":"XSTrendRevLS","params":{"buy":{"exit_buffer":0.36,"min_hold":46,"mom_window":126,"n_long":6,"n_short":2,"rev_weight":0.38,"rev_window":10}},"ft_stratparam_v":1}

@@ -1,0 +1,42 @@
+{
+  "model": "gpt_6_3_astra",
+  "seed": 42,
+  "factors": [
+    "risk_scaled_log_momentum",
+    "prior_trend",
+    "cross_sectional_rank",
+    "equal_weight_market_drift",
+    "positive_volume"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 160,
+  "strategy_family": "市场状态过滤的横截面多空动量",
+  "turnover_control": "4h 信号，波动率标准化的入场门槛，横截面排名滞后带退出，不加仓",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.05633006031422649,
+    "sharpe": 0.5696995709060506,
+    "sortino": 0.9723214397506973,
+    "calmar": 0.3291318600764075,
+    "max_drawdown": 0.17114739454621486,
+    "win_rate": 0.41609977324263037,
+    "profit_factor": 1.108263577620193,
+    "turnover_per_year": 55.42429730321027,
+    "n_trades": 1764,
+    "sharpe_net_of_costs": 0.5696995709060506
+  },
+  "valid": {
+    "ann_return": 0.20625167630637353,
+    "sharpe": 1.754100714700288,
+    "sortino": 3.759295716409485,
+    "calmar": 3.456030081759737,
+    "max_drawdown": 0.05967878502994817,
+    "win_rate": 0.46869409660107336,
+    "profit_factor": 1.4042034913173567,
+    "turnover_per_year": 61.8586686456073,
+    "n_trades": 559,
+    "sharpe_net_of_costs": 1.754100714700288
+  }
+}

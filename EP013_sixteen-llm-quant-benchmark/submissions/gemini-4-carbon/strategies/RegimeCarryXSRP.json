@@ -1,0 +1,38 @@
+{
+  "strategy_name": "RegimeCarryXSRP",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.5
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "exit_buffer": 0.3,
+      "fast_win": 77,
+      "min_hold": 11,
+      "n_long": 5,
+      "n_short": 3,
+      "regime_tilt": 0.39,
+      "regime_win": 126,
+      "skip_bars": 6,
+      "slow_win": 158,
+      "smooth_span": 3,
+      "stale_bars": 46,
+      "w_asym": 0.63,
+      "w_carry": 0.83,
+      "w_flow": 0.35
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-01 03:10:30.438066+00:00"
+}

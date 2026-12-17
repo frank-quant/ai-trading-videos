@@ -1,0 +1,14 @@
+{
+  "strategy_name": "XSVolAdjMomLS",
+  "params": {
+    "buy": {
+      "exit_buffer": 0.01,
+      "lookback": 115,
+      "min_hold": 18,
+      "n_long": 7,
+      "n_short": 2
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-07T09:20:00+00:00"
+}

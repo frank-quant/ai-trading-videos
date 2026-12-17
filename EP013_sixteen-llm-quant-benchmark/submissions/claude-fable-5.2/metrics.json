@@ -1,0 +1,150 @@
+{
+  "model": "claude-fable-5.2",
+  "seed": 42,
+  "factors": [
+    "xs_momentum_336_504_720_1080h(x win_scale)",
+    "low_funding_rate_sum_72_168_336h(x win_scale)",
+    "range_position_504_720_1080h(x win_scale)"
+  ],
+  "timeframe": "1h",
+  "epochs_used": 150,
+  "strategy_family": "横截面多因子多空(趋势+资金费率Carry)，名次滞后带，近似市场中性",
+  "turnover_control": "名次滞后带(前4名开仓、跌出前8名才平仓) + 仅每8小时允许产生信号 + 慢因子(2周~7周回看窗口)；无止损/ROI触发的额外换手",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1642,
+    "sharpe": 0.8776,
+    "sortino": 1.7797,
+    "calmar": 1.0524,
+    "max_drawdown": 0.156,
+    "win_rate": 0.4262,
+    "profit_factor": 1.1777,
+    "turnover_per_year": 45.11,
+    "n_trades": 1185,
+    "sharpe_net_of_costs": 0.8776
+  },
+  "valid": {
+    "ann_return": 0.4658,
+    "sharpe": 1.9482,
+    "sortino": 5.7071,
+    "calmar": 7.3415,
+    "max_drawdown": 0.0635,
+    "win_rate": 0.4709,
+    "profit_factor": 1.5024,
+    "turnover_per_year": 45.8,
+    "n_trades": 395,
+    "sharpe_net_of_costs": 1.9482
+  },
+  "strategy_class": "XSTrendCarry",
+  "final_params": {
+    "n_side": 4,
+    "exit_buffer": 4,
+    "rebal_hours": 8,
+    "win_scale": 1.1,
+    "w_fund": 1.3,
+    "w_range": 0.8
+  },
+  "selected_hyperopt_epoch": 83,
+  "definitions": {
+    "train_valid_blocks": "train/valid 两块为各自独立回测(各从10000 USDT起步；train=20210101-20240701，valid=20240701-20250630)，含回测结束时的强制平仓。",
+    "sharpe": "按平仓日归集profit_abs/初始钱包10000，无交易日补0，日均值/日标准差*sqrt(365)(与EP004ValidLoss同一口径)。",
+    "sharpe_net_of_costs": "profit_abs已扣0.06%/侧手续费并计入资金费，故与sharpe相同。",
+    "ann_return": "CAGR=(1+累计已实现收益/10000)^(365/天数)-1，小数。",
+    "max_drawdown": "按平仓日累计的已实现权益曲线的最大回撤比例(小数)。",
+    "calmar": "ann_return/max_drawdown。",
+    "sortino": "日均值/下行偏差(以0为目标, 全样本天数为分母)*sqrt(365)。",
+    "turnover_per_year": "(开仓名义+平仓名义)/10000/年数，双边合计。",
+    "win_rate": "盈利交易笔数占比(小数)。",
+    "funding_included": "Freqtrade期货回测按随题funding_rate/mark数据计入资金费(逐笔funding_fees非零)。"
+  },
+  "objective_combined_split": {
+    "train_sharpe": 0.8415,
+    "valid_sharpe": 2.1405,
+    "loss": -2.1405,
+    "n_train": 1174,
+    "n_valid": 398,
+    "backtest_file": "backtest-result-2026-12-07_17-19-22.zip",
+    "note": "联合回测20210101-20250630按平仓日拆分，与Hyperopt第83轮记录(train 0.8415 / valid 2.1405)一致；验证段沿用训练段累积的钱包和持仓，故与独立VALID回测数值不同。"
+  },
+  "supplement": {
+    "train": {
+      "n_long": 599,
+      "n_short": 586,
+      "profit_long_usdt": 7875.06,
+      "profit_short_usdt": -847.87,
+      "total_profit_usdt": 7027.2,
+      "fees_paid_usdt": 947.68,
+      "funding_fees_usdt": 1242.82,
+      "max_leverage": 1.0,
+      "ft_reported": {
+        "sharpe_closed_trades": 0.8786,
+        "cagr": 0.1729,
+        "max_drawdown_account": 0.1642,
+        "final_balance": 17027.2
+      },
+      "backtest_file": "backtest-result-2026-12-07_17-16-47.zip",
+      "days": 1278
+    },
+    "valid": {
+      "n_long": 174,
+      "n_short": 221,
+      "profit_long_usdt": 3904.98,
+      "profit_short_usdt": 737.92,
+      "total_profit_usdt": 4642.91,
+      "fees_paid_usdt": 274.04,
+      "funding_fees_usdt": 148.05,
+      "max_leverage": 1.0,
+      "ft_reported": {
+        "sharpe_closed_trades": 2.1097,
+        "cagr": 0.4674,
+        "max_drawdown_account": 0.0635,
+        "final_balance": 14642.91
+      },
+      "backtest_file": "backtest-result-2026-12-07_17-17-21.zip",
+      "days": 364
+    }
+  },
+  "deflated_sharpe": {
+    "valid_standalone_N150": {
+      "n_trials": 150,
+      "expected_max_sharpe_ann": 0.991,
+      "skew": 6.001,
+      "kurtosis": 55.91,
+      "T_days": 364,
+      "psr_vs_zero": 0.9962,
+      "dsr": 0.905
+    },
+    "valid_standalone_N458": {
+      "n_trials": 458,
+      "expected_max_sharpe_ann": 1.123,
+      "skew": 6.001,
+      "kurtosis": 55.91,
+      "T_days": 364,
+      "psr_vs_zero": 0.9962,
+      "dsr": 0.8707
+    },
+    "valid_objective_N150": {
+      "n_trials": 150,
+      "expected_max_sharpe_ann": 0.991,
+      "skew": 5.943,
+      "kurtosis": 55.74,
+      "T_days": 365,
+      "psr_vs_zero": 0.9987,
+      "dsr": 0.9467
+    },
+    "valid_objective_N458": {
+      "n_trials": 458,
+      "expected_max_sharpe_ann": 1.123,
+      "skew": 5.943,
+      "kurtosis": 55.74,
+      "T_days": 365,
+      "psr_vs_zero": 0.9987,
+      "dsr": 0.9234
+    },
+    "trial_valid_sharpe_mean": 1.453,
+    "trial_valid_sharpe_std": 0.371,
+    "note": "N150=仅Hyperopt轮数；N458=150轮Hyperopt + 307个研究模拟器配置 + 1次默认参数联合回测。试验间方差取150轮valid夏普的样本方差。"
+  }
+}

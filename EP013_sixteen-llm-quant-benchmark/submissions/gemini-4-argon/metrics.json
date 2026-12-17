@@ -1,0 +1,41 @@
+{
+  "model": "Gemini 4 Argon (Medium)",
+  "seed": 42,
+  "factors": [
+    "ir_med (115-bar 4h risk-adjusted log-return momentum / volatility)",
+    "st_rev (5-bar 4h short-term overreaction reversal / medium-term volatility)",
+    "signed_vol (38-bar vs 230-bar dollar-volume expansion impulse signed by momentum)",
+    "tail_asym (115-bar upside minus downside semi-volatility asymmetry)"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 60,
+  "strategy_family": "Cross-Sectional Risk-Adjusted Multi-Factor Long-Short (ArgonXSMultiFactor)",
+  "turnover_control": "4h周期降频 + 排名滞后带(exit_buffer=0.10) + 最短持仓21根K线(84h) + 最长持仓周期兑现164根K线(27.3d) + 收盘触发保护止损(stop_loss_pct=0.13)",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1823,
+    "sharpe": 0.6243,
+    "sortino": 1.1319,
+    "calmar": 0.7545,
+    "max_drawdown": 0.2416,
+    "win_rate": 0.446,
+    "profit_factor": 1.1083,
+    "turnover_per_year": 74.0926,
+    "n_trades": 1899,
+    "sharpe_net_of_costs": 0.6243
+  },
+  "valid": {
+    "ann_return": 0.7117,
+    "sharpe": 1.5173,
+    "sortino": 3.9644,
+    "calmar": 3.6513,
+    "max_drawdown": 0.1949,
+    "win_rate": 0.455,
+    "profit_factor": 1.3372,
+    "turnover_per_year": 108.0508,
+    "n_trades": 556,
+    "sharpe_net_of_costs": 1.5173
+  }
+}

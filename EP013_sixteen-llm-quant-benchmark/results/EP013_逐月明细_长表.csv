@@ -1,0 +1,289 @@
+﻿slug,vendor,model,month,is_terminal_force_bucket,n_trades,pnl_usdt,ret_pct,long_pnl_usdt,short_pnl_usdt,win_rate_pct,market_ret_pct
+gpt_6_sol,openai,GPT-6 Sol,2025-07,False,62,-303.39,-3.03,1049.27,-1352.66,43.5,26.48
+gpt_6_sol,openai,GPT-6 Sol,2025-08,False,65,-615.28,-6.15,-337.22,-278.06,47.7,4.87
+gpt_6_sol,openai,GPT-6 Sol,2025-09,False,54,677.4,6.77,555.66,121.74,61.1,0.57
+gpt_6_sol,openai,GPT-6 Sol,2025-10,False,74,-568.95,-5.69,-1001.56,432.6,44.6,-16.54
+gpt_6_sol,openai,GPT-6 Sol,2025-11,False,55,-191.13,-1.91,-644.32,453.19,50.9,-14.93
+gpt_6_sol,openai,GPT-6 Sol,2025-12,False,54,296.85,2.97,-117.42,414.28,61.1,-10.21
+gpt_6_sol,openai,GPT-6 Sol,2026-01,False,71,-53.2,-0.53,-84.34,31.14,45.1,-13.69
+gpt_6_sol,openai,GPT-6 Sol,2026-02,False,60,-281.31,-2.81,-981.03,699.72,56.7,-9.28
+gpt_6_sol,openai,GPT-6 Sol,2026-03,False,68,65.35,0.65,-41.06,106.41,57.4,-3.39
+gpt_6_sol,openai,GPT-6 Sol,2026-04,False,59,-172.41,-1.72,-47.31,-125.1,54.2,2.77
+gpt_6_sol,openai,GPT-6 Sol,2026-05,False,61,247.38,2.47,193.52,53.86,42.6,3.18
+gpt_6_sol,openai,GPT-6 Sol,2026-06,False,68,-930.78,-9.31,-1284.64,353.86,39.7,-20.93
+gpt_6_sol,openai,GPT-6 Sol,2026-07,False,51,52.36,0.52,112.84,-60.48,41.2,4.17
+gpt_6_sol,openai,GPT-6 Sol,2026-08,False,59,24.09,0.24,521.2,-497.11,57.6,18.83
+gpt_6_sol,openai,GPT-6 Sol,2026-09,False,69,654.34,6.54,1360.45,-706.12,55.1,32.4
+gpt_6_sol,openai,GPT-6 Sol,2026-10,False,63,351.29,3.51,-170.62,521.91,54.0,-16.15
+gpt_6_sol,openai,GPT-6 Sol,2026-11,False,65,-966.16,-9.66,-1544.54,578.38,38.5,-24.13
+gpt_6_sol,openai,GPT-6 Sol,2026-12,True,18,61.09,0.61,5.81,55.28,55.6,-0.43
+gpt_6_luna,openai,GPT-6 Luna,2025-07,False,33,99.54,1.0,872.83,-773.28,48.5,26.48
+gpt_6_luna,openai,GPT-6 Luna,2025-08,False,28,-334.86,-3.35,-180.08,-154.78,39.3,4.87
+gpt_6_luna,openai,GPT-6 Luna,2025-09,False,23,581.48,5.81,522.38,59.1,60.9,0.57
+gpt_6_luna,openai,GPT-6 Luna,2025-10,False,43,80.91,0.81,-326.19,407.1,41.9,-16.54
+gpt_6_luna,openai,GPT-6 Luna,2025-11,False,31,-656.6,-6.57,-807.34,150.74,32.3,-14.93
+gpt_6_luna,openai,GPT-6 Luna,2025-12,False,29,-79.01,-0.79,-292.92,213.91,41.4,-10.21
+gpt_6_luna,openai,GPT-6 Luna,2026-01,False,37,68.68,0.69,181.69,-113.0,56.8,-13.69
+gpt_6_luna,openai,GPT-6 Luna,2026-02,False,39,-339.19,-3.39,-856.6,517.41,46.2,-9.28
+gpt_6_luna,openai,GPT-6 Luna,2026-03,False,30,69.61,0.7,-47.29,116.9,40.0,-3.39
+gpt_6_luna,openai,GPT-6 Luna,2026-04,False,30,-163.2,-1.63,-15.67,-147.54,46.7,2.77
+gpt_6_luna,openai,GPT-6 Luna,2026-05,False,26,108.18,1.08,134.61,-26.43,46.2,3.18
+gpt_6_luna,openai,GPT-6 Luna,2026-06,False,38,228.78,2.29,-334.98,563.75,44.7,-20.93
+gpt_6_luna,openai,GPT-6 Luna,2026-07,False,31,33.03,0.33,130.12,-97.1,35.5,4.17
+gpt_6_luna,openai,GPT-6 Luna,2026-08,False,25,-266.62,-2.67,250.13,-516.75,48.0,18.83
+gpt_6_luna,openai,GPT-6 Luna,2026-09,False,39,747.06,7.47,1289.02,-541.96,46.2,32.4
+gpt_6_luna,openai,GPT-6 Luna,2026-10,False,40,459.67,4.6,149.32,310.34,42.5,-16.15
+gpt_6_luna,openai,GPT-6 Luna,2026-11,False,41,-919.55,-9.2,-1442.6,523.05,31.7,-24.13
+gpt_6_luna,openai,GPT-6 Luna,2026-12,True,14,63.87,0.64,65.47,-1.6,50.0,-0.43
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-07,False,13,-606.39,-6.06,-263.81,-342.58,0.0,26.48
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-08,False,6,-185.53,-1.86,-185.53,0.0,0.0,4.87
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-09,False,9,-37.82,-0.38,-37.82,0.0,33.3,0.57
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-10,False,4,-124.28,-1.24,-45.44,-78.84,0.0,-16.54
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-11,False,9,-115.37,-1.15,165.4,-280.77,11.1,-14.93
+gpt_6_1_sol,openai,GPT-6.1 Sol,2025-12,False,3,-125.43,-1.25,0.0,-125.43,0.0,-10.21
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-01,False,14,403.77,4.04,-15.78,419.55,78.6,-13.69
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-02,False,4,-136.17,-1.36,-17.11,-119.06,0.0,-9.28
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-03,False,8,256.83,2.57,0.0,256.83,62.5,-3.39
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-04,False,10,661.65,6.62,0.0,661.65,80.0,2.77
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-05,False,9,-188.48,-1.88,-148.57,-39.91,11.1,3.18
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-06,False,5,70.93,0.71,81.44,-10.51,60.0,-20.93
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-07,False,7,-109.97,-1.1,-43.26,-66.71,42.9,4.17
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-08,False,14,-106.95,-1.07,-88.22,-18.73,35.7,18.83
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-09,False,6,-268.89,-2.69,-268.89,0.0,0.0,32.4
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-10,False,16,390.13,3.9,390.13,0.0,50.0,-16.15
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-11,False,1,86.82,0.87,86.82,0.0,100.0,-24.13
+gpt_6_1_sol,openai,GPT-6.1 Sol,2026-12,True,20,1641.01,16.41,0.0,1641.01,100.0,-0.43
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-07,False,21,-1781.15,-17.81,0.0,-1781.15,19.0,26.48
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-08,False,3,-110.5,-1.1,-106.25,-4.24,33.3,4.87
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-09,False,6,-68.15,-0.68,-68.15,0.0,33.3,0.57
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-10,False,19,-271.63,-2.72,-271.63,0.0,42.1,-16.54
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-11,False,5,-143.15,-1.43,150.93,-294.08,40.0,-14.93
+gpt_6_1_terra,openai,GPT-6.1 Terra,2025-12,False,2,-69.41,-0.69,0.0,-69.41,50.0,-10.21
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-01,False,1,-24.6,-0.25,0.0,-24.6,0.0,-13.69
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-02,False,3,-123.87,-1.24,-123.87,0.0,0.0,-9.28
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-03,False,0,0.0,0.0,0.0,0.0,0.0,-3.39
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-04,False,3,368.19,3.68,0.0,368.19,100.0,2.77
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-05,False,15,1550.66,15.51,-55.33,1605.99,73.3,3.18
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-06,False,13,-690.93,-6.91,-690.93,0.0,30.8,-20.93
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-07,False,4,412.83,4.13,53.6,359.23,75.0,4.17
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-08,False,15,-875.42,-8.75,-112.52,-762.9,13.3,18.83
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-09,False,11,166.24,1.66,0.0,166.24,54.5,32.4
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-10,False,2,-104.87,-1.05,-104.87,0.0,0.0,-16.15
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-11,False,21,-785.5,-7.86,-785.5,0.0,23.8,-24.13
+gpt_6_1_terra,openai,GPT-6.1 Terra,2026-12,True,20,419.71,4.2,0.0,419.71,75.0,-0.43
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-07,False,38,123.24,1.23,821.64,-698.4,47.4,26.48
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-08,False,31,-126.96,-1.27,50.78,-177.74,45.2,4.87
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-09,False,30,-233.82,-2.34,-108.64,-125.18,43.3,0.57
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-10,False,34,272.19,2.72,-234.41,506.6,58.8,-16.54
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-11,False,32,-242.83,-2.43,-245.43,2.6,40.6,-14.93
+gpt_6_2_astra,openai,GPT-6.2 Astra,2025-12,False,27,369.46,3.69,-135.34,504.8,63.0,-10.21
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-01,False,36,309.65,3.1,91.79,217.86,69.4,-13.69
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-02,False,24,142.49,1.42,-215.8,358.29,58.3,-9.28
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-03,False,35,140.21,1.4,27.17,113.05,51.4,-3.39
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-04,False,29,53.16,0.53,60.52,-7.36,55.2,2.77
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-05,False,37,36.23,0.36,56.81,-20.58,45.9,3.18
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-06,False,29,-53.84,-0.54,-345.21,291.37,44.8,-20.93
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-07,False,26,-14.05,-0.14,-13.46,-0.59,61.5,4.17
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-08,False,50,-74.02,-0.74,401.23,-475.25,54.0,18.83
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-09,False,42,428.15,4.28,753.51,-325.36,50.0,32.4
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-10,False,36,3.75,0.04,-173.26,177.01,55.6,-16.15
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-11,False,25,94.32,0.94,-414.1,508.42,48.0,-24.13
+gpt_6_2_astra,openai,GPT-6.2 Astra,2026-12,True,14,277.33,2.77,-13.05,290.38,64.3,-0.43
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-07,False,5,-541.51,-5.42,0.0,-541.51,0.0,26.48
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-08,False,2,57.27,0.57,57.27,0.0,100.0,4.87
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-09,False,5,111.36,1.11,189.04,-77.68,60.0,0.57
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-10,False,6,-224.71,-2.25,-236.0,11.29,33.3,-16.54
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-11,False,12,239.42,2.39,2.24,237.19,50.0,-14.93
+gpt_6_2_sol,openai,GPT-6.2 Sol,2025-12,False,4,36.32,0.36,-3.53,39.85,50.0,-10.21
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-01,False,19,-489.38,-4.89,-328.8,-160.57,42.1,-13.69
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-02,False,10,326.02,3.26,-202.54,528.56,60.0,-9.28
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-03,False,9,-74.18,-0.74,-32.36,-41.82,44.4,-3.39
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-04,False,15,-19.38,-0.19,-97.78,78.4,33.3,2.77
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-05,False,9,-213.43,-2.13,-68.58,-144.85,11.1,3.18
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-06,False,6,-297.73,-2.98,-252.68,-45.05,16.7,-20.93
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-07,False,5,26.51,0.27,0.0,26.51,40.0,4.17
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-08,False,11,126.01,1.26,253.53,-127.52,45.5,18.83
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-09,False,8,-3.99,-0.04,362.86,-366.85,37.5,32.4
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-10,False,9,371.34,3.71,408.48,-37.14,44.4,-16.15
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-11,False,10,-99.69,-1.0,-373.46,273.76,40.0,-24.13
+gpt_6_2_sol,openai,GPT-6.2 Sol,2026-12,True,10,597.29,5.97,50.85,546.43,90.0,-0.43
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-07,False,64,135.54,1.36,193.19,-57.65,46.9,26.48
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-08,False,62,-43.69,-0.44,123.86,-167.55,32.3,4.87
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-09,False,44,-59.11,-0.59,-97.25,38.14,43.2,0.57
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-10,False,40,-344.53,-3.45,-196.0,-148.53,40.0,-16.54
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-11,False,45,555.23,5.55,389.77,165.46,48.9,-14.93
+gpt_6_3_astra,openai,GPT-6.3 Astra,2025-12,False,26,-93.43,-0.93,-114.35,20.92,38.5,-10.21
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-01,False,51,235.6,2.36,77.68,157.92,51.0,-13.69
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-02,False,19,23.74,0.24,-53.48,77.22,47.4,-9.28
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-03,False,60,-287.57,-2.88,-202.41,-85.16,35.0,-3.39
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-04,False,64,-416.19,-4.16,-175.94,-240.24,29.7,2.77
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-05,False,78,311.2,3.11,364.81,-53.6,43.6,3.18
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-06,False,28,428.68,4.29,51.51,377.17,64.3,-20.93
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-07,False,60,-95.0,-0.95,-51.96,-43.04,35.0,4.17
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-08,False,68,577.56,5.78,673.98,-96.42,48.5,18.83
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-09,False,67,130.64,1.31,252.63,-121.99,40.3,32.4
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-10,False,41,-157.99,-1.58,-78.31,-79.67,26.8,-16.15
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-11,False,12,97.41,0.97,0.0,97.41,83.3,-24.13
+gpt_6_3_astra,openai,GPT-6.3 Astra,2026-12,True,0,0.0,0.0,0.0,0.0,0.0,-0.43
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-07,False,13,-258.27,-2.58,1405.74,-1664.01,46.2,26.48
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-08,False,22,539.08,5.39,441.0,98.09,77.3,4.87
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-09,False,27,-278.24,-2.78,-359.59,81.35,40.7,0.57
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-10,False,25,-287.89,-2.88,-924.2,636.31,40.0,-16.54
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-11,False,34,-425.56,-4.26,-931.05,505.49,35.3,-14.93
+claude_fable_5_1,anthropic,Claude Fable 5.1,2025-12,False,26,98.62,0.99,-348.43,447.05,50.0,-10.21
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-01,False,28,-464.21,-4.64,-338.78,-125.43,53.6,-13.69
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-02,False,26,400.11,4.0,-611.0,1011.11,53.8,-9.28
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-03,False,31,-149.28,-1.49,27.48,-176.76,25.8,-3.39
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-04,False,27,-72.72,-0.73,-138.97,66.25,55.6,2.77
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-05,False,33,113.61,1.14,270.34,-156.73,45.5,3.18
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-06,False,20,-18.03,-0.18,-592.16,574.13,40.0,-20.93
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-07,False,27,-373.68,-3.74,-412.9,39.22,40.7,4.17
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-08,False,27,-363.69,-3.64,374.61,-738.3,37.0,18.83
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-09,False,24,-484.77,-4.85,770.35,-1255.13,45.8,32.4
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-10,False,28,-99.07,-0.99,-64.43,-34.64,46.4,-16.15
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-11,False,30,-851.59,-8.52,-1393.16,541.57,40.0,-24.13
+claude_fable_5_1,anthropic,Claude Fable 5.1,2026-12,True,19,7.16,0.07,-127.86,135.03,47.4,-0.43
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-07,False,51,-683.43,-6.83,72.78,-756.21,35.3,26.48
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-08,False,35,-101.53,-1.02,110.62,-212.15,40.0,4.87
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-09,False,28,495.58,4.96,377.79,117.79,60.7,0.57
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-10,False,37,-290.53,-2.91,-509.67,219.14,35.1,-16.54
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-11,False,31,573.9,5.74,-263.19,837.09,61.3,-14.93
+claude_fable_5_2,anthropic,Claude Fable 5.2,2025-12,False,36,-189.59,-1.9,-397.89,208.3,44.4,-10.21
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-01,False,30,-452.18,-4.52,-298.68,-153.5,36.7,-13.69
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-02,False,32,253.47,2.53,-263.22,516.69,40.6,-9.28
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-03,False,46,-65.47,-0.65,-189.17,123.7,45.7,-3.39
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-04,False,42,-329.27,-3.29,-74.71,-254.56,38.1,2.77
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-05,False,51,226.01,2.26,142.91,83.1,58.8,3.18
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-06,False,33,414.28,4.14,-15.16,429.45,60.6,-20.93
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-07,False,29,200.44,2.0,220.26,-19.82,44.8,4.17
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-08,False,54,-89.93,-0.9,214.14,-304.07,38.9,18.83
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-09,False,53,315.33,3.15,675.71,-360.37,39.6,32.4
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-10,False,43,-202.1,-2.02,-416.3,214.2,39.5,-16.15
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-11,False,41,48.88,0.49,-630.13,679.02,46.3,-24.13
+claude_fable_5_2,anthropic,Claude Fable 5.2,2026-12,True,11,206.82,2.07,-40.91,247.73,63.6,-0.43
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-07,False,43,-126.59,-1.27,934.03,-1060.61,41.9,26.48
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-08,False,43,448.01,4.48,432.67,15.34,55.8,4.87
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-09,False,38,-8.82,-0.09,2.29,-11.11,39.5,0.57
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-10,False,60,-1082.43,-10.82,-1461.4,378.97,45.0,-16.54
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-11,False,45,-356.56,-3.57,-796.13,439.57,40.0,-14.93
+claude_opus_5_5,anthropic,Claude Opus 5.5,2025-12,False,57,-4.14,-0.04,-405.62,401.48,47.4,-10.21
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-01,False,54,-239.82,-2.4,-334.35,94.53,46.3,-13.69
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-02,False,41,-219.97,-2.2,-928.45,708.48,46.3,-9.28
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-03,False,59,-266.79,-2.67,-265.63,-1.16,33.9,-3.39
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-04,False,55,-91.99,-0.92,64.47,-156.46,47.3,2.77
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-05,False,51,-55.35,-0.55,2.39,-57.73,45.1,3.18
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-06,False,45,486.6,4.87,-381.29,867.89,57.8,-20.93
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-07,False,47,358.24,3.58,194.67,163.58,59.6,4.17
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-08,False,54,-213.52,-2.14,339.14,-552.66,42.6,18.83
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-09,False,53,86.18,0.86,951.08,-864.91,41.5,32.4
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-10,False,58,311.81,3.12,-224.13,535.94,46.6,-16.15
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-11,False,51,-563.23,-5.63,-1239.81,676.58,43.1,-24.13
+claude_opus_5_5,anthropic,Claude Opus 5.5,2026-12,True,18,-73.45,-0.73,-125.07,51.62,44.4,-0.43
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-07,False,32,476.66,4.77,1270.73,-794.06,56.2,26.48
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-08,False,37,81.26,0.81,84.96,-3.7,54.1,4.87
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-09,False,33,431.44,4.31,343.15,88.29,57.6,0.57
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-10,False,48,206.17,2.06,-634.55,840.72,52.1,-16.54
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-11,False,39,-837.32,-8.37,-926.65,89.32,33.3,-14.93
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2025-12,False,34,-243.67,-2.44,-749.02,505.35,38.2,-10.21
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-01,False,41,-96.33,-0.96,-105.12,8.79,43.9,-13.69
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-02,False,41,-1078.15,-10.78,-1598.5,520.35,36.6,-9.28
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-03,False,34,-252.5,-2.52,-74.23,-178.26,50.0,-3.39
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-04,False,42,8.16,0.08,79.32,-71.16,40.5,2.77
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-05,False,42,-92.12,-0.92,-71.46,-20.66,40.5,3.18
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-06,False,44,-222.59,-2.23,-572.41,349.81,40.9,-20.93
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-07,False,33,-13.12,-0.13,49.4,-62.52,54.5,4.17
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-08,False,40,-407.6,-4.08,280.58,-688.18,52.5,18.83
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-09,False,42,-334.54,-3.35,608.18,-942.72,38.1,32.4
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-10,False,39,-450.1,-4.5,-511.19,61.09,43.6,-16.15
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-11,False,48,-302.01,-3.02,-887.72,585.71,45.8,-24.13
+claude_sonnet_5_5,anthropic,Claude Sonnet 5.5,2026-12,True,18,-96.57,-0.97,-76.78,-19.79,44.4,-0.43
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-07,False,6,249.8,2.5,588.32,-338.52,66.7,26.48
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-08,False,8,-72.08,-0.72,-36.76,-35.31,50.0,4.87
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-09,False,7,-132.47,-1.32,-20.29,-112.18,42.9,0.57
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-10,False,10,-219.07,-2.19,-370.16,151.09,40.0,-16.54
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-11,False,17,-648.59,-6.49,-796.86,148.26,35.3,-14.93
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2025-12,False,9,-67.67,-0.68,-141.01,73.34,55.6,-10.21
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-01,False,13,-14.16,-0.14,-177.41,163.25,61.5,-13.69
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-02,False,12,-466.26,-4.66,-652.49,186.23,33.3,-9.28
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-03,False,16,-660.9,-6.61,-672.51,11.61,43.8,-3.39
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-04,False,13,-37.75,-0.38,-39.87,2.12,53.8,2.77
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-05,False,13,-132.99,-1.33,-142.24,9.25,38.5,3.18
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-06,False,14,-360.3,-3.6,-455.93,95.63,28.6,-20.93
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-07,False,10,-185.34,-1.85,-149.65,-35.69,30.0,4.17
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-08,False,8,-100.03,-1.0,83.75,-183.78,50.0,18.83
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-09,False,8,334.81,3.35,546.07,-211.26,37.5,32.4
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-10,False,9,73.69,0.74,307.53,-233.84,55.6,-16.15
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-11,False,13,-251.38,-2.51,-494.83,243.45,46.2,-24.13
+claude_haiku_5_5,anthropic,Claude Haiku 5.5,2026-12,True,12,116.77,1.17,-41.58,158.35,58.3,-0.43
+gemini_4_argon,google,Gemini 4 Argon,2025-07,False,40,-86.49,-0.86,470.36,-556.85,42.5,26.48
+gemini_4_argon,google,Gemini 4 Argon,2025-08,False,42,303.43,3.03,299.99,3.44,59.5,4.87
+gemini_4_argon,google,Gemini 4 Argon,2025-09,False,37,66.61,0.67,-28.24,94.85,45.9,0.57
+gemini_4_argon,google,Gemini 4 Argon,2025-10,False,47,-43.27,-0.43,-421.1,377.83,48.9,-16.54
+gemini_4_argon,google,Gemini 4 Argon,2025-11,False,39,-250.5,-2.5,-634.92,384.42,35.9,-14.93
+gemini_4_argon,google,Gemini 4 Argon,2025-12,False,40,-70.43,-0.7,-359.15,288.72,42.5,-10.21
+gemini_4_argon,google,Gemini 4 Argon,2026-01,False,50,-294.88,-2.95,-281.99,-12.89,42.0,-13.69
+gemini_4_argon,google,Gemini 4 Argon,2026-02,False,51,-579.61,-5.8,-624.07,44.46,33.3,-9.28
+gemini_4_argon,google,Gemini 4 Argon,2026-03,False,39,-149.74,-1.5,-174.62,24.88,33.3,-3.39
+gemini_4_argon,google,Gemini 4 Argon,2026-04,False,46,-143.99,-1.44,-58.79,-85.2,41.3,2.77
+gemini_4_argon,google,Gemini 4 Argon,2026-05,False,38,-33.87,-0.34,-3.88,-29.99,44.7,3.18
+gemini_4_argon,google,Gemini 4 Argon,2026-06,False,39,222.65,2.23,-161.42,384.06,41.0,-20.93
+gemini_4_argon,google,Gemini 4 Argon,2026-07,False,33,284.32,2.84,197.79,86.54,63.6,4.17
+gemini_4_argon,google,Gemini 4 Argon,2026-08,False,42,-566.9,-5.67,57.47,-624.38,42.9,18.83
+gemini_4_argon,google,Gemini 4 Argon,2026-09,False,42,406.92,4.07,818.35,-411.43,47.6,32.4
+gemini_4_argon,google,Gemini 4 Argon,2026-10,False,59,93.5,0.94,-154.76,248.26,49.2,-16.15
+gemini_4_argon,google,Gemini 4 Argon,2026-11,False,51,-404.12,-4.04,-843.73,439.61,45.1,-24.13
+gemini_4_argon,google,Gemini 4 Argon,2026-12,True,12,6.67,0.07,60.45,-53.78,50.0,-0.43
+gemini_4_carbon,google,Gemini 4 Carbon,2025-07,False,39,326.54,3.27,1558.35,-1231.81,51.3,26.48
+gemini_4_carbon,google,Gemini 4 Carbon,2025-08,False,31,83.33,0.83,-64.91,148.23,58.1,4.87
+gemini_4_carbon,google,Gemini 4 Carbon,2025-09,False,31,244.29,2.44,336.06,-91.77,41.9,0.57
+gemini_4_carbon,google,Gemini 4 Carbon,2025-10,False,41,-885.21,-8.85,-1329.08,443.87,48.8,-16.54
+gemini_4_carbon,google,Gemini 4 Carbon,2025-11,False,30,1019.51,10.2,-181.78,1201.3,60.0,-14.93
+gemini_4_carbon,google,Gemini 4 Carbon,2025-12,False,41,-538.66,-5.39,-796.45,257.79,36.6,-10.21
+gemini_4_carbon,google,Gemini 4 Carbon,2026-01,False,40,-1015.34,-10.15,-666.74,-348.61,30.0,-13.69
+gemini_4_carbon,google,Gemini 4 Carbon,2026-02,False,29,379.19,3.79,-631.2,1010.39,41.4,-9.28
+gemini_4_carbon,google,Gemini 4 Carbon,2026-03,False,40,-179.68,-1.8,-204.94,25.26,45.0,-3.39
+gemini_4_carbon,google,Gemini 4 Carbon,2026-04,False,37,-158.27,-1.58,-102.3,-55.96,40.5,2.77
+gemini_4_carbon,google,Gemini 4 Carbon,2026-05,False,35,-123.94,-1.24,66.99,-190.93,48.6,3.18
+gemini_4_carbon,google,Gemini 4 Carbon,2026-06,False,24,302.36,3.02,116.52,185.84,41.7,-20.93
+gemini_4_carbon,google,Gemini 4 Carbon,2026-07,False,35,242.73,2.43,13.19,229.54,40.0,4.17
+gemini_4_carbon,google,Gemini 4 Carbon,2026-08,False,37,-1022.3,-10.22,416.63,-1438.93,45.9,18.83
+gemini_4_carbon,google,Gemini 4 Carbon,2026-09,False,47,-529.07,-5.29,499.13,-1028.2,40.4,32.4
+gemini_4_carbon,google,Gemini 4 Carbon,2026-10,False,43,575.24,5.75,263.39,311.85,51.2,-16.15
+gemini_4_carbon,google,Gemini 4 Carbon,2026-11,False,37,30.04,0.3,-959.72,989.76,35.1,-24.13
+gemini_4_carbon,google,Gemini 4 Carbon,2026-12,True,12,69.68,0.7,-96.98,166.66,50.0,-0.43
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-07,False,35,-248.55,-2.49,1242.36,-1490.91,57.1,26.48
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-08,False,40,-86.19,-0.86,154.72,-240.91,55.0,4.87
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-09,False,38,458.08,4.58,262.24,195.84,57.9,0.57
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-10,False,45,-464.01,-4.64,-862.26,398.25,42.2,-16.54
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-11,False,42,-316.03,-3.16,-759.59,443.56,40.5,-14.93
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2025-12,False,43,-386.78,-3.87,-735.94,349.16,41.9,-10.21
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-01,False,44,3.46,0.03,0.93,2.53,47.7,-13.69
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-02,False,38,-507.7,-5.08,-1120.16,612.46,44.7,-9.28
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-03,False,41,-255.55,-2.56,-80.71,-174.84,46.3,-3.39
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-04,False,39,-319.71,-3.2,-195.92,-123.79,41.0,2.77
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-05,False,42,-70.99,-0.71,-9.99,-60.99,45.2,3.18
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-06,False,39,-237.78,-2.38,-458.87,221.09,46.2,-20.93
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-07,False,44,-184.17,-1.84,-119.51,-64.67,50.0,4.17
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-08,False,38,131.67,1.32,682.98,-551.31,52.6,18.83
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-09,False,40,572.46,5.72,1111.93,-539.46,57.5,32.4
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-10,False,40,-146.61,-1.47,-550.44,403.83,50.0,-16.15
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-11,False,40,-496.54,-4.97,-1148.41,651.87,40.0,-24.13
+gemini_4_hydrogen,google,Gemini 4 Hydrogen,2026-12,True,19,-96.29,-0.96,-40.53,-55.76,42.1,-0.43
+gemini_4_neon,google,Gemini 4 Neon,2025-07,False,113,-49.27,-0.49,1271.16,-1320.44,42.5,26.48
+gemini_4_neon,google,Gemini 4 Neon,2025-08,False,96,81.23,0.81,44.52,36.71,44.8,4.87
+gemini_4_neon,google,Gemini 4 Neon,2025-09,False,87,791.83,7.92,452.71,339.12,51.7,0.57
+gemini_4_neon,google,Gemini 4 Neon,2025-10,False,87,-258.29,-2.58,-815.53,557.24,55.2,-16.54
+gemini_4_neon,google,Gemini 4 Neon,2025-11,False,65,244.93,2.45,-620.27,865.2,50.8,-14.93
+gemini_4_neon,google,Gemini 4 Neon,2025-12,False,86,119.34,1.19,-501.83,621.17,43.0,-10.21
+gemini_4_neon,google,Gemini 4 Neon,2026-01,False,121,-170.86,-1.71,-406.65,235.79,44.6,-13.69
+gemini_4_neon,google,Gemini 4 Neon,2026-02,False,66,285.64,2.86,-574.37,860.01,51.5,-9.28
+gemini_4_neon,google,Gemini 4 Neon,2026-03,False,99,214.72,2.15,-65.92,280.65,46.5,-3.39
+gemini_4_neon,google,Gemini 4 Neon,2026-04,False,100,-328.84,-3.29,-59.77,-269.07,34.0,2.77
+gemini_4_neon,google,Gemini 4 Neon,2026-05,False,103,-131.55,-1.32,-64.0,-67.55,43.7,3.18
+gemini_4_neon,google,Gemini 4 Neon,2026-06,False,81,254.55,2.55,-777.96,1032.51,44.4,-20.93
+gemini_4_neon,google,Gemini 4 Neon,2026-07,False,97,557.38,5.57,426.58,130.8,48.5,4.17
+gemini_4_neon,google,Gemini 4 Neon,2026-08,False,93,-121.08,-1.21,748.31,-869.38,37.6,18.83
+gemini_4_neon,google,Gemini 4 Neon,2026-09,False,104,497.68,4.98,1673.36,-1175.69,38.5,32.4
+gemini_4_neon,google,Gemini 4 Neon,2026-10,False,106,472.16,4.72,-311.02,783.18,34.9,-16.15
+gemini_4_neon,google,Gemini 4 Neon,2026-11,False,103,-255.96,-2.56,-1700.52,1444.56,48.5,-24.13
+gemini_4_neon,google,Gemini 4 Neon,2026-12,True,19,189.68,1.9,113.93,75.75,63.2,-0.43

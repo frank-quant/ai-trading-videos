@@ -1,0 +1,34 @@
+{
+  "strategy_name": "XSTrendLS",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.35
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "vol_days": 30,
+      "vol_target": 0.8,
+      "exit_buffer": 0.32,
+      "high_days": 201,
+      "high_weight": 0.86,
+      "max_hold_days": 22,
+      "min_hold": 14,
+      "mom_days": 114,
+      "n_long": 7,
+      "n_short": 6
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-07 15:47:04.834772+00:00"
+}

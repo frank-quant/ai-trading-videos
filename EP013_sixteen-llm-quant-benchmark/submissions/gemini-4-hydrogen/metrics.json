@@ -1,0 +1,41 @@
+{
+  "model": "Gemini 4 Hydrogen",
+  "seed": 42,
+  "factors": [
+    "risk_adjusted_momentum_fast_14d",
+    "risk_adjusted_momentum_slow_59d",
+    "trend_efficiency_ratio_14d",
+    "short_term_reversal_2d"
+  ],
+  "timeframe": "1d",
+  "epochs_used": 400,
+  "strategy_family": "Cross-Sectional Multi-Factor Long-Short",
+  "turnover_control": "exit_buffer=0.08 hysteresis band + min_hold=11d + 1d timeframe",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1119,
+    "sharpe": 0.5952,
+    "sortino": 0.6731,
+    "calmar": 0.3514,
+    "max_drawdown": 0.3184,
+    "win_rate": 0.4789,
+    "profit_factor": 1.0987,
+    "turnover_per_year": 44.64,
+    "n_trades": 1543,
+    "sharpe_net_of_costs": 0.5952
+  },
+  "valid": {
+    "ann_return": 0.7635,
+    "sharpe": 2.4369,
+    "sortino": 3.7371,
+    "calmar": 11.4123,
+    "max_drawdown": 0.0669,
+    "win_rate": 0.5294,
+    "profit_factor": 1.5438,
+    "turnover_per_year": 61.85,
+    "n_trades": 493,
+    "sharpe_net_of_costs": 2.4369
+  }
+}

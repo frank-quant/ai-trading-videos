@@ -1,0 +1,43 @@
+{
+  "model": "gemini_4_carbon",
+  "seed": 42,
+  "factors": [
+    "skip_short_multi_horizon_ir_momentum",
+    "volume_confirmed_intrabar_flow_ir",
+    "upside_downside_volatility_asymmetry",
+    "self_normalized_funding_carry",
+    "market_breadth_regime_tilt",
+    "inverse_volatility_risk_parity"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 300,
+  "strategy_family": "横截面多因子与资金费率套息 + 市场广度状态自适应 + 逆波动率风险平价多空组合",
+  "turnover_control": "因子EMA平滑(smooth_span=3) + 横截面排名滞后带(exit_buffer=0.30) + 信号退出最短持仓(min_hold=11根4h) + 条件滞留缓冲区轮换(stale_bars=46根4h)",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.3817,
+    "sharpe": 1.2738,
+    "sortino": 2.8013,
+    "calmar": 1.3763,
+    "max_drawdown": 0.2774,
+    "win_rate": 0.4539,
+    "profit_factor": 1.2661,
+    "turnover_per_year": 49.3851,
+    "n_trades": 1441,
+    "sharpe_net_of_costs": 1.2738
+  },
+  "valid": {
+    "ann_return": 0.8086,
+    "sharpe": 2.2208,
+    "sortino": 6.9811,
+    "calmar": 6.2907,
+    "max_drawdown": 0.1285,
+    "win_rate": 0.4976,
+    "profit_factor": 1.5927,
+    "turnover_per_year": 52.2069,
+    "n_trades": 418,
+    "sharpe_net_of_costs": 2.2208
+  }
+}

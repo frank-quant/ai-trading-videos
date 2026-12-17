@@ -1,0 +1,42 @@
+{
+  "model": "gpt_6_2_astra",
+  "seed": 42,
+  "factors": [
+    "risk_scaled_skip_momentum",
+    "risk_scaled_2d_reversal",
+    "negative_5d_settled_funding",
+    "21d_market_breadth",
+    "21d_realized_volatility_sizing"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 78,
+  "strategy_family": "横截面资金费率与趋势回调，带市场广度风控",
+  "turnover_control": "每日两次决策，入场和离场采用不同排名阈值",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1126679034333713,
+    "sharpe": 0.8092446634725393,
+    "sortino": 1.5021376104910524,
+    "calmar": 0.9002520999223506,
+    "max_drawdown": 0.1251515030546324,
+    "win_rate": 0.4592,
+    "profit_factor": 1.1649629496593528,
+    "turnover_per_year": 26.000001120511747,
+    "n_trades": 1250,
+    "sharpe_net_of_costs": 0.8092446634725393
+  },
+  "valid": {
+    "ann_return": 0.16405426380498844,
+    "sharpe": 1.3752803975140369,
+    "sortino": 2.370123237992284,
+    "calmar": 2.1465027420626313,
+    "max_drawdown": 0.07642862997106836,
+    "win_rate": 0.5697115384615384,
+    "profit_factor": 1.2656800929425405,
+    "turnover_per_year": 27.18238007888618,
+    "n_trades": 416,
+    "sharpe_net_of_costs": 1.3752803975140369
+  }
+}

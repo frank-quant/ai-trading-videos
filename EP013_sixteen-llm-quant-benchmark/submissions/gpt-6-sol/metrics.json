@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6-sol",
+  "seed": 42,
+  "factors": [
+    "volatility_scaled_83bar_log_momentum",
+    "6bar_reversal_adjustment",
+    "cross_sectional_rank"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 40,
+  "strategy_family": "cross-sectional relative trend",
+  "turnover_control": "4h周期、0.19排名退出缓冲、至少持有36根K线；保护性退出不受持有期限制",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": -0.06958031505787399,
+    "sharpe": -0.3169799768636203,
+    "sortino": -0.38731115983941145,
+    "calmar": -0.14363037272620852,
+    "max_drawdown": 0.48444012040899986,
+    "win_rate": 0.4760686883449032,
+    "profit_factor": 0.9568416250209755,
+    "turnover_per_year": 54.179850551816756,
+    "n_trades": 2737,
+    "sharpe_net_of_costs": -0.3169799768636203
+  },
+  "valid": {
+    "ann_return": 0.630616353331533,
+    "sharpe": 2.0756021806873006,
+    "sortino": 3.8016950576758473,
+    "calmar": 6.851350360844737,
+    "max_drawdown": 0.09204263686987701,
+    "win_rate": 0.5352798053527981,
+    "profit_factor": 1.3692007844816645,
+    "turnover_per_year": 82.63618596348901,
+    "n_trades": 822,
+    "sharpe_net_of_costs": 2.0756021806873006
+  }
+}

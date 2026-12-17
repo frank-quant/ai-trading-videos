@@ -1,0 +1,40 @@
+{
+  "model": "claude-sonnet-5-5",
+  "seed": 42,
+  "factors": [
+    "vol_adjusted_momentum(126x4h)",
+    "short_term_reversal(10x4h)"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 400,
+  "strategy_family": "横截面动量+短期反转多空(6多/2空)",
+  "turnover_control": "exit_buffer=0.36滞后带 + min_hold=46根4h(约7.7天)",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "funding_note": "Freqtrade期货回测自动读取funding_rate数据计入；未单独核验",
+  "train": {
+    "ann_return": 0.1932,
+    "sharpe": 0.627,
+    "sortino": 0.862,
+    "calmar": 0.707,
+    "max_drawdown": -0.2732,
+    "win_rate": 0.4982,
+    "profit_factor": 1.103,
+    "turnover_per_year": 63.42,
+    "n_trades": 1678,
+    "sharpe_net_of_costs": 0.627
+  },
+  "valid": {
+    "ann_return": 0.8049,
+    "sharpe": 2.801,
+    "sortino": 5.488,
+    "calmar": 7.465,
+    "max_drawdown": -0.1078,
+    "win_rate": 0.5427,
+    "profit_factor": 1.544,
+    "turnover_per_year": 67.69,
+    "n_trades": 527,
+    "sharpe_net_of_costs": 2.801
+  }
+}

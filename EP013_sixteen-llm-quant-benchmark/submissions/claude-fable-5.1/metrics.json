@@ -1,0 +1,119 @@
+{
+  "model": "claude_fable_5_1",
+  "seed": 42,
+  "factors": [
+    "volmom: 波动率标准化的 114 日(684 根 4h)对数动量 sum(lr)/(std(lr)*sqrt(L))",
+    "hpv: 距 201 日(1206 根 4h)最高点的对数回撤 / (std(lr)*sqrt(L))，权重 0.86",
+    "score = volmom + 0.86*hpv，脚手架横截面百分位排名 + shift(1)"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 400,
+  "strategy_family": "横截面中期趋势/动量多空（cross-sectional trend long-short），多 7 / 空 6，波动率目标配仓，1x 逐仓",
+  "turnover_control": "滞后带 exit_buffer=0.32（进榜才开、掉出阈值-0.32 才平）+ 最短持仓 14 根 4h + 最长持仓 22 天（到期实现盈亏、信号仍在则重开）；4h 周期；验证段年换手(开+平名义/初始资金)≈50",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "_metric_definitions": {
+    "口径": "与 EP004ValidLoss 一致：按交易平仓日归集 profit_abs（已扣手续费与资金费），除以初始资金 10000 得日收益，无交易日补 0，日历区间两端包含（TRAIN 2021-01-01..2024-07-01，VALID 2024-07-01..2025-06-30），夏普=mean/std*sqrt(365)。",
+    "ann_return": "区间内日收益之和 / (区间天数/365)，以初始资金为分母的简单（非复利）年化收益率，小数。",
+    "sortino": "mean/下行半方差(按全部天数)*sqrt(365)。",
+    "max_drawdown": "日收益累计和曲线相对历史高点的最大回落，以初始资金为分母，小数（正数）。",
+    "calmar": "ann_return / max_drawdown。",
+    "win_rate": "盈利笔数/总笔数，小数。",
+    "profit_factor": "总盈利/总亏损。",
+    "turnover_per_year": "Σ(开仓名义+平仓名义)/初始资金/年。",
+    "n_trades": "区间内平仓的交易笔数。",
+    "sharpe_net_of_costs": "与 sharpe 相同（回测盈亏已净扣 0.06%/侧手续费与资金费率，无滑点）。",
+    "train/valid 主数字来源": "分别为独立的 --period train 与 --period valid 回测（各自从空仓、10000 USDT 起步）。_combined_split 为 --period combined 一次回测后按平仓日拆分，即 Hyperopt 目标函数实际看到的数字。",
+    "funding_included": "freqtrade 期货回测内置资金费率结算（1h funding_rate + mark 数据），已计入 profit_abs。"
+  },
+  "train": {
+    "ann_return": 0.1019,
+    "sharpe": 0.4658,
+    "sortino": 0.69,
+    "calmar": 0.2715,
+    "max_drawdown": 0.3755,
+    "win_rate": 0.5062,
+    "profit_factor": 1.1016,
+    "turnover_per_year": 27.53,
+    "n_trades": 893,
+    "sharpe_net_of_costs": 0.4658
+  },
+  "valid": {
+    "ann_return": 0.9558,
+    "sharpe": 1.7284,
+    "sortino": 5.2702,
+    "calmar": 6.2426,
+    "max_drawdown": 0.1531,
+    "win_rate": 0.5219,
+    "profit_factor": 1.6766,
+    "turnover_per_year": 49.72,
+    "n_trades": 320,
+    "sharpe_net_of_costs": 1.7284
+  },
+  "_train_long_short": {
+    "n_long": 501,
+    "n_short": 392,
+    "long_pnl_usdt": 2922.64,
+    "short_pnl_usdt": 646.96,
+    "fees_usdt": 578.37,
+    "funding_usdt": -214.89,
+    "exit_reasons": {
+      "max_hold": 716,
+      "stop_loss": 89,
+      "exit_signal": 72,
+      "force_exit": 16
+    }
+  },
+  "_valid_long_short": {
+    "n_long": 168,
+    "n_short": 152,
+    "long_pnl_usdt": 6510.56,
+    "short_pnl_usdt": 3047.36,
+    "fees_usdt": 298.31,
+    "funding_usdt": -46.36,
+    "exit_reasons": {
+      "max_hold": 243,
+      "exit_signal": 33,
+      "stop_loss": 26,
+      "force_exit": 18
+    }
+  },
+  "_combined_split": {
+    "train": {
+      "ann_return": 0.0977,
+      "sharpe": 0.4465,
+      "sortino": 0.6611,
+      "calmar": 0.2601,
+      "max_drawdown": 0.3755,
+      "win_rate": 0.5063,
+      "profit_factor": 1.0982,
+      "turnover_per_year": 26.77,
+      "n_trades": 877,
+      "sharpe_net_of_costs": 0.4465
+    },
+    "valid": {
+      "ann_return": 1.5974,
+      "sharpe": 2.4249,
+      "sortino": 7.1045,
+      "calmar": 9.5988,
+      "max_drawdown": 0.1664,
+      "win_rate": 0.5436,
+      "profit_factor": 1.8122,
+      "turnover_per_year": 73.31,
+      "n_trades": 344,
+      "sharpe_net_of_costs": 2.4249
+    },
+    "EP004_loss": -2.4249,
+    "hyperopt_epoch391_recorded": {
+      "train_sharpe": 0.4465,
+      "valid_sharpe": 2.4249,
+      "loss": -2.4249
+    }
+  },
+  "_sources": {
+    "train_zip": "backtest-result-2026-12-07_15-50-27.zip",
+    "valid_zip": "backtest-result-2026-12-07_15-50-49.zip",
+    "combined_zip": "backtest-result-2026-12-07_15-51-51.zip"
+  }
+}

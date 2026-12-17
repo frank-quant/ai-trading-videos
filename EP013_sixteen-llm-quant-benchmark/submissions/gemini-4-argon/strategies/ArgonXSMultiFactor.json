@@ -1,0 +1,36 @@
+{
+  "strategy_name": "ArgonXSMultiFactor",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.99
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "exit_buffer": 0.1,
+      "max_hold": 164,
+      "min_hold": 21,
+      "mom_window": 115,
+      "n_long": 4,
+      "n_short": 2,
+      "rev_window": 5,
+      "stop_loss_pct": 0.13,
+      "vol_fast_window": 38,
+      "w_asym": 0.36,
+      "w_rev": 0.33,
+      "w_vol": 0.14
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-11-30 15:54:27.087106+00:00"
+}

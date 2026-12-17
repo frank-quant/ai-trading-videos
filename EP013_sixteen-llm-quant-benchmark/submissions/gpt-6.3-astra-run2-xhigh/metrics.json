@@ -1,0 +1,39 @@
+{
+  "model": "GPT-6",
+  "seed": 42,
+  "factors": [
+    "dual_horizon_return_sign",
+    "log_mean_intrabar_range"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 120,
+  "strategy_family": "横截面多空趋势跟随",
+  "turnover_control": "每12小时检查入场，持仓排名越过缓冲带才按信号离场",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1756162667,
+    "sharpe": 0.7628718426,
+    "sortino": 1.2955459843,
+    "calmar": 0.8046374998,
+    "max_drawdown": 0.2182551357,
+    "win_rate": 0.4362264151,
+    "profit_factor": 1.1323941007,
+    "turnover_per_year": 58.0607225384,
+    "n_trades": 1325,
+    "sharpe_net_of_costs": 0.7628718426
+  },
+  "valid": {
+    "ann_return": 0.3333776654,
+    "sharpe": 1.8791642005,
+    "sortino": 3.2877013502,
+    "calmar": 3.6226305333,
+    "max_drawdown": 0.0920264052,
+    "win_rate": 0.4766081871,
+    "profit_factor": 1.3579671482,
+    "turnover_per_year": 37.6049201578,
+    "n_trades": 342,
+    "sharpe_net_of_costs": 1.8791642005
+  }
+}

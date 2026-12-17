@@ -1,0 +1,28 @@
+{
+  "strategy_name": "RegimeSwing",
+  "params": {
+    "roi": {},
+    "stoploss": {
+      "stoploss": -0.14
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "market_window": 1,
+      "release": 7,
+      "stretch": 8,
+      "tail": 3,
+      "trend_weight": 1,
+      "window": 0
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-12 12:53:06.807277+00:00"
+}

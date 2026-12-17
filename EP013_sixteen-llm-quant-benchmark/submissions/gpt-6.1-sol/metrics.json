@@ -1,0 +1,40 @@
+{
+  "model": "gpt_6_1_sol",
+  "seed": 42,
+  "factors": [
+    "EMA spread / ATR24",
+    "lagged Donchian breakout",
+    "42-bar realized volatility sizing"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 120,
+  "strategy_family": "波动率缩放的多空时间序列趋势突破",
+  "turnover_control": "EMA/ATR入场退出滞后带、历史高低点突破门槛、禁止加仓和周期再平衡",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.10808614655403681,
+    "sharpe": 0.6472855812422934,
+    "sortino": 1.668120490238969,
+    "calmar": 0.32308377517569203,
+    "max_drawdown": 0.33454526305216,
+    "win_rate": 0.2681818181818182,
+    "profit_factor": 1.2995472521974178,
+    "turnover_per_year": 10.978847880269772,
+    "n_trades": 440,
+    "sharpe_net_of_costs": 0.6472855812422934
+  },
+  "valid": {
+    "ann_return": 0.04433914723710819,
+    "sharpe": 0.4877456341315893,
+    "sortino": 0.981677698372663,
+    "calmar": 0.3408686073922523,
+    "max_drawdown": 0.13007694541399997,
+    "win_rate": 0.3728813559322034,
+    "profit_factor": 1.1527986176811902,
+    "turnover_per_year": 8.917820697472525,
+    "n_trades": 118,
+    "sharpe_net_of_costs": 0.4877456341315893
+  }
+}
