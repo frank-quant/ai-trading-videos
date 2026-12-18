@@ -1,5 +1,7 @@
 # EP013 · 16 个大模型同一道量化题（第三季：OpenAI / Anthropic / Google）
 
+📺 看视频：[B站](https://www.bilibili.com/video/BV1o7Utz5Epf/) · [YouTube](https://youtu.be/FFjtXbFQoo4)
+
 把 **OpenAI（7 款）、Anthropic（5 款）、Google（4 款）共 16 个模型**放进同一场封闭考试：同一份考题、同一份开发数据、同一套 Freqtrade 脚手架、同一笔单边万分之六手续费与同一个目标函数，各自在官方 CLI / Agent 客户端里独立完成策略设计、编码、调参、回测与自查。
 
 随后将 16 份冻结答卷统一投入 **17 个月样本外熊市窗口**（`2025-07-01` 至 `2026-12-01 00:00 UTC`，同期 20 币等权大盘 **`−43.99%`**）：
