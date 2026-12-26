@@ -1,0 +1,246 @@
+{
+  "threshold": 0.5,
+  "method": "connected_components_transitive_closure_on_daily_01_holding_pearson_r",
+  "zero_exposure_rule": "strategies_with_zero_exposure_each_form_a_separate_singleton_cluster",
+  "total_bars": 3123,
+  "first_date": "2014-01-23",
+  "last_date": "2026-11-30",
+  "total_strategies": 10,
+  "active_strategies": 10,
+  "zero_exposure_strategies": [],
+  "full_exposure_strategies": [],
+  "total_clusters": 8,
+  "active_clusters": 8,
+  "zero_exposure_clusters": 0,
+  "edges_above_threshold_count": 2,
+  "edges_above_threshold": [
+    {
+      "left": "S04",
+      "right": "S06",
+      "pearson_r": 0.534265,
+      "actual_overlap": 0.573198,
+      "random_overlap": 0.280689,
+      "overlap_diff": 0.292509
+    },
+    {
+      "left": "S06",
+      "right": "S07",
+      "pearson_r": 0.650946,
+      "actual_overlap": 0.723175,
+      "random_overlap": 0.387167,
+      "overlap_diff": 0.336008
+    }
+  ],
+  "highest_overlap_pair": {
+    "left": "S06",
+    "right": "S07",
+    "actual_overlap": 0.723175,
+    "random_overlap": 0.387167,
+    "overlap_diff": 0.336008,
+    "pearson_r": 0.650946,
+    "intersection_days": 1476,
+    "union_days": 2041
+  },
+  "lowest_overlap_pair": {
+    "left": "S02",
+    "right": "S09",
+    "actual_overlap": 0.0,
+    "random_overlap": 0.050263,
+    "overlap_diff": -0.050263,
+    "pearson_r": -0.144537,
+    "intersection_days": 0,
+    "union_days": 963
+  },
+  "highest_corr_pair": {
+    "left": "S06",
+    "right": "S07",
+    "actual_overlap": 0.723175,
+    "random_overlap": 0.387167,
+    "overlap_diff": 0.336008,
+    "pearson_r": 0.650946,
+    "intersection_days": 1476,
+    "union_days": 2041
+  },
+  "lowest_corr_pair": {
+    "left": "S04",
+    "right": "S09",
+    "actual_overlap": 0.005084,
+    "random_overlap": 0.054096,
+    "overlap_diff": -0.049012,
+    "pearson_r": -0.178569,
+    "intersection_days": 7,
+    "union_days": 1377
+  },
+  "clusters": [
+    {
+      "cluster_id": "C1",
+      "cluster_type": "active",
+      "size": 3,
+      "members": [
+        "S04",
+        "S06",
+        "S07"
+      ],
+      "member_categories": {
+        "S04": "早报灵感",
+        "S06": "早报灵感",
+        "S07": "经典对照"
+      },
+      "internal_direct_edges": [
+        {
+          "left": "S04",
+          "right": "S06",
+          "pearson_r": 0.534265,
+          "actual_overlap": 0.573198,
+          "direct_link": true
+        },
+        {
+          "left": "S06",
+          "right": "S07",
+          "pearson_r": 0.650946,
+          "actual_overlap": 0.723175,
+          "direct_link": true
+        }
+      ],
+      "transitive_only_pairs": [
+        {
+          "left": "S04",
+          "right": "S07",
+          "pearson_r": 0.481923,
+          "actual_overlap": 0.539714,
+          "direct_link": false
+        }
+      ],
+      "min_internal_r": 0.481923,
+      "max_internal_r": 0.650946,
+      "mean_internal_r": 0.555711
+    },
+    {
+      "cluster_id": "C2",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S01"
+      ],
+      "member_categories": {
+        "S01": "早报灵感"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C3",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S02"
+      ],
+      "member_categories": {
+        "S02": "早报灵感"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C4",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S03"
+      ],
+      "member_categories": {
+        "S03": "早报灵感"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C5",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S05"
+      ],
+      "member_categories": {
+        "S05": "早报灵感"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C6",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S08"
+      ],
+      "member_categories": {
+        "S08": "经典对照"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C7",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S09"
+      ],
+      "member_categories": {
+        "S09": "经典对照"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    },
+    {
+      "cluster_id": "C8",
+      "cluster_type": "active",
+      "size": 1,
+      "members": [
+        "S10"
+      ],
+      "member_categories": {
+        "S10": "经典对照"
+      },
+      "internal_direct_edges": [],
+      "transitive_only_pairs": [],
+      "min_internal_r": null,
+      "max_internal_r": null,
+      "mean_internal_r": null
+    }
+  ],
+  "gold_price_benchmark": {
+    "first_date": "2014-01-23",
+    "last_date": "2026-11-30",
+    "bars": 3123,
+    "start_close": 2.426,
+    "end_close": 7.442,
+    "total_price_return_pct": 206.7601,
+    "max_drawdown_pct": 39.7765,
+    "peak_date": "2026-01-29",
+    "peak_close": 11.904,
+    "trough_date": "2026-11-25",
+    "trough_close": 7.169,
+    "seg1_price_return_pct": 144.3528,
+    "seg2_price_return_pct": 25.5398
+  }
+}

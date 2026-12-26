@@ -1,0 +1,11 @@
+﻿group,category,mode,delivered,selected_version,audit_version,audit_status,included_in_backtest,signals_path,signals_sha256,reason
+S01,早报灵感,initial,true,v1,,待审核,true,S01/v1/signals.csv,bdf120f131f0c63b76932b0e81496d654f6a104192418e0e016896e07f919e64,已交付且校验通过，纳入初测
+S02,早报灵感,initial,true,v1,,待审核,true,S02/v1/signals.csv,1d4abe5858293c64511c066614118fe2b788b231263e5180269293b82009751c,已交付且校验通过，纳入初测
+S03,早报灵感,initial,true,v1,,待审核,true,S03/v1/signals.csv,5b9742799985e2780f1c76b12a48cd97063eaf8c827df0a42bccc77afe786e8b,已交付且校验通过，纳入初测
+S04,早报灵感,initial,true,v1,,待审核,true,S04/v1/signals.csv,3598902f0abef7adf4eda44954113c95ac284de98a9af0789a8150ddb2c61676,已交付且校验通过，纳入初测
+S05,早报灵感,initial,true,v1,,待审核,true,S05/v1/signals.csv,d9d15d39309f03e615bfbabcbee41a96fe7646cbcd6311045cc26b929da15826,已交付且校验通过，纳入初测
+S06,早报灵感,initial,true,v1,,待审核,true,S06/v1/signals.csv,e4519cbc4ac39534d7f722033bf30857b236c89f11ea5cd220213324f70f0183,已交付且校验通过，纳入初测
+S07,经典对照,initial,true,v1,,待审核,true,S07/v1/signals.csv,016be839526dca4db460ee5a14c90cb46d82c73b32792f23b23fee595e135f5e,已交付且校验通过，纳入初测
+S08,经典对照,initial,true,v1,,待审核,true,S08/v1/signals.csv,59199a14779f379c5941104d3f8c1246ca3810f6de0df73a732814dd2b83ff37,已交付且校验通过，纳入初测
+S09,经典对照,initial,true,v1,,待审核,true,S09/v1/signals.csv,882ef51721b7c367d8613882b4c4d628a09c13a4939a64932ccb731d424bbbcc,已交付且校验通过，纳入初测
+S10,经典对照,initial,true,v1,,待审核,true,S10/v1/signals.csv,b93c4a337ab41fb75f533e7783aca51915aa9ee0c2dbfe0cc0366dcf4b0d20fd,已交付且校验通过，纳入初测

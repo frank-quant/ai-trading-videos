@@ -26,6 +26,7 @@
 | EP011 | [AI Agent 金融入门（MiniMax Code）](EP011_ai-agent-finance-minimax/) | 5项金融功能与2个综合场景，从数据查询到研究、图谱和量化回测 | 全部提示词 + 主要交付物 + 复现材料 | [B站](https://www.bilibili.com/video/BV1Yg4i6xEpN/) · [YouTube](https://youtu.be/W0JwtPAGMvo) |
 | EP012 | [Qwen4-Max 实测｜从量化论文到可运行的交易策略](EP012_qwen4-max-quant-paper/) | 复现 Chain-of-Alpha 的因子生成与优化流程，三版策略样本外对照 | 五步提示词原文 + 实际执行交付物 | [B站](https://www.bilibili.com/video/BV1So1HzkE1t/) · [YouTube](https://youtu.be/JIZPa4mrYJU) |
 | EP013 | [16 个大模型同一道量化题（第三季）](EP013_sixteen-llm-quant-benchmark/) | OpenAI / Anthropic / Google 共 16 款模型同题写合约策略，17 个月跌 44% 熊市统一揭盲 | 题目 + 脚手架 + 16(+1) 原始交付 + 审计数据 | [B站](https://www.bilibili.com/video/BV1o7Utz5Epf/) · [YouTube](https://youtu.be/FFjtXbFQoo4) |
+| EP014 | [我是怎么用多个 AI 做量化交易的？完整工作流公开](EP014_mira-gold-etf/) | 用 Mira 组建 AI 量化团队，演示多 Agent 分工、并行开发和独立复验 | [策略](EP014_mira-gold-etf/01_策略/) · [提示词](EP014_mira-gold-etf/02_提示词/) · [执行结果](EP014_mira-gold-etf/03_执行结果/) | 待发布 |
 
 ## 每期目录里有什么
 
@@ -57,6 +58,7 @@
 | EP011 | 5项金融功能与2个综合场景提示词、HTML/Excel/图谱、回测与复现材料 | MiniMax Code本地项目 / 支持文件执行与金融插件的AI工具 | 金融数据、企查查、Excel等插件及相应数据权限 | [配套资料](EP011_ai-agent-finance-minimax/) |
 | EP012 | 五步提示词、候选账本、策略代码、已保存模型与三版揭盲明细 | Claude Code / Qwen4-Max | 跟做需同口径行情，查看交付物可直接打开 | [配套资料](EP012_qwen4-max-quant-paper/) |
 | EP013 | 统一考题 + 脚手架 + 16 模型(+1 对照)原始策略与文档 + 17 个月审计数据 | Freqtrade 容器（2026.6） | 镜像自带，查看交付与数据可直接打开 | [配套资料](EP013_sixteen-llm-quant-benchmark/) |
+| EP014 | 10 个黄金 ETF 策略、信号、Backtrader 回测与截断检查 | 本机 Python | 看结果无需账号，完整复算需 [依赖](EP014_mira-gold-etf/04_复现工具/requirements.txt) 和同口径日线 | [复现说明](EP014_mira-gold-etf/04_复现工具/) |
 
 宿主机那部分(EP004 / EP007):
 

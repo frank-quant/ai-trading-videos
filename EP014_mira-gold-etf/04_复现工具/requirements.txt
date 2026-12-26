@@ -1,0 +1,2 @@
+backtrader==1.9.78.123
+requests>=2.31,<3

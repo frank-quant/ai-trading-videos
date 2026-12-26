@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄金舆情与量化策略看板</title>
+<style>
+/* 颜色只走 Mira 注入的主题变量。下面的零优先级兜底用系统色,仅供浏览器里离线预览。 */
+:where(:root) {
+  color-scheme: light dark;
+  --background: Canvas;
+  --foreground: CanvasText;
+  --card: color-mix(in srgb, CanvasText 5%, Canvas);
+  --muted: color-mix(in srgb, CanvasText 10%, transparent);
+  --muted-foreground: color-mix(in srgb, CanvasText 62%, Canvas);
+  --border: color-mix(in srgb, CanvasText 14%, transparent);
+  --primary: LinkText;
+  --primary-foreground: Canvas;
+  --accent: color-mix(in srgb, LinkText 12%, Canvas);
+  --destructive: VisitedText;
+  --viz-series-1: LinkText;
+  --viz-series-2: color-mix(in srgb, LinkText 35%, Canvas);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; padding: 0 16px 24px; background: var(--background); color: var(--foreground);
+  font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow-wrap: anywhere;
+}
+h2, h3, h4, p, ul, dl, dd { margin: 0; }
+ul { padding-left: 18px; }
+h2 { font-size: 16px; font-weight: 600; }
+h3 { font-size: 13px; font-weight: 600; }
+h4 { font-size: 14px; font-weight: 600; line-height: 1.45; }
+small { font-size: 12px; font-weight: 400; color: var(--muted-foreground); }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* 顶部元信息 + 导航 */
+.bar {
+  position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 16px; margin: 0 -16px; padding: 10px 16px; background: var(--background); border-bottom: 1px solid var(--border);
+}
+.meta { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; }
+.meta div { display: flex; gap: 4px; }
+.meta dt { color: var(--muted-foreground); }
+.meta dd { font-variant-numeric: tabular-nums; }
+.actions, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.btn, .chip {
+  min-height: 28px; padding: 2px 10px; border: 1px solid var(--border); border-radius: 8px;
+  background: transparent; color: var(--foreground); font: inherit; font-size: 12px; cursor: pointer;
+}
+.btn:hover, .chip:hover { background: var(--muted); }
+.btn:disabled { opacity: 0.55; cursor: default; }
+.btn.primary { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+.chip { border-radius: 999px; }
+.chip[aria-pressed="true"] { border-color: var(--primary); background: var(--accent); }
+.notice { margin-top: 10px; padding: 8px 12px; border-radius: 10px; background: var(--accent); font-size: 13px; }
+
+/* 版面 */
+main { max-width: 1280px; margin: 0 auto; }
+.zone { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 16px; scroll-margin-top: 96px; }
+.zone + .zone { margin-top: 24px; border-top: 2px solid var(--border); }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.grid.wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.card { min-width: 0; padding: 12px; border-radius: 12px; background: var(--card); }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.item {
+  display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 10px 12px;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--background);
+}
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.line.between { justify-content: space-between; }
+.meta-line { font-size: 12px; color: var(--muted-foreground); }
+.body { font-size: 13px; }
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 0 7px; border-radius: 999px; background: var(--muted); font-size: 11px; white-space: nowrap; }
+.dot { width: 8px; height: 8px; flex: none; border-radius: 50%; background: var(--muted-foreground); }
+.bull { background: var(--viz-series-1); }
+.bear { background: var(--viz-series-2); }
+.neutral { background: var(--muted-foreground); }
+
+/* 情绪概览 */
+.big { display: block; font-size: 24px; font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.split { display: flex; gap: 2px; height: 10px; margin: 8px 0 6px; }
+.split span { min-width: 2px; border-radius: 3px; }
+.legend { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.track { height: 4px; border-radius: 4px; background: var(--muted); }
+.track span { display: block; height: 100%; border-radius: 4px; background: var(--primary); }
+.stats { display: flex; gap: 20px; margin: 6px 0; }
+.drivers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 4px 28px; margin-top: 6px; font-size: 13px; }
+
+/* 策略卡 */
+.id { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--muted-foreground); font-size: 12px; }
+details { font-size: 13px; }
+summary { cursor: pointer; color: var(--primary); }
+.logic { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-top: 8px; }
+.logic dt { font-size: 12px; font-weight: 600; color: var(--muted-foreground); }
+pre {
+  margin: 0; padding: 8px 10px; border-radius: 8px; background: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere;
+  font: 12px/1.55 ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+.source { margin-top: auto; padding-top: 4px; font-size: 13px; }
+.source small { display: block; }
+
+/* 状态 */
+.hint { font-size: 12px; color: var(--muted-foreground); }
+.error { font-size: 13px; color: var(--destructive); }
+.skeleton { height: 88px; border-radius: 10px; background: var(--muted); animation: pulse 1.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+
+</style>
+</head>
+<body>
+<header class="bar">
+  <dl class="meta">
+    <div><dt>数据更新</dt><dd id="m-updated">—</dd></div>
+    <div><dt>覆盖平台</dt><dd id="m-platforms">—</dd></div>
+    <div><dt>舆情样本</dt><dd id="m-samples">—</dd></div>
+    <div><dt>来源</dt><dd id="m-source">—</dd></div>
+  </dl>
+  <nav class="actions" aria-label="快速导航">
+    <button type="button" class="btn" data-jump="gold">上栏：黄金舆情</button>
+    <button type="button" class="btn" data-jump="quant">下栏：10大策略信源</button>
+    
+  </nav>
+</header>
+<div class="notice" id="notice" role="status" hidden></div>
+
+<main>
+  <section class="zone" id="gold" aria-labelledby="gold-h">
+    <h2 id="gold-h">黄金舆情 <small id="gold-range"></small></h2>
+    <div id="p-overview" class="stack" data-zone="gold"></div>
+    <div class="card">
+      <div class="head"><h3>热词标签</h3><div class="chips" id="f-tags" role="group" aria-label="按情绪筛选热词"></div></div>
+      <div id="p-tags" data-zone="gold"></div>
+    </div>
+    <div class="card">
+      <div class="head"><h3>趋势观点</h3><div class="chips" id="f-views" role="group" aria-label="按地区筛选观点"></div></div>
+      <div id="p-views" data-zone="gold"></div>
+    </div>
+    <div class="card">
+      <div class="head"><h3>精选讨论</h3><div class="chips" id="f-posts" role="group" aria-label="按地区筛选讨论"></div></div>
+      <div id="p-posts" data-zone="gold"></div>
+    </div>
+  </section>
+
+  <section class="zone" id="quant" aria-labelledby="quant-h">
+    <h2 id="quant-h">量化策略信源 <small id="quant-criteria"></small></h2>
+    <div class="chips" id="f-strategies" role="group" aria-label="按地区筛选策略"></div>
+    <div id="p-strategies" data-zone="quant"></div>
+  </section>
+</main>
+
+<script>
+// 录制当日简报
+window.__BRIEF_FALLBACK__ = {"gold":{"generatedAt":"2026-12-25T07:08:00+08:00","timeRange":"2026-11-24 至 2026-12-25（重点聚焦 2026-12-18 至 2026-12-25 国内外近期公开讨论）","platforms":["知乎","微博","B站","小红书","Reddit","X (Twitter)","Google News","Yahoo Finance","Google Trends"],"sampleCount":170,"trendsObservationCount":92,"sentimentOverview":{"overallLabel":"短期偏空震荡 / 中长期分歧偏多","overallScore":44,"bullishPct":38,"neutralPct":24,"bearishPct":38,"domesticTone":"国内舆情呈现明显的‘深度回撤焦虑 + 越跌越买试探’撕裂格局。2026年1月现货黄金冲破5500美元、国内金价逼近1030-1200元/克后，年底大幅回撤35%-40%（国内518880从11.98元高点一度回落至7.17元，Au99.99收于785.59元/克附近），微博热议‘避险金身破功’，小红书与知乎散户普遍面临浮亏。但另一面，主流黄金ETF份额逆势抬升，理性派偏向‘定投/分批建观察仓/控仓博弈3600-3650筑底’，对2027年重返5000美元的讨论度回暖。","overseasTone":"海外主流财经媒体与机构（Morningstar、WGC、Seeking Alpha、Yahoo Finance）高度聚焦美联储鹰派转向（12月加息25bp、CME FedWatch 显示1月再加息概率达85%、核心PCE预期3.4%）与强美元对金价的直接压制，2026年黄金正走向近十年最大年度跌幅；X（Twitter）短线交易员普遍在3630-3650美元区间偏向逢高做空并警惕圣诞节前成交量骤降60%-70%的假突破风险。但中长期机构（ING、Zacks、UBS、高盛、摩根大通）与部分资金流数据（etf.com 显示投资者逢低买入 GLD、德州购入近5亿美元金条）仍看好2027年随加息见顶与央行结构性购金修复至4500美元上方。","keyDrivers":["美联储货币政策转向加息周期：12月加息25bp且市场计价1月再加息概率达85%，美国实际利率反弹直接压制无息资产黄金","核心PCE通胀与美元指数走强：核心PCE年率预期升向3.4%，美元指数企稳106上方，成为短期压制3650-3690美元压力位的关键宏观变量","史诗级上涨后的金融盘踩踏：2026年1月现货金一度冲至5598.75美元/盎司，获利盘与投机杠杆出清导致年内高点回撤32%-38%","资金流与价格背离（量价分化）：价格深跌期间，国内主流黄金ETF份额与部分海外GLD单日资金流出现逆势逢低吸筹，同时SPDR近期亦出现单日小幅减持1.42吨的反复拉锯","跨资产比价与长期叙事：金银比升至86.8（近50年92%历史分位），同期比特币大跌超50%而德州等地方与多国央行仍维持实物金配置，强化长期组合保险属性","圣诞假期低流动性冲击：欧美市场提前休市导致成交量缩水60%-70%，技术派普遍警惕无消息面的扫止损插针行情"],"summary":"2026年末国内外黄金讨论的核心矛盾在于‘宏观强紧缩驱动的短期空头趋势’与‘高点回撤35%+后的中长期结构性配置价值’激烈博弈。当前现货金徘徊于3630-3650美元/盎司（国内Au99.99约785元/克），短期情绪受美联储1月加息预期与圣诞缩量压制偏谨慎，但ETF逆势逢低申购与机构2027年4500美元修复预期使多空进入关键拉锯期。"},"googleTrendsSummary":{"timeframe":"2026-09-24 至 2026-12-24（近3个月）","peakDate":"2026-11-20","peakValue":100,"latestDate":"2026-12-24","latestValue":31,"insight":"海外‘gold price’搜索热度在11月20日金价跌破关键支撑区间时飙升至峰值100（恐慌与抄底搜索共振），随后在12月下旬圣诞假期前逐步回落至31，与社交媒体反映的‘缩量观望’高度一致。"},"hotTags":[{"tag":"美联储加息预期","weight":98,"count":34,"sentiment":"bearish","region":"global","desc":"12月加息25bp且CME FedWatch计价1月继续加息概率达85%，压制金价核心主因","sampleUrl":"https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook","sampleTitle":"Gold resumes sharp slide on Fed rate-hike outlook (GLD:NYSEARCA)"},{"tag":"高点回撤超35%","weight":95,"count":29,"sentiment":"bearish","region":"global","desc":"金价自2026年1月5598美元高点回撤32%-38%，华安518880从11.98元回落至7.17元区间","sampleUrl":"https://m.weibo.cn/detail/5379733795375623","sampleTitle":"黄金\"这一年\"：跌幅已达16%，避险金身破功，较年内高点回撤超38%"},{"tag":"3600-3650关键攻防","weight":92,"count":26,"sentiment":"neutral","region":"global","desc":"现货黄金围绕3630-3650美元窄幅拉锯，成为国内外多空分水岭与技术位焦点","sampleUrl":"https://zhuanlan.zhihu.com/p/2118400204617656123","sampleTitle":"黄金连跌两周，ETF却狂买14吨，周三见分晓？"},{"tag":"ETF逆势吸金","weight":90,"count":22,"sentiment":"bullish","region":"global","desc":"金价大跌期间国内主流黄金ETF份额与GLD单日资金流出现逢低买入，形成量价背离","sampleUrl":"https://finance.yahoo.com/markets/options/articles/daily-etf-flows-investors-buy-230505485.html","sampleTitle":"Daily ETF Flows: Investors Buy The Dip In GLD"},{"tag":"2027年修复展望","weight":88,"count":19,"sentiment":"bullish","region":"global","desc":"ING看至4500美元、CIBC看至5200美元，高盛/瑞银/摩根大通普遍押注2027年重回升势","sampleUrl":"https://www.kitco.com/news/article/2026-12-21/gold-will-reach-4500oz-silver-54oz-q4-2027-markets-price-fed-easing-ing","sampleTitle":"Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING"},{"tag":"抄底还是接盘","weight":86,"count":21,"sentiment":"neutral","region":"domestic","desc":"知乎与小红书高频争议：暴跌40%后是十年难遇的黄金坑，还是下跌中继接飞刀","sampleUrl":"https://www.zhihu.com/question/2118385220546319980/answer/2118406656388343403","sampleTitle":"今年黄金从高点跌了快 40%，为什么身边还有人越跌越买，现在买黄金是抄底还是接盘？"},{"tag":"央行结构性购金","weight":84,"count":18,"sentiment":"bullish","region":"global","desc":"各国央行连续增持黄金作为外汇储备多元化基石，尽管节奏放缓但仍是长牛核心锚","sampleUrl":"https://global.morningstar.com/en-gb/markets/investors-keep-buying-gold-etfs-even-prices-fall","sampleTitle":"Why Is the Gold Price Falling Even as Investors and Central Banks Pile In?"},{"tag":"PCE通胀读数","weight":82,"count":15,"sentiment":"bearish","region":"global","desc":"美联储1月议息前最后一份核心PCE通胀读数（预期升至3.4%）牵动短期剧烈波动","sampleUrl":"https://www.equiti.com/sc-en/news/trade-reviews/gold-price-forecast-us-pce-inflation-fed-rates/","sampleTitle":"Gold Price Forecast: US PCE Inflation and Fed Rates"},{"tag":"避险资产变风险资产","weight":80,"count":14,"sentiment":"bearish","region":"domestic","desc":"年内先暴涨后暴跌近40%，微博与财经媒体反思黄金高波动下的避险属性失效阶段","sampleUrl":"https://m.weibo.cn/detail/5379733795375623","sampleTitle":"#黄金今年从避险资产变风险资产# 黄金\"这一年\"：跌幅已达16%"},{"tag":"圣诞清淡流动性","weight":78,"count":13,"sentiment":"neutral","region":"global","desc":"12月24-25日欧美市场休市导致交投骤降60%-70%，警惕无量插针与假突破","sampleUrl":"https://x.com/i/web/status/2135923651342135339","sampleTitle":"With trading volume plummeting by 60%-70% ahead of Christmas holiday, XAUUSD likely range-bound"},{"tag":"美国实际利率与强美元","weight":77,"count":16,"sentiment":"bearish","region":"global","desc":"美元指数站稳106、美债收益率走高推升持有黄金的机会成本，BTIG紧盯美元是否见顶","sampleUrl":"https://finance.yahoo.com/markets/commodities/articles/precious-metals-poised-another-rally-082948388.html","sampleTitle":"Are precious metals poised for another rally? BTIG points to two key signals"},{"tag":"SPDR持仓多空拉锯","weight":75,"count":11,"sentiment":"neutral","region":"domestic","desc":"前期增持14吨引发反攻预期，但12月下旬单日又减仓1.42吨至1037.78吨，机构态度摇摆","sampleUrl":"https://zhuanlan.zhihu.com/p/2119131128271475237","sampleTitle":"黄金站回3600，能抄底吗？"},{"tag":"金银比历史高位","weight":73,"count":9,"sentiment":"neutral","region":"global","desc":"金银比升至86.8（50年92%分位、长期均值64），白银年跌更深引发均值回归讨论","sampleUrl":"https://finance.yahoo.com/markets/commodities/articles/silver-gold-wilder-sibling-means-150055245.html","sampleTitle":"Silver Is Gold’s Wilder Sibling. What That Means for a Retiree Holding Both"},{"tag":"黄金ETF vs 黄金股ETF","weight":71,"count":12,"sentiment":"neutral","region":"global","desc":"海内外一致警示矿企股杠杆双向放大：今年黄金股ETF回撤49%远大于纯金ETF的30%","sampleUrl":"https://zhuanlan.zhihu.com/p/2098040307149436611","sampleTitle":"场内 + 场外黄金基金比较总结"},{"tag":"分批定投与控仓","weight":70,"count":15,"sentiment":"bullish","region":"domestic","desc":"国内散户在浮亏后转向纪律化定投、三分仓网格与10%-15%组合保险配置","sampleUrl":"https://www.zhihu.com/question/2105671681863840900/answer/2108666473136775818","sampleTitle":"黄金这么低了，可以买了吗？"},{"tag":"去法币信任与德州购金","weight":68,"count":8,"sentiment":"bullish","region":"overseas","desc":"美国德克萨斯州审计长公开质疑法币并购入近5亿美元金条入库，点燃硬资产讨论","sampleUrl":"https://finance.yahoo.com/markets/commodities/articles/don-t-trust-u-fiat-112617177.html","sampleTitle":"Texas Comptroller Buys Nearly $500 Million Of Gold Bars"},{"tag":"季节性与圣诞/1月效应","weight":66,"count":7,"sentiment":"bullish","region":"domestic","desc":"小红书与B站讨论近30年圣诞前后及1月黄金季节性胜率，博弈岁末年初修复窗口","sampleUrl":"https://www.xiaohongshu.com/explore/6b2d0b12000000001300a751","sampleTitle":"摩羯月/圣诞前后/1月近30年黄金白银涨跌情"},{"tag":"黄金 vs 比特币/美债","weight":65,"count":10,"sentiment":"neutral","region":"global","desc":"短期国债ETF（SGOV +3.7%）跑赢年内下跌的GLD，但黄金在AI与加密大跌50%背景下凸显无对手方风险","sampleUrl":"https://www.zhihu.com/question/2106039153934782780/answer/2116905741097476733","sampleTitle":"当前投资黄金的时机如何？"},{"tag":"实物回购差价与费率","weight":63,"count":9,"sentiment":"neutral","region":"global","desc":"小红书与Yahoo Finance均提醒实物金条买卖点差大，长期持有更应关注低费率黄金ETF","sampleUrl":"https://www.xiaohongshu.com/explore/6b2657600000000009014124","sampleTitle":"黄金跌了，现在该买还是再等等？"},{"tag":"定价权之争","weight":62,"count":6,"sentiment":"neutral","region":"domestic","desc":"B站高播放深度视频（22.8万播放）复盘10个月暴跌37%背后的华尔街金融定价与实物需求博弈","sampleUrl":"https://www.bilibili.com/video/BV1bRkyzaEXj","sampleTitle":"【深度】一口气看懂黄金！10个月暴跌37%，黄金到底怎么了？5次大跌的背后，是一场定价权战争！"}],"trendViews":[{"id":"TV01","title":"金融盘踩踏未改长牛根基，但反弹需待美联储加息预期见顶","stance":"neutral_bullish","region":"domestic","platform":"知乎","author":"微光探源","publishedAt":"2026-12-08","summary":"指出本轮暴跌主要由美联储从降息暂时转向加息引发的金融衍生品踩踏导致，而实物黄金、黄金ETF与全球储备机构的配置需求并未逆转，牛市尚未终结但短期不会立刻V型反转。","keyPoints":["储备机构连续第四年表达提高黄金配置意愿","下跌主因是金融盘流动性踩踏而非实物抛售","拐点需等待美联储加息周期预期重新松动"],"url":"https://www.zhihu.com/question/2103756719306421562/answer/2113667759091590011"},{"id":"TV02","title":"3600附近机构仍现减持与金银比极端偏高，左侧盲目抄底需警惕补跌","stance":"bearish","region":"domestic","platform":"知乎","author":"平常心","publishedAt":"2026-12-23","summary":"结合SPDR黄金ETF单日减仓1.42吨（持仓降至1037.78吨）及金银比飙升至86.8（50年92%分位、长期均值64），提示在白银走弱背景下黄金仍存补跌风险。","keyPoints":["SPDR最新出现单日减持1.42吨，短线机构仍在流出","金银比86.8处于近50年92%极端高位，历史规律指向白银补涨或黄金补跌","12月9日3833高点回落至3608后尚未形成右侧反转确认"],"url":"https://zhuanlan.zhihu.com/p/2119131128271475237"},{"id":"TV03","title":"2026年黄金‘避险金身破功’，高波动下更应回归资产配置纪律","stance":"bearish","region":"domestic","platform":"微博","author":"21世纪经济报道","publishedAt":"2026-12-24","summary":"复盘2026年现货黄金从1月最高5598.75美元暴跌至11月末击穿3500美元、年内跌幅达16%且较年内高点回撤超38%的过山车行情，警示市场对黄金‘只涨不跌避险神话’的误判。","keyPoints":["1月首破5000美元并冲高至5598.75美元，市场曾一致喊出6000美元","11月末击穿3500美元，最大回撤超38%，波动特征趋近风险资产","追高杠杆资金损失惨重，凸显风控与择时机制的必要性"],"url":"https://m.weibo.cn/detail/5379733795375623"},{"id":"TV04","title":"10个月暴跌37%背后是定价权博弈，华尔街紧缩洗出2027年黄金坑","stance":"bullish","region":"domestic","platform":"B站","author":"柏年说 / 钱途迷经","publishedAt":"2026-12-24","summary":"B站高热度财经深度内容认为，美联储鹰派加息与衍生品空头打压引发的5轮急跌本质上是全球黄金定价权博弈；在3600美元附近出清投机泡沫后，高盛、瑞银、大摩等重新看多2027年重返5000美元。","keyPoints":["单视频超22.8万播放，反映国内投资者对暴跌底层逻辑的强烈求知欲","3600美元附近被多头视为中长期赔率改善的‘黄金坑’","海外投行2027年目标价成为国内看多情绪的重要催化"],"url":"https://www.bilibili.com/video/BV1bRkyzaEXj"},{"id":"TV05","title":"ING与Zacks：投机泡沫出清后，2027年Q4金价有望随美联储转松重返4500美元","stance":"bullish","region":"overseas","platform":"Google News (Kitco)","author":"Kitco / ING","publishedAt":"2026-12-21","summary":"ING最新研报指出，当前金价较1月历史高点回落约35%，已大幅清洗过热投机头寸；随着市场在2027年重新计价美联储降息与宽松周期，预计2027年Q4黄金将回升至4500美元/盎司、白银至54美元/盎司。","keyPoints":["35%回调有效去除了年初积累的投机溢价","央行购金与2027年货币政策转向预期构成中期核心支撑","Zacks同步指出长线资金可借回调分批布局黄金ETF"],"url":"https://www.kitco.com/news/article/2026-12-21/gold-will-reach-4500oz-silver-54oz-q4-2027-markets-price-fed-easing-ing"},{"id":"TV06","title":"世界黄金协会与Morningstar：十年最差年度收官，逆风来自强美元与高利率","stance":"neutral","region":"overseas","platform":"Google News (WGC)","author":"World Gold Council","publishedAt":"2026-12-10","summary":"WGC《Gold Outlook 2027》及Morningstar年末展望指出，黄金截至11月下跌16%、距年初高点回落32%，正走向近十年最大年度跌幅，美元走强、实际利率攀升及实物金条增速放缓共同构成压制。","keyPoints":["截至11月年内下跌16%，三季度全球黄金投资需求同比下滑14%至479吨","短期美债ETF（SGOV）全年稳健正收益凸显高利率下的持有机会成本","2027年走势呈‘弯道博弈’，需紧密跟踪美元与美债收益率拐点"],"url":"https://www.gold.org/goldhub/research/gold-outlook-2027"},{"id":"TV07","title":"Seeking Alpha & Equiti：1月加息概率85%叠加3.4%核心PCE预期，短期空头占优","stance":"bearish","region":"overseas","platform":"Google News (Seeking Alpha)","author":"Seeking Alpha","publishedAt":"2026-12-18","summary":"CME FedWatch显示交易员押注美联储1月再加息概率升至85%，同时核心PCE年率预期走高至3.4%，引发GLD与黄金期货连跌，技术面3689美元构成强阻力位。","keyPoints":["美联储12月加息25bp并释放鹰派前瞻指引","若1月继续加息落地，美元强势或继续考验3600下方支撑","高通胀与鹰派利率形成罕见的‘反直觉通胀逆风’"],"url":"https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook"},{"id":"TV08","title":"BTIG战术看反弹 vs X短线交易员空头预警：节前缩量切忌追涨杀跌","stance":"neutral","region":"overseas","platform":"Yahoo Finance / X (Twitter)","author":"BTIG (Jonathan Krinsky) / @TradersXauusd","publishedAt":"2026-12-24","summary":"BTIG指出虽主趋势仍偏空，但美元上行动能趋缓且实际利率逼近上行趋势线破位，贵金属具备战术性反弹窗口；但X主流黄金交易员提醒圣诞前夕成交量骤降60%-70%，易出现扫止损假突破，建议区间观望。","keyPoints":["主趋势（Primary Trend）仍偏空，反弹暂定性为战术级修复","观察两大反转确认信号：美元指数滞涨 + 实际利率跌破上行趋势","圣诞低流动性窗口内不宜重仓追破位，严控止损"],"url":"https://finance.yahoo.com/markets/commodities/articles/precious-metals-poised-another-rally-082948388.html"}],"featuredPosts":[{"id":"GP01","title":"黄金连跌两周，ETF却狂买14吨，周三见分晓？","platform":"知乎","region":"domestic","author":"爱黄金的金牛座","publishedAt":"2026-12-21","sentiment":"neutral","engagement":"2赞 / 0评","excerpt":"聚焦美联储1月议息前最后一份PCE通胀读数与3650美元关键防线，点出金价连跌两周但ETF大举增持14吨的背离矛盾。","url":"https://zhuanlan.zhihu.com/p/2118400204617656123"},{"id":"GP02","title":"黄金站回3600，能抄底吗？","platform":"知乎","region":"domestic","author":"平常心","publishedAt":"2026-12-23","sentiment":"bearish","engagement":"27赞 / 6评 / 33收藏","excerpt":"SPDR黄金ETF单日减仓1.42吨至1037.78吨，叠加金银比冲至86.8（50年92%分位），警示机构流出与黄金补跌风险。","url":"https://zhuanlan.zhihu.com/p/2119131128271475237"},{"id":"GP03","title":"今年黄金从高点跌了快 40%，为什么身边还有人越跌越买，现在买黄金是抄底还是接盘？","platform":"知乎","region":"domestic","author":"cabbage","publishedAt":"2026-12-23","sentiment":"neutral","engagement":"1赞（高热问题下最新回答）","excerpt":"复盘国内主流黄金ETF（518880）从1月底11.98元跌至11月底7.17元（最大回撤近40%），但基金份额逆势增长的资金博弈结构。","url":"https://www.zhihu.com/question/2118385220546319980/answer/2118974562427852025"},{"id":"GP04","title":"当前投资黄金的时机如何？（AI挑战密码时代，黄金与比特币ETF资金流分化）","platform":"知乎","region":"domestic","author":"TopView","publishedAt":"2026-12-17","sentiment":"bullish","engagement":"58赞 / 4评 / 23收藏","excerpt":"对比比特币大跌超50%且比特币ETF持续流出，同期黄金ETF由流出转为净流入，强调黄金‘唯一不需要密码的硬资产’属性。","url":"https://www.zhihu.com/question/2106039153934782780/answer/2116905741097476733"},{"id":"GP05","title":"#黄金今年从避险资产变风险资产# 黄金\"这一年\"：跌幅已达16%，较年内高点回撤超38%","platform":"微博","region":"domestic","author":"21世纪经济报道","publishedAt":"2026-12-24","sentiment":"bearish","engagement":"2转 / 1评 / 2赞","excerpt":"1月现货金首破5000美元、最高冲至5598.75美元，11月末一度击穿3500美元，权威媒体复盘2026年黄金‘避险金身破功’。","url":"https://m.weibo.cn/detail/5379733795375623"},{"id":"GP06","title":"【深度】一口气看懂黄金！10个月暴跌37%，黄金到底怎么了？5次大跌的背后，是一场定价权战争！","platform":"B站","region":"domestic","author":"柏年说","publishedAt":"2026-12-04","sentiment":"neutral","engagement":"22.88万播放 / 3460赞 / 4218收藏","excerpt":"国内近期最高热度黄金深度复盘视频，从宏观利率、衍生品清算与国际定价权视角拆解2026年黄金五轮急跌。","url":"https://www.bilibili.com/video/BV1bRkyzaEXj"},{"id":"GP07","title":"暴跌2000美元后迎2027大机会！沃什升息洗出3600黄金坑，瑞银高盛大摩齐喊重返5000","platform":"B站","region":"domestic","author":"钱途迷经","publishedAt":"2026-12-24","sentiment":"bullish","engagement":"1220播放 / 38赞 / 27收藏","excerpt":"汇总瑞银、高盛、摩根士丹利对2027年金价修复的看多观点，讨论3600美元区域的中长线布局方式。","url":"https://www.bilibili.com/video/BV1d2StzEEQN"},{"id":"GP08","title":"暴跌40%以后，黄金的历史规律","platform":"小红书","region":"domestic","author":"川叔叔","publishedAt":"2026-11-26","sentiment":"neutral","engagement":"13000赞 / 9218收藏 / 1657评论","excerpt":"小红书爆款万赞笔记，复盘历史上黄金深幅回撤40%后的筑底周期与修复节奏，引发大量被套与抄底散户共鸣。","url":"https://www.xiaohongshu.com/explore/6b080944000000001603d1cb"},{"id":"GP09","title":"黄金 你们觉得黄金还会重回1200多吗？","platform":"小红书","region":"domestic","author":"亚洲最后一个靓仔","publishedAt":"2026-12-24","sentiment":"neutral","engagement":"67赞 / 22收藏 / 219评论","excerpt":"直观呈现国内散户情绪两极：年初1200元/克高位进场者仍在扛单，持币观望者纠结当前785元/克附近是否具备安全边际。","url":"https://www.xiaohongshu.com/explore/6b2c6e84000000001003e1b2"},{"id":"GP10","title":"Gold was almost $5,600 in January. Now it's around $3,680, a massive $1,900 an ounce gone. Buying this or waiting?","platform":"Reddit","region":"overseas","author":"u/Phantasmoria (r/FuturesResearch)","publishedAt":"2026-12-14","sentiment":"bearish","engagement":"12赞 / 21评","excerpt":"期货研究社区热议黄金较1月5600美元跌去1900美元、创2013年以来最差年份，强美元与1月加息押注下交易员争论抄底或继续等待。","url":"https://www.reddit.com/r/FuturesResearch/comments/1ykuli4/gold_was_almost_5600_in_january_now_its_around/"},{"id":"GP11","title":"Add 10% gold with a 30-year investment horizon, or go with 100% stocks in an ETF?","platform":"Reddit","region":"overseas","author":"u/89911721 (r/Finanzen)","publishedAt":"2026-12-10","sentiment":"neutral","engagement":"22赞 / 92评","excerpt":"欧洲个人理财社区高互动讨论：在30年长周期中是否应保持10%黄金配置以平滑股市回撤，还是坚持100%股票ETF。","url":"https://www.reddit.com/r/Finanzen/comments/1yhc0p1/10_gold_beimischen_bei_30_jahren_anlagehorizont/"},{"id":"GP12","title":"XAUUSD 圣诞节前流动性骤降60%-70%，警惕无量扫止损","platform":"X (Twitter)","region":"overseas","author":"@TradersXauusd","publishedAt":"2026-12-24","sentiment":"neutral","engagement":"40赞 / 7677浏览","excerpt":"指出12月24-25日欧美主要市场提前休市/闭市，无机构资金推动下金价大概率在1小时布林带3605-3633区间震荡，切忌追涨杀跌。","url":"https://x.com/i/web/status/2135923651342135339"},{"id":"GP13","title":"DON’T TRUST GOLD’S NEXT BREAKOUT — WHY I AM STILL BEARISH ON GOLD","platform":"X (Twitter)","region":"overseas","author":"@Itsadiee1","publishedAt":"2026-12-23","sentiment":"bearish","engagement":"98赞 / 31收藏 / 3.92万浏览","excerpt":"X高浏览量看空分析，指出周线中轴约3680美元压制明显，警示多头不要轻信低流动性下的向上假突破。","url":"https://x.com/i/web/status/2135662574591205402"},{"id":"GP14","title":"What to Expect from Gold in 2027","platform":"Google News","region":"overseas","author":"Morningstar","publishedAt":"2026-12-23","sentiment":"neutral","engagement":"主流机构研报","excerpt":"Morningstar年终复盘：黄金距1月历史高点下跌32%，正走向十年来最大年度跌幅，全面评估2027年利率与央行需求变量。","url":"https://global.morningstar.com/en-gb/markets/what-expect-gold-2027"},{"id":"GP15","title":"Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying","platform":"Yahoo Finance","region":"overseas","author":"Zacks","publishedAt":"2026-12-24","sentiment":"bullish","engagement":"Yahoo Finance GLD头条","excerpt":"Zacks最新评述：尽管受鹰派美联储压制（近3月跌14.8%），长线投资者正透过短期疲软重新评估低费率黄金ETF的配置价值。","url":"https://finance.yahoo.com/markets/commodities/articles/beyond-fed-rate-hikes-why-151000460.html"},{"id":"GP16","title":"GLD Is About 33% Below Its High; T-Bills Gained","platform":"Yahoo Finance","region":"overseas","author":"Trefis","publishedAt":"2026-12-22","sentiment":"bearish","engagement":"Yahoo Finance 热门分析","excerpt":"对比GLD较1月高点回落33.2%而3个月美债ETF（SGOV）近12月录得+3.7%收益，客观提示黄金在加息周期下的高机会成本与回撤风险。","url":"https://finance.yahoo.com/markets/commodities/articles/gld-33-below-high-t-140005820.html"}]},"quant":{"generatedAt":"2026-12-25T07:08:00+08:00","selectionCriteria":"从国内外公开讨论与开源社区（微信、知乎、B站、X、Reddit、Medium、GitHub）的近期真实抓取信源中，按规则清晰度、信号去噪能力、日线OHLCV可编码落地性及策略家族多样性，精选10个最高价值策略信源（国内5个+海外5个）。","totalCount":10,"strategies":[{"id":"Q01","title":"RSRS（阻力支撑相对强度）标准化得分 + 252日动量二级闸门择时","originalTitle":"RSRS阻力支撑：高低点择时压回撤","platform":"微信公众号","region":"domestic","author":"AI量化带你飞","publishedAt":"2026-10-02","url":"http://mp.weixin.qq.com/s?__biz=MzI1NDUzODM4Ng==&mid=2247485473&idx=1&sn=b2b217839d255fee1693c30cf5824a88&chksm=e86c7cfa1cd32e71886f911f47e5012bfd72359fd3a8204340819c5bbd7274db42984b8945bf#rd","category":"量价回归择时","codeabilityScore":10,"dailyOhlcvFit":"高 — 仅需日线 High/Low/Close；对 518880 黄金 ETF 可直接构建单标的 RSRS 修正标准分并叠加长周期动量>0闸门，过滤弱势反抽。","summary":"脱胎于光大证券经典研报并在国内ETF实战社区持续演进的核心择时模型。通过每日对过去N日最高价(High)与最低价(Low)做线性回归得到斜率beta，再滚动标准化为Z-score（可乘以R^2做右偏修正），并引入252日动量>0作为二级闸门，避免在长周期空头中因短线RSRS冲高而误买。","strategyLogic":{"entry":"滚动18日OLS回归 High ~ alpha + beta * Low，计算过去M日(如600日，前期不足可用扩展窗口或缩短至120日)的右偏修正标准分 rsrs_mod = zscore(beta) * R^2；当 rsrs_mod > S（如 0.7）且中长期动量（如120日或252日收益率）> 0 时，收盘发出买入/持有信号（target=1）。","exit":"当 rsrs_mod < -S（如 -0.7）或跌破空仓阈值时，收盘发出清仓信号（target=0）。","indicators":["18日 High 对 Low 的 OLS 回归斜率 beta 与拟合优度 R^2","滚动窗口 Z-Score 标准化与右偏修正分 (zscore * R^2)","长周期动量闸门 (Close / Close.shift(L) - 1 > 0)"],"timeframe":"日线（收盘算信号，次日开盘成交）","riskControl":"采用对称双阈值缓冲带 [-S, +S] 减少震荡频繁换手；动量二级闸门防止下跌通道中接飞刀。"},"codeEntryPoint":"利用 NumPy 滚动滑窗计算 cov(L,H)/var(L) 与 corr(L,H)^2：beta[t] = cov(low[t-17:t+1], high[t-17:t+1]) / var(low[t-17:t+1])；rsrs_score[t] = ((beta[t] - mean_M(beta)) / std_M(beta)) * r2[t]；再结合状态机：若 rsrs_score > 0.7 且 mom > 0 置 1，若 rsrs_score < -0.7 置 0，否则维持前日仓位。","risks":"需注意公众号同行实测指出的 RSRS 拥挤度与样本外衰减风险；标准化窗口 M 若过长（如600日）在518880初期120日预热期内样本不足，需按规则保持空仓或合理选用120日/250日滚动窗口并严禁使用全样本均值导致未来函数。"},{"id":"Q02","title":"吊灯止损（Chandelier Exit）ATR 动态追踪趋势离场策略","originalTitle":"读者让我试试吊灯止损，我拿四只ETF回测了十年","platform":"知乎","region":"domestic","author":"启四","publishedAt":"2026-08-20","url":"https://zhuanlan.zhihu.com/p/2073880015423419074","category":"波动率择时 / 趋势跟踪","codeabilityScore":10,"dailyOhlcvFit":"高 — 纯日线 High/Low/Close 即可精确计算 True Range、ATR 与 N 日最高价；非常契合黄金 ETF 强趋势长尾且回撤突发剧烈的波动结构。","summary":"聚焦趋势交易最核心的‘何时退出’难题，用 Chuck LeBeau 提出的吊灯止损线（Chandelier Exit）对4只国内ETF做十年实测。以持仓期或近N日最高价向下悬挂 k 倍 ATR 作为动态止损线，趋势上行时止损线只升不降，既避免小波动震出车，又能在2026年式急跌初期果断锁利离场。","strategyLogic":{"entry":"收盘价上穿中期趋势线（如 20日/50日均线或前期20日收盘新高）且位于吊灯止损线上方时开仓（target=1），记录入场后的滚动最高价 HH。","exit":"计算吊灯止损线 CE = rolling_max(High, 22) - k * ATR(22)（常用 k=2.5~3.0，持仓期间可取 max(CE_prev, CE_curr) 使其棘轮上移）；一旦 Close < CE 立即收盘平仓（target=0）。","indicators":["ATR(22)（平均真实波幅）","22日滚动最高价 HH(22)","棘轮式吊灯止损线 Chandelier Exit = HH - k * ATR"],"timeframe":"日线（收盘确认，次日开盘执行）","riskControl":"内置波动率自适应追踪止损：波动率放大时自动放宽容错空间，暴跌触发ATR倍数线时强制截断尾部回撤。"},"codeEntryPoint":"TR = max(H-L, |H-prev_C|, |L-prev_C|); ATR = TR.rolling(22).mean(); raw_ce = H.rolling(22).max() - 3.0 * ATR; 持仓状态机中维护 trailing_stop = max(trailing_stop, raw_ce[t])，若 close[t] < trailing_stop 则退出至 0。","risks":"单边震荡市若入场阈值过松易触发‘反复入场-打止损’磨损；需配合温和的入场趋势过滤器（如MA60斜率或新高突破），且止损判断必须严格用当日收盘价而非盘中偷看未来高低点。"},{"id":"Q03","title":"唐奇安通道突破 + CHOP 震荡指数过滤 + CCI/ATR 风控策略","originalTitle":"如何利用DeepSeek从零开发MT5自动交易EA？唐奇安通道、CHOP与ATR突破策略实战解析","platform":"知乎","region":"domestic","author":"诺德财经研究院","publishedAt":"2026-12-22","url":"https://zhuanlan.zhihu.com/p/2118344525265555594","category":"动量突破","codeabilityScore":9,"dailyOhlcvFit":"高 — 全部指标（Donchian、CHOP、CCI、ATR）仅依赖日线 OHLC，直接解决传统海龟策略在黄金长期横盘期频繁假突破的痛点。","summary":"2026年12月最新实战拆解：针对经典唐奇安通道（海龟）在震荡市反复止损的致命伤，引入 Choppiness Index (CHOP) 量化市场处于趋势态还是混沌震荡态，叠加 CCI 确认多头动能并用 ATR 倍数动态止损，同时明确强调以已收盘K线确认信号以杜绝未来函数。","strategyLogic":{"entry":"当日收盘价突破过去20日（不含当日，shift(1)）最高价上轨，同时 CHOP(14) < 50（或低于震荡阈值61.8且处于下行/趋势区）且 CCI(20) > 100 确认动能有效，次日做多（target=1）。","exit":"满足以下任一条件即离场（target=0）：收盘跌破过去10日最低价下轨，或收盘较入场后最高价回撤超过 2.0 * ATR(14)。","indicators":["Donchian Channel (20日上轨 / 10日下轨，严格前移1日)","Choppiness Index CHOP(14) = 100 * log10(sum(TR,14) / (HH14 - LL14)) / log10(14)","CCI(20) 顺势动能指标","ATR(14) 动态止损基准"],"timeframe":"日线（严格采用当日已收盘K线计算）","riskControl":"CHOP 震荡闸门大幅降低横盘期假突破次数；10日下轨 + 2x ATR 构成双重退出保护。"},"codeEntryPoint":"donchian_hi = high.shift(1).rolling(20).max(); donchian_lo = low.shift(1).rolling(10).min(); chop = 100 * np.log10(tr.rolling(14).sum() / (high.rolling(14).max() - low.rolling(14).min())) / np.log10(14); tp = (high+low+close)/3; cci = (tp - tp.rolling(20).mean()) / (0.015 * tp.rolling(20).apply(mad)); 入场: close > donchian_hi & chop < 50 & cci > 100。","risks":"条件叠加过多（Donchian + CHOP + CCI）可能导致12年样本内开仓笔数偏少，应检查成交笔数充分性，避免过度过滤错失早期主升浪；注意 CHOP 分母 HH14 - LL14 需加极小值防除零。"},{"id":"Q04","title":"乖离率动量（MA90 偏离变化率）+ RSRS 与单日防追高多维择时","originalTitle":"策略研究 · 多维动量择时：看趋势强弱 · 10-29","platform":"微信公众号","region":"domestic","author":"谦挂Quant","publishedAt":"2026-10-29","url":"http://mp.weixin.qq.com/s?__biz=MzY5NjM5OTU1OA==&mid=2247485320&idx=1&sn=61f6f5158afa10c88fedc150968236b9&chksm=f58e80b5569908fe83af9494501663b0582f38881e67a63be3d15a3ab0c98e5463f90719a839#rd","category":"多因子择时","codeabilityScore":9,"dailyOhlcvFit":"高 — 虽原策略含ETF池筛选，但核心择时因子（90日均线乖离率动量、RSRS<-0.43、MA20趋势破位、单日涨幅防追高）均可无缝收敛为 518880 单标的日线择时规则。","summary":"来自国内活跃量化研究号‘谦挂Quant’的清晰多维规则拆解。用‘偏离90日均线的乖离率变化速度’替代简单价格动量，衡量趋势加速斜率；同时给出极其明确的四重风控离场/禁买条件，包括 RSRS 跌破 -0.43、跌破 20 日均线以及单日涨幅超阈值防追高过热。","strategyLogic":{"entry":"计算 BIAS90 = (Close - MA90) / MA90 及其 N日（如10日）变化斜率/动量 bias_mom；当 bias_mom > 0、Close > MA20、RSRS_score > -0.43 且当日涨幅 pct_chg <= 过热阈值（如黄金ETF适配2.5%~3.0%，原文A股ETF为4.8%）时买入持有（target=1）。","exit":"触发以下任一风控规则即平仓空仓（target=0）：RSRS_score < -0.43，或 Close < MA20，或单日暴涨触发过热止盈/防追高阈值。","indicators":["90日均线乖离率 BIAS90 与其10日变化率（乖离率动量）","20日简单移动平均线 MA20","18日 RSRS 标准化评分（阈值 -0.43）","单日涨跌幅过热过滤器"],"timeframe":"日线（收盘计算，次日开盘调仓）","riskControl":"把‘防追高过热退出’显式写入规则，特别适合防范黄金急涨后的单日冲高回落与见顶踩踏（如2026年1月式加速见顶）。"},"codeEntryPoint":"bias90 = close / close.rolling(90).mean() - 1; bias_mom = bias90 - bias90.shift(10); pct = close.pct_change(); 每日检查离场条件 (rsrs < -0.43) | (close < ma20) | (pct > overhot_cap)，未触发且 bias_mom > 0 时持仓 1。","risks":"原文4.8%单日涨幅阈值针对高波动权益ETF，落地到黄金ETF（日波幅通常较小）时需按黄金波动率合理缩放或仅用于禁止新开仓，避免在大牛市启动阳线被误洗出局。"},{"id":"Q05","title":"三重滤网（3Screen）+ ADX 趋势强度过滤 CTA 策略","originalTitle":"CTA第十五讲 | 用 Codex 辅助做策略开发，拥挤度策略回测","platform":"B站","region":"domestic","author":"高频交易dragon","publishedAt":"2026-12-18","url":"https://www.bilibili.com/video/BV1CtmozTEVf","category":"趋势跟随 / 多周期滤网","codeabilityScore":9,"dailyOhlcvFit":"高 — 在日线 OHLCV 上通过周线/长期EMA（第一重）、日线震荡回踩指标（第二重）与突破/ADX强度确认（第三重）可完整复现，无需分钟数据。","summary":"B站近期热门AI+CTA公开课核心框架，系统拆解 3Screen（三重滤网）、ADX（平均趋向指数）趋势强度过滤与高波动动量捕捉三大模块。通过‘大周期定方向 + 小周期找回踩 + 趋势强度确认’三层解耦，避免单周期指标在趋势与震荡切换时失灵。","strategyLogic":{"entry":"第一重滤网（大周期趋势）：周线等效EMA（如65日EMA斜率为正或MACD柱向上）确认多头潮汐；第二重滤网（日线回踩）：短周期震荡指标（如 Force Index(2) < 0 或 RSI(5) < 45）捕捉顺势回调；第三重滤网（触发与强度）：当日收阳突破前日高点且 ADX(14) > 20（+DI > -DI）时入场（target=1）。","exit":"大周期第一重滤网翻空（65日EMA拐头向下），或 -DI 上穿 +DI 伴随收盘跌破10日低点/2x ATR 追踪止损时离场（target=0）。","indicators":["65日 EMA / MACD 柱斜率（大周期趋势滤网）","Elder Force Index = (Close - prev_Close) * Volume 的2日EMA（量价回踩滤网）","ADX(14) 与 +DI / -DI（趋势强度与方向确认）"],"timeframe":"日线模拟周+日双周期（仅用历史日线OHLCV）","riskControl":"强力利用成交量（Force Index）与趋势强度（ADX）做三重确认，严格遵循‘顺大势、逆小势’入场原则，显著降低追高回撤。"},"codeEntryPoint":"ema65 = close.ewm(span=65).mean(); trend_up = ema65 > ema65.shift(5); fi2 = ((close - close.shift(1)) * volume).ewm(span=2).mean(); adx, pdi, mdi = calc_adx(high, low, close, 14); 若 trend_up & (fi2.shift(1) < 0) & (close > high.shift(1)) & (adx > 20) & (pdi > mdi) 则开仓 1。","risks":"三重滤网叠加成交量指标（Force Index）在黄金ETF放量滞涨或缩量阴涨阶段可能错过部分无回踩单边行情；需注意不要使用未来周线收盘数据，必须用滚动日线等效指标计算第一重滤网。"},{"id":"Q06","title":"ADX + ATR + 200EMA 三状态市场体制切换策略（Trend / Range / Panic）","originalTitle":"Regime trading bot using ADX, ATR & 200 EMA (TREND / RANGE / PANIC modes)","platform":"X (Twitter)","region":"overseas","author":"@RohOnChain","publishedAt":"2026-10-30","url":"https://x.com/i/web/status/2116226213287186930","category":"波动率择时 / 体制切换","codeabilityScore":10,"dailyOhlcvFit":"极高 — 原文已给出全部精确参数（ADX 25/20 迟滞带、20日高低突破、200EMA、2x ATR 追踪止损、布林下轨+RSI<30、ATR 90日90分位恐慌熔断），可直接逐行翻译为 518880 日线 Python 状态机。","summary":"X平台高互动量化实战推文（314收藏/2.1万浏览），直击‘单一策略在趋势与震荡市交替出血’的行业痛点。提出带迟滞缓冲带（ADX 20-25维持原态）的三状态体制切换模型：强趋势走突破、弱震荡做超跌回归、极端高波进入恐慌模式停止开新仓。","strategyLogic":{"entry":"先判状态：(1) PANIC：ATR(14) 处于近90日滚动90%分位以上 -> 禁止新开仓并清仓/降险；(2) TREND（ADX>25）：若 Close > EMA(200) 且突破20日最高价则做多（target=1）；(3) RANGE（ADX<20）：若 Close < 布林下轨(20,2) 且 RSI(14) < 30 则抄底做多（target=1）；(4) ADX 位于 [20, 25] 维持前一日体制防止来回切换。","exit":"TREND 模式下采用 2x ATR(14) 追踪止损或跌破 EMA(200) 离场；RANGE 模式下反弹触及布林中轨(MA20)止盈或跌破 2x ATR 止损；进入 PANIC 模式立即离场空仓（或按单标的0/1规则清仓避险）。","indicators":["ADX(14) 体制判别器（>25趋势 / <20震荡 / 20-25迟滞保持）","ATR(14) 及其90日滚动90%分位（恐慌熔断 + 2x追踪止损）","EMA(200) 长期方向滤网 + 20日高点突破","Bollinger Bands(20,2) + RSI(14)"],"timeframe":"日线（原推用于高频/加密，日线OHLCV参数结构完全适用；注意200EMA需在预热期不足时写0）","riskControl":"三大硬核风控：ADX 20-25迟滞防抖动、ATR Top 10% 恐慌熔断（避开崩盘极端波动）、单模式连亏3笔冷静期暂停。"},"codeEntryPoint":"状态机遍历每日：atr_q90 = atr.rolling(90).quantile(0.90); 若 atr[t] >= atr_q90[t]: mode='PANIC', target=0; elif adx[t] > 25: mode='TREND'; elif adx[t] < 20: mode='RANGE'; (否则沿用 prev_mode)。TREND 执行 20日突破+2xATR止损，RANGE 执行下轨+RSI<30买、中轨卖。","risks":"EMA(200) 长于 RULES.md 的120日基础预热期，前200日样本不足时需按规则保持空仓写0（或用EMA120做日线化等价替代并说明）；多模式合并虽逻辑完备，需通过消融实验确认 RANGE 模式在黄金长熊期是否会逆势接飞刀。"},{"id":"Q07","title":"Supertrend（ATR 10, Factor 3）趋势闸门 + 3个月动量过滤策略","originalTitle":"Backtested Supertrend with momentum","platform":"Reddit","region":"overseas","author":"u/ComprehensiveKey6924 (r/IndiaAlgoTrading)","publishedAt":"2026-09-08","url":"https://www.reddit.com/r/IndiaAlgoTrading/comments/1wanhig/backtested_supertrend_with_momentum/","category":"动量突破 / 趋势跟随","codeabilityScore":10,"dailyOhlcvFit":"极高 — Supertrend(10, 3) 与 63日（3个月）收益率纯基于日线 High/Low/Close，将原文截面排序自然退化为黄金 ETF 单标的‘趋势闸门 + 正动量持仓’规则，极其干净。","summary":"Reddit 量化社区高赞实证贴（含6年扣费滑点回测及4周样本外模拟实盘跟踪）。直指纯动量策略最大缺陷——资产已见顶翻转下跌时，过去3个月累计涨幅依然看似很高；通过引入 Supertrend(ATR=10, Factor=3) 作为趋势闸门，一旦趋势翻空立即将动量分归零清仓，及时锁定利润。","strategyLogic":{"entry":"同时满足两个条件时收盘做多（target=1）：(1) 3个月（63个交易日）动量 Return_63d = Close / Close.shift(63) - 1 > 0；(2) Supertrend(ATR=10, multiplier=3.0) 处于多头上升态（Close > Supertrend 支撑线）。","exit":"一旦 Supertrend 翻转为下降态（动量分立即归零）或 Return_63d <= 0，收盘立即平仓转空仓（target=0）。","indicators":["63日（约3个月）价格动量 Return_63d","Supertrend(ATR=10, Factor=3.0) 动态波动率趋势线"],"timeframe":"日线（原组合月频调仓，单标的ETF可直接日频跟踪 Supertrend 闸门，大幅降低见顶滞后）","riskControl":"Supertrend 基于 ATR 自适应带宽，趋势完好时抗震荡不轻易下车，趋势破坏时第一时间一票否决动量得分。"},"codeEntryPoint":"hl2 = (high + low) / 2; upper = hl2 + 3.0 * atr10; lower = hl2 - 3.0 * atr10; 迭代维护 final_upper / final_lower 与 st_dir (+1/-1)；信号 target = 1 if (st_dir == 1 and close / close.shift(63) - 1 > 0) else 0。","risks":"作者坦承该思路在高收益伴随较大阶段回撤（组合回测最大回撤37.2%），在黄金窄幅震荡年（如2017-2018、2021-2022）可能因 Supertrend 上下反复翻转而产生多次小额止损磨损。"},{"id":"Q08","title":"上升趋势逢低买入（Uptrend Dip-Buying）与次日开盘成交防过拟合框架","originalTitle":"I backtested 100+ retail trading strategies (~700 versions) with real costs and dead companies included. Here is what survived","platform":"Reddit","region":"overseas","author":"u/tanweer919 (r/algotrading)","publishedAt":"2026-10-10","url":"https://www.reddit.com/r/algotrading/comments/1x2owmo/i_backtested_100_retail_trading_strategies_700/","category":"均值回归 / 趋势回调","codeabilityScore":9,"dailyOhlcvFit":"极高 — 原文回测协议就是‘收盘算信号、次日开盘成交、纯多头现金账户、扣真实手续费’，与本项目 RULES.md 100% 同构！","summary":"r/algotrading 年度现象级高赞长文（324赞/103评）：作者用 Python 严苛回测了100余种零售量化思路（约700个版本），加入退市标的、双倍交易成本与随机入场基准对比后，绝大部分形态/SMC/消息面策略全部阵亡，最终在日线ETF纯多头中存活下来的核心机制之一是‘上升趋势中的短期逢低买入（并赚取隔夜收益）’。","strategyLogic":{"entry":"大趋势过滤器确认处于上升趋势（如 Close > MA100 或 MA120），且短线出现明确回调/超卖（如连续2-3日收跌、或3日累计跌幅达阈值、或 RSI(3) < 25），当日收盘发出逢低买入信号（target=1），次日开盘成交捕捉修复与隔夜溢价。","exit":"短线反弹修复即离场（如收盘站上5日均线、或 RSI(3) > 65、或达到固定最长持有天数如5-10个交易日），若趋势破坏（收盘显著跌破长均线）强制退出（target=0）。","indicators":["长期趋势过滤线 MA100 / MA120","短周期回调触发器（RSI(3) 或 2-3日连跌 / 短期回撤幅）","短期均值回归退出线 MA5 + 时间止损"],"timeframe":"日线（严格收盘出信号、次日开盘成交，保留隔夜持仓收益）","riskControl":"绝大多数时间空仓持现金，只在上升趋势的恐慌短回调中短暂出击；避免在下跌主趋势中抄底，并规避频繁高换手被手续费吞噬。"},"codeEntryPoint":"uptrend = close > close.rolling(120).mean(); dip = (rsi(close, 3) < 25) | ((close < close.shift(1)) & (close.shift(1) < close.shift(2))); 入场: uptrend & dip -> target=1; 退出: (close > close.rolling(5).mean()) | (~uptrend) | (hold_days >= 10) -> target=0。","risks":"作者特别警示：高胜率（~70%）本身不等于高年化（因大部分时间空仓，单策略年化常低于满仓牛市买入持有），且单日跳空风险无法被常规止损完全拦截；需与买入持有对比风险调整后收益与回撤控制。"},{"id":"Q09","title":"黄金专属双动量空仓过滤器（Gold Dual-Momentum Filter）","originalTitle":"Gold Doesn't Always Go Up — So We Built a Filter That Knows When to Sit Out","platform":"Medium (via Google Search)","region":"overseas","author":"@Kryptera","publishedAt":"2026-01-01","url":"https://medium.com/@Kryptera/gold-doesnt-always-go-up-so-we-built-a-filter-that-knows-when-to-sit-out-83e92e3d9304","category":"绝对动量 / 趋势择时","codeabilityScore":9,"dailyOhlcvFit":"极高 — 专门为黄金 ETF（GLD）设计的 Python 规则化日线过滤模型，直接针对‘黄金并非永远上涨、如何识别熊市与阴跌期空仓观望’这一核心痛点。","summary":"直面2026年黄金大回撤与历史上长达数年的黄金熊市，构建专为黄金设计的双动量空仓过滤器（Dual-Momentum Filter）。通过将长周期绝对动量（如12个月/252日或6个月/120日收益）与中短期趋势动量叠加，在黄金处于主升浪时持续持有，一旦双动量转负则果断空仓离场。","strategyLogic":{"entry":"长周期动量（如 120日或252日收益率）> 0 且中短期动量（如 20日或60日收益率）> 0（或双窗口动量加权得分 > 阈值）时，确认黄金处于正向动量周期，持有仓位（target=1）。","exit":"当长短任一动量条件转负（或双动量综合得分跌破0，可配合月末/周频再平衡以大幅降低换手）时，果断离场空仓观望（target=0）。","indicators":["长周期绝对动量 ROC(120) / ROC(252)","中期确认动量 ROC(60) 或 ROC(20)","可选低频检查节奏（周末/月末调仓降低摩擦）"],"timeframe":"日线（收盘计算，支持日频或低频再平衡）","riskControl":"低换手、无复杂参数，核心价值在于躲避黄金长达数年的熊市深水区（如2013-2015及2026年暴跌段），严控账户最大回撤。"},"codeEntryPoint":"mom_long = close / close.shift(120) - 1; mom_mid = close / close.shift(40) - 1; score = 0.5 * mom_long + 0.5 * mom_mid; target = 1 if (mom_long > 0 and mom_mid > 0) else 0（若用252日动量，前252日样本不足按规则写0）。","risks":"绝对动量属于典型的右侧滞后指标，在V型急跌见顶初期（如2026年1月底急挫）会回吐部分顶部利润，且在无方向宽幅震荡期可能出现两头挨打；需在灵敏度与换手率间保持克制，切忌扫参数过拟合。"},{"id":"Q10","title":"Dual Thrust 动态区间突破与 Parabolic SAR 商品策略开源库","originalTitle":"je-suis-tm/quant-trading (Dual Thrust / Parabolic SAR / Heikin-Ashi Python Strategies)","platform":"GitHub","region":"overseas","author":"je-suis-tm (11,512 Stars)","publishedAt":"2026-06-20","url":"https://github.com/je-suis-tm/quant-trading","category":"区间突破 / 趋势追踪","codeabilityScore":10,"dailyOhlcvFit":"极高 — 1.15万星开源 Python 策略库，内置 Dual Thrust、Parabolic SAR、Heikin-Ashi 等经典商品/CTA策略完整代码，全部仅需日线 OHLC 即可改写为次日开盘执行的黄金 ETF 策略。","summary":"GitHub 标杆级 Python 量化交易开源项目（11,512 Stars，2026年持续活跃更新），涵盖 Dual Thrust、Parabolic SAR、Heikin-Ashi、London Breakout 等十余种经典策略源码。其中 Dual Thrust 是商品期货与黄金趋势突破的王牌框架，通过前 N 日高低收盘价构造非对称波动区间，识别有效动能突破。","strategyLogic":{"entry":"计算过去 N 日（如 4~10日，不含当日）四个极值：HH=max(High), HC=max(Close), LC=min(Close), LL=min(Low)，定义波动区间 Range = max(HH - LC, HC - LL)；日线收盘化改造：上轨 BuyLine = Open + K1 * Range（K1常用0.5~0.7），当当日收盘 Close > BuyLine（可叠加 Parabolic SAR 多头方向或 Heikin-Ashi 阳线确认）时发出做多信号（target=1）。","exit":"下轨 SellLine = Open - K2 * Range（K2常用0.5~0.7），当当日收盘 Close < SellLine，或 Parabolic SAR 翻转为上方空头点位时离场空仓（target=0）。","indicators":["Dual Thrust Range = max(HH - LC, HC - LL)","非对称上下轨 BuyLine = Open + K1*Range, SellLine = Open - K2*Range","可选趋势平滑/止损：Parabolic SAR 或 Heikin-Ashi 连续阴线退出"],"timeframe":"日线（使用当日收盘相对开盘的波动突破确认，次日开盘成交）","riskControl":"非对称系数（如多头趋势中 K1 < K2）可实现‘易进难出’顺大势持仓，有效减少黄金震荡回踩被洗出局。"},"codeEntryPoint":"hh = high.shift(1).rolling(N).max(); hc = close.shift(1).rolling(N).max(); lc = close.shift(1).rolling(N).min(); ll = low.shift(1).rolling(N).min(); rng = np.maximum(hh - lc, hc - ll); buy_trig = open_ + k1 * rng; sell_trig = open_ - k2 * rng; 状态机：close > buy_trig -> 1；close < sell_trig -> 0；否则保持前日仓位。","risks":"传统 Dual Thrust 多用于日内即时突破，改为日线收盘信号+次日开盘成交时会损失触发日当天的部分涨幅并承担隔夜跳空风险，因此建议适当拉长 N（如 5~10 日）或结合 Parabolic SAR 作为持仓保护以提升盈亏比。"}]}};
+
+</script>
+<script>
+(() => {
+  'use strict';
+
+  const STANCE = {
+    bullish: ['偏多', 'bull'], neutral_bullish: ['中性偏多', 'bull'], neutral: ['中性', 'neutral'],
+    neutral_bearish: ['中性偏空', 'bear'], bearish: ['偏空', 'bear'],
+  };
+  const REGION = { domestic: '国内', overseas: '海外', global: '国内外' };
+  const REGION_FILTER = [['all', '全部'], ['domestic', '国内'], ['overseas', '海外']];
+  const SENTIMENT_FILTER = [['all', '全部'], ['bullish', '偏多'], ['neutral', '中性'], ['bearish', '偏空']];
+
+  const fallback = window.__BRIEF_FALLBACK__ || {};
+  // 每份数据各自一套状态:一份读失败不影响另一份
+  const state = {
+    gold: { data: fallback.gold || null },
+    quant: { data: fallback.quant || null },
+  };
+  const filter = { tags: 'all', views: 'all', posts: 'all', strategies: 'all' };
+  const opened = new Set();
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+  const add = (parent, ...kids) => { parent.append(...kids.filter(Boolean)); return parent; };
+  const list = (v) => (Array.isArray(v) ? v : []);
+  /* ---------- 原文链接 ---------- */
+
+  // 公众号原始链接是 http://,宿主的 openExternal 只接受 https
+  const normalizeUrl = (url) => {
+    const u = String(url || '').trim().replace(/^http:\/\//i, 'https://');
+    return /^https:\/\//i.test(u) ? u : '';
+  };
+
+  function link(url, text) {
+    const href = normalizeUrl(url);
+    if (!href) return el('span', 'hint', text + '（无可用链接）');
+    const a = el('a', '', text);
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.title = href;
+    return a;
+  }
+
+  const source = (url, label, title) => {
+    const p = el('p', 'source');
+    p.append(link(url, label));
+    if (title) p.append(el('small', '', title));
+    return p;
+  };
+
+  /* ---------- 小组件 ---------- */
+
+  const badge = (text, tone) => {
+    const b = el('span', 'badge');
+    if (tone) b.append(el('span', 'dot ' + tone));
+    b.append(text);
+    return b;
+  };
+  const stanceBadge = (key) => {
+    const s = STANCE[key] || [key || '未标注', 'neutral'];
+    return badge(s[0], s[1]);
+  };
+  const metaLine = (...parts) => el('p', 'meta-line', parts.filter(Boolean).join(' · '));
+  const bullets = (items, cls) => {
+    const ul = el('ul', cls);
+    for (const t of list(items)) ul.append(el('li', '', t));
+    return ul;
+  };
+
+  function chips(box, key, options, redraw) {
+    box.replaceChildren();
+    for (const [value, label] of options) {
+      const b = el('button', 'chip', label);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(filter[key] === value));
+      b.onclick = () => {
+        filter[key] = value;
+        for (const other of box.children) other.setAttribute('aria-pressed', String(other === b));
+        redraw();
+      };
+      box.append(b);
+    }
+  }
+
+  function panel(id, pick, draw, emptyText) {
+    const box = $(id), key = box.dataset.zone, s = state[key];
+    box.replaceChildren();
+    const value = pick(s.data);
+    if (value == null || (Array.isArray(value) && !value.length)) box.append(el('p', 'hint', emptyText));
+    else draw(box, value, s.data);
+  }
+
+  /* ---------- 上栏:黄金舆情 ---------- */
+
+  function drawOverview(box, o, gold) {
+    const grid = el('div', 'grid');
+
+    const mood = add(el('div', 'card'), el('h3', '', '情绪概览'), el('span', 'big', o.overallLabel || '—'),
+      el('p', 'meta-line', '综合分 ' + (o.overallScore ?? '—') + ' / 100'));
+    const parts = [['偏多', o.bullishPct, 'bull'], ['中性', o.neutralPct, 'neutral'], ['偏空', o.bearishPct, 'bear']];
+    const split = el('div', 'split'), legend = el('div', 'legend');
+    split.setAttribute('role', 'img');
+    split.setAttribute('aria-label', parts.map((p) => p[0] + ' ' + p[1] + '%').join('，'));
+    for (const [name, pct, tone] of parts) {
+      const seg = el('span', tone);
+      seg.style.flex = String(Number(pct) || 0);
+      seg.title = name + ' ' + pct + '%';
+      split.append(seg);
+      add(legend, add(el('span'), el('span', 'dot ' + tone), document.createTextNode(name + ' ' + pct + '%')));
+    }
+    add(mood, split, legend);
+    grid.append(mood);
+
+    const t = gold.googleTrendsSummary;
+    if (t) {
+      const stat = (label, v) => add(el('div'), el('span', 'big', String(v ?? '—')), el('span', 'meta-line', label));
+      grid.append(add(el('div', 'card'), el('h3', '', 'Google 搜索热度 · gold price'),
+        add(el('div', 'stats'), stat('峰值 ' + (t.peakDate || ''), t.peakValue), stat('最新 ' + (t.latestDate || ''), t.latestValue)),
+        el('p', 'meta-line', t.timeframe), el('p', 'body', t.insight)));
+    }
+    grid.append(add(el('div', 'card'), el('h3', '', '总体判断'), el('p', 'body', o.summary)));
+    box.append(grid);
+
+    box.append(add(el('div', 'grid'),
+      add(el('div', 'card'), el('h3', '', '国内舆情'), el('p', 'body', o.domesticTone)),
+      add(el('div', 'card'), el('h3', '', '海外舆情'), el('p', 'body', o.overseasTone))));
+
+    if (list(o.keyDrivers).length) {
+      box.append(add(el('div', 'card'), el('h3', '', '核心驱动'), bullets(o.keyDrivers, 'drivers')));
+    }
+  }
+
+  function drawTags(box, tags) {
+    const shown = tags.filter((t) => filter.tags === 'all' || t.sentiment === filter.tags)
+      .sort((a, b) => (b.weight || 0) - (a.weight || 0));
+    if (!shown.length) { box.append(el('p', 'hint', '这个情绪下没有热词')); return; }
+    const grid = el('div', 'grid');
+    for (const t of shown) {
+      const bar = el('div', 'track'), fill = el('span');
+      fill.style.width = Math.max(0, Math.min(100, Number(t.weight) || 0)) + '%';
+      bar.append(fill);
+      bar.title = '热度权重 ' + t.weight;
+      grid.append(add(el('article', 'item'),
+        add(el('div', 'line between'), el('h4', '', t.tag), stanceBadge(t.sentiment)),
+        bar,
+        metaLine('热度 ' + t.weight, '提及 ' + t.count, REGION[t.region]),
+        el('p', 'body', t.desc),
+        source(t.sampleUrl, '样本原文 ↗', t.sampleTitle)));
+    }
+    box.append(grid);
+  }
+
+  // 国内/海外筛选:global 两边都算
+  const inRegion = (item, key) => filter[key] === 'all' || item.region === filter[key] || item.region === 'global';
+
+  function drawViews(box, views) {
+    const shown = views.filter((v) => inRegion(v, 'views'));
+    if (!shown.length) { box.append(el('p', 'hint', '这个地区没有观点')); return; }
+    const grid = el('div', 'grid wide');
+    for (const v of shown) {
+      grid.append(add(el('article', 'item'),
+        add(el('div', 'line between'), add(el('div', 'line'), el('span', 'id', v.id), badge(REGION[v.region] || v.region)), stanceBadge(v.stance)),
+        el('h4', '', v.title),
+        metaLine(v.platform, v.author, v.publishedAt),
+        el('p', 'body', v.summary),
+        bullets(v.keyPoints, 'body'),
+        source(v.url, '打开原文 ↗')));
+    }
+    box.append(grid);
+  }
+
+  function drawPosts(box, posts) {
+    const shown = posts.filter((p) => inRegion(p, 'posts'));
+    if (!shown.length) { box.append(el('p', 'hint', '这个地区没有讨论')); return; }
+    const grid = el('div', 'grid wide');
+    for (const p of shown) {
+      grid.append(add(el('article', 'item'),
+        add(el('div', 'line between'), add(el('div', 'line'), badge(p.platform), badge(REGION[p.region] || p.region)), stanceBadge(p.sentiment)),
+        add(el('h4'), link(p.url, p.title + ' ↗')),
+        metaLine(p.author, p.publishedAt, p.engagement),
+        el('p', 'body', p.excerpt)));
+    }
+    box.append(grid);
+  }
+
+  /* ---------- 下栏:策略信源 ---------- */
+
+  function logic(s) {
+    const d = el('details'), body = el('dl', 'logic');
+    d.open = opened.has(s.id);
+    d.addEventListener('toggle', () => { if (d.open) opened.add(s.id); else opened.delete(s.id); });
+    const l = s.strategyLogic || {};
+    const row = (label, node) => add(el('div'), el('dt', '', label), node);
+    const text = (v) => el('dd', '', v);
+    const rows = [
+      ['入场', l.entry && text(l.entry)],
+      ['离场', l.exit && text(l.exit)],
+      ['指标', list(l.indicators).length ? add(el('dd'), bullets(l.indicators)) : null],
+      ['周期', l.timeframe && text(l.timeframe)],
+      ['风控', l.riskControl && text(l.riskControl)],
+      ['代码切入点', s.codeEntryPoint && add(el('dd'), el('pre', '', s.codeEntryPoint))],
+      ['风险与坑', s.risks && text(s.risks)],
+    ];
+    for (const [label, node] of rows) if (node) body.append(row(label, node));
+    return add(d, el('summary', '', '策略规则与代码切入点'), body);
+  }
+
+  function drawStrategies(box, strategies) {
+    const shown = strategies.filter((s) => inRegion(s, 'strategies'));
+    if (!shown.length) { box.append(el('p', 'hint', '这个地区没有策略')); return; }
+    const grid = el('div', 'grid wide');
+    for (const s of shown) {
+      const card = add(el('article', 'item'),
+        add(el('div', 'line between'),
+          add(el('div', 'line'), el('span', 'id', s.id), badge(s.platform), badge(REGION[s.region] || s.region)),
+          badge('可编码度 ' + s.codeabilityScore + '/10')),
+        el('h4', '', s.title),
+        metaLine(s.category, s.author, s.publishedAt),
+        el('p', 'body', s.summary),
+        s.dailyOhlcvFit && el('p', 'meta-line', '日线适配：' + s.dailyOhlcvFit),
+        logic(s),
+        source(s.url, '打开原文 ↗', s.originalTitle));
+      card.id = 'strategy-' + s.id;
+      grid.append(card);
+    }
+    box.append(grid);
+  }
+
+  /* ---------- 渲染与读取 ---------- */
+
+  const drawTagPanel = () => panel('p-tags', (d) => list(d.hotTags), drawTags, '还没有热词');
+  const drawViewPanel = () => panel('p-views', (d) => list(d.trendViews), drawViews, '还没有趋势观点');
+  const drawPostPanel = () => panel('p-posts', (d) => list(d.featuredPosts), drawPosts, '还没有精选讨论');
+  const drawStrategyPanel = () => panel('p-strategies', (d) => list(d.strategies), drawStrategies, '还没有策略信源');
+
+  function renderMeta() {
+    const g = state.gold.data, q = state.quant.data;
+    const stamps = [g && g.generatedAt, q && q.generatedAt].filter(Boolean).sort();
+    $('m-updated').textContent = stamps.length ? stamps[stamps.length - 1].slice(0, 16).replace('T', ' ') : '—';
+    $('m-platforms').textContent = g && g.platforms ? g.platforms.length + ' 个' : '—';
+    $('m-platforms').title = g ? list(g.platforms).join('、') : '';
+    $('m-samples').textContent = g && g.sampleCount != null ? g.sampleCount + ' 条' : '—';
+    $('m-source').textContent = '录制当日快照';
+    $('gold-range').textContent = g && g.timeRange ? g.timeRange : '';
+    $('quant-criteria').textContent = q && q.strategies ? '共 ' + q.strategies.length + ' 个' : '';
+    $('quant-criteria').title = q && q.selectionCriteria ? q.selectionCriteria : '';
+  }
+
+  function render() {
+    renderMeta();
+    panel('p-overview', (d) => d.sentimentOverview, drawOverview, '还没有情绪概览');
+    drawTagPanel();
+    drawViewPanel();
+    drawPostPanel();
+    drawStrategyPanel();
+  }
+
+  for (const b of document.querySelectorAll('[data-jump]')) {
+    b.onclick = () => $(b.dataset.jump).scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  chips($('f-tags'), 'tags', SENTIMENT_FILTER, drawTagPanel);
+  chips($('f-views'), 'views', REGION_FILTER, drawViewPanel);
+  chips($('f-posts'), 'posts', REGION_FILTER, drawPostPanel);
+  chips($('f-strategies'), 'strategies', REGION_FILTER, drawStrategyPanel);
+
+  render();
+})();
+
+</script>
+</body>
+</html>

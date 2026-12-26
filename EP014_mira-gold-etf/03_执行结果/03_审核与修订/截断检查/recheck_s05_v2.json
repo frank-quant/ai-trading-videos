@@ -1,0 +1,49 @@
+{
+  "v1_sha": {
+    "strategy.py": "4be471fedf6f2edf503b9b6f8de9a785bc8fab9f69b563658f0af1b355a70948",
+    "signals.csv": "d9d15d39309f03e615bfbabcbee41a96fe7646cbcd6311045cc26b929da15826",
+    "notes.md": "c990706416eca754242be962d5ae93e907b3088e0d32b6167c54eb2afb8f2371"
+  },
+  "v2_sha": {
+    "strategy.py": "87da8d1a5dae00a630b41a2373590af776b15081d48acd1de5b2980e87e36973",
+    "signals.csv": "d9d15d39309f03e615bfbabcbee41a96fe7646cbcd6311045cc26b929da15826",
+    "notes.md": "a9a185cb6b57bd509a4c7cf53fd937bbf8f5c8096c12fc5243d0a129ec3aa4cf"
+  },
+  "v2_vs_v1_signals_identical_bytes": true,
+  "full_rerun_sha": "d9d15d39309f03e615bfbabcbee41a96fe7646cbcd6311045cc26b929da15826",
+  "full_rerun_identical_to_submitted": true,
+  "v2_2026_11_27": "0",
+  "v2_2026_11_30": "0",
+  "v2_rows": 3123,
+  "v2_dates_ok": true,
+  "formal": [
+    {
+      "kind": "buy",
+      "cut": "2026-02-02",
+      "input_bars": 3045,
+      "rows": 2925,
+      "last": [
+        "2026-02-02",
+        "1"
+      ],
+      "mismatch": []
+    },
+    {
+      "kind": "sell",
+      "cut": "2026-02-04",
+      "input_bars": 3047,
+      "rows": 2927,
+      "last": [
+        "2026-02-04",
+        "0"
+      ],
+      "mismatch": []
+    }
+  ],
+  "sweep": {
+    "cuts": 369,
+    "buys": 179,
+    "sells": 179,
+    "mismatch_cuts": []
+  }
+}

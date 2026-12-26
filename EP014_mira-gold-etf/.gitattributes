@@ -1,0 +1,3 @@
+# Preserve original signal hashes across platforms.
+**/S??.csv -text
+*.csv linguist-generated=true
