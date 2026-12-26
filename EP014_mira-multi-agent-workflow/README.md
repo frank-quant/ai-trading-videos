@@ -1,4 +1,4 @@
-# EP014 · 我是怎么用多个 AI 做量化交易的？完整工作流公开
+# EP014 · 多 Agent 协作开发｜我如何用 Mira 组建 AI 量化团队
 
 这期我用 [Mira（我的邀请链接）](https://mira.pro/r/a-kperp57j) 搭了一套**多 Agent 工作流**，把 Gemini、DeepSeek、Codex 和 Claude 组织成一支 AI 量化团队。拿华安黄金 ETF（`518880.SH`）做例子，完整演示我怎么派活、让多个 Agent 同时开工，以及发现问题后怎么交回原作者修改、复验。
 
