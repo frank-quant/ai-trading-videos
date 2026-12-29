@@ -1,5 +1,7 @@
 # EP014 · 多 Agent 协作开发｜我如何用 Mira 组建 AI 量化团队
 
+📺 看视频：[B站](https://www.bilibili.com/video/BV1rf2MzZExB/) · [YouTube](https://youtu.be/iCSm3Cu9YI8)
+
 这期我用 [Mira（专属邀请链接）](https://mira.pro/r/frank-quant) 搭了一套**多 Agent 工作流**，把 Gemini、DeepSeek、Codex 和 Claude 组织成一支 AI 量化团队。拿华安黄金 ETF（`518880.SH`）做例子，完整演示我怎么派活、让多个 Agent 同时开工，以及发现问题后怎么交回原作者修改、复验。
 
 我在 Mira Bot 里建了一个「量化交易助手」。从找研究思路到拿到最终报告，我分六次给它发指令。它负责在同一个工作区里创建会话、分派任务，我负责定规则、验收每一步的交付物，决定什么时候进入下一步。

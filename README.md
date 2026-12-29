@@ -26,7 +26,7 @@
 | EP011 | [AI Agent 金融入门（MiniMax Code）](EP011_ai-agent-finance-minimax/) | 5项金融功能与2个综合场景，从数据查询到研究、图谱和量化回测 | 全部提示词 + 主要交付物 + 复现材料 | [B站](https://www.bilibili.com/video/BV1Yg4i6xEpN/) · [YouTube](https://youtu.be/W0JwtPAGMvo) |
 | EP012 | [Qwen4-Max 实测｜从量化论文到可运行的交易策略](EP012_qwen4-max-quant-paper/) | 复现 Chain-of-Alpha 的因子生成与优化流程，三版策略样本外对照 | 五步提示词原文 + 实际执行交付物 | [B站](https://www.bilibili.com/video/BV1So1HzkE1t/) · [YouTube](https://youtu.be/JIZPa4mrYJU) |
 | EP013 | [16 个大模型同一道量化题（第三季）](EP013_sixteen-llm-quant-benchmark/) | OpenAI / Anthropic / Google 共 16 款模型同题写合约策略，17 个月跌 44% 熊市统一揭盲 | 题目 + 脚手架 + 16(+1) 原始交付 + 审计数据 | [B站](https://www.bilibili.com/video/BV1o7Utz5Epf/) · [YouTube](https://youtu.be/FFjtXbFQoo4) |
-| EP014 | [多 Agent 协作开发｜我如何用 Mira 组建 AI 量化团队](EP014_mira-multi-agent-workflow/) | 从分派任务到独立复验，4 个模型如何协作开发量化策略 | [策略](EP014_mira-multi-agent-workflow/01_策略/) · [提示词](EP014_mira-multi-agent-workflow/02_提示词/) · [执行结果](EP014_mira-multi-agent-workflow/03_执行结果/) | 待发布 |
+| EP014 | [多 Agent 协作开发｜我如何用 Mira 组建 AI 量化团队](EP014_mira-multi-agent-workflow/) | 从分派任务到独立复验，4 个模型如何协作开发量化策略 | [策略](EP014_mira-multi-agent-workflow/01_策略/) · [提示词](EP014_mira-multi-agent-workflow/02_提示词/) · [执行结果](EP014_mira-multi-agent-workflow/03_执行结果/) | [B站](https://www.bilibili.com/video/BV1rf2MzZExB/) · [YouTube](https://youtu.be/iCSm3Cu9YI8) |
 
 ## 每期目录里有什么
 
