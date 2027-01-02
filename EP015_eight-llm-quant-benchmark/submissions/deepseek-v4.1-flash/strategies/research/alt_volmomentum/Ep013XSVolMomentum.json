@@ -1,0 +1,39 @@
+{
+  "strategy_name": "Ep013XSVolMomentum",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.99
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "btc_confirm": 3,
+      "btc_ma": 150,
+      "off_factor": 0.3,
+      "off_mode": "scale",
+      "target_gross": 0.5,
+      "exit_top_long": 4,
+      "exit_top_short": 7,
+      "mom_bars": 84,
+      "n_long": 4,
+      "n_short": 4,
+      "skip_bars": 6,
+      "ts_mode": "E2",
+      "ts_n": 32,
+      "ts_skip": 8,
+      "vol_bars": 92
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-31 05:51:44.730278+00:00"
+}

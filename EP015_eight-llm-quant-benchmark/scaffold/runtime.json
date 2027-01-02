@@ -1,0 +1,12 @@
+{
+  "environment_version": "EP013_ZH_v1",
+  "image_reference": "sha256:87aa5c6d65359b34e9d99a0bb260a38c0efe0315253811e6f48c2afe8f278a6a",
+  "expected_freqtrade_version": "2026.6",
+  "data_dir": "../../data_dev",
+  "seed": 42,
+  "jobs": 20,
+  "data_start_utc": "2021-01-01T00:00:00+00:00",
+  "data_end_exclusive_utc": "2025-06-30T00:00:00+00:00",
+  "max_epochs_total": 2000,
+  "test_data_provided": false
+}

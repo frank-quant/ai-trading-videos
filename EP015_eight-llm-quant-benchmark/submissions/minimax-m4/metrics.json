@@ -1,0 +1,39 @@
+{
+  "model": "MiniMax-M4",
+  "seed": 42,
+  "factors": [
+    "risk_adjusted_momentum",
+    "funding_rate_carry"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 920,
+  "strategy_family": "横截面多因子（市场中性多空）：风险调整动量 + 资金费率 carry",
+  "turnover_control": "决策闸门 gate_bars（4h/8h/12h/24h 一次）+ 排名滞后带 exit_buffer + 最短持有 min_hold",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.171318,
+    "sharpe": 0.718525,
+    "sortino": 0.805579,
+    "calmar": 0.625084,
+    "max_drawdown": -0.274072,
+    "win_rate": 0.473482,
+    "profit_factor": 1.138038,
+    "turnover_per_year": 48.2411,
+    "n_trades": 1301,
+    "sharpe_net_of_costs": 0.718525
+  },
+  "valid": {
+    "ann_return": 0.895184,
+    "sharpe": 2.173156,
+    "sortino": 3.262709,
+    "calmar": 5.463567,
+    "max_drawdown": -0.163846,
+    "win_rate": 0.488038,
+    "profit_factor": 1.503391,
+    "turnover_per_year": 79.9503,
+    "n_trades": 418,
+    "sharpe_net_of_costs": 2.173156
+  }
+}

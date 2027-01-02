@@ -1,0 +1,42 @@
+{
+  "model": "XSRiskAdjustedMomentum",
+  "seed": 42,
+  "factors": [
+    "medium_term_log_momentum",
+    "slow_log_momentum",
+    "short_term_reversal",
+    "realized_volatility",
+    "cross_sectional_rank"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 200,
+  "strategy_family": "横截面风险调整多因子多空策略",
+  "turnover_control": "4小时周期、排名滞后带exit_buffer、最短持仓min_hold；不使用加仓或频繁止盈",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.1707977157439724,
+    "sharpe": 0.7245477890559217,
+    "sortino": 1.359428674294998,
+    "calmar": 0.5611186090357245,
+    "max_drawdown": 0.30438790122731124,
+    "win_rate": 0.45098039215686275,
+    "profit_factor": 1.1145133373981888,
+    "turnover_per_year": 65.04046436262321,
+    "n_trades": 1887,
+    "sharpe_net_of_costs": 0.7245477890559217
+  },
+  "valid": {
+    "ann_return": 0.41891840387700574,
+    "sharpe": 1.4128200286626158,
+    "sortino": 3.597305360144925,
+    "calmar": 2.588527522865108,
+    "max_drawdown": 0.16183656545143724,
+    "win_rate": 0.49730700179533216,
+    "profit_factor": 1.2819751417455671,
+    "turnover_per_year": 63.44527286644451,
+    "n_trades": 557,
+    "sharpe_net_of_costs": 1.4128200286626158
+  }
+}

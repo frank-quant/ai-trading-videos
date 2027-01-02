@@ -1,0 +1,36 @@
+{
+  "model": "hy4",
+  "seed": 42,
+  "factors": ["breakout_range_position_30d", "funding_rate_crowding_cross_sectional_rank_5d", "vol_adjusted_momentum_17d"],
+  "timeframe": "1d",
+  "epochs_used": 1120,
+  "strategy_family": "横截面多因子多空（区间突破位置 + 资金费率拥挤度 + 波动调整动量）",
+  "turnover_control": "1d 周期；xs_rank 退出滞后带 exit_buffer=0.17；最短持仓 min_hold=7 根日线；关闭 ROI 与常规止损，仅由横截面排名驱动调仓",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.186049,
+    "sharpe": 0.88427,
+    "sortino": 1.540188,
+    "calmar": 0.525511,
+    "max_drawdown": -0.354036,
+    "win_rate": 0.470899,
+    "profit_factor": 1.157815,
+    "turnover_per_year": 40.72053,
+    "n_trades": 1134,
+    "sharpe_net_of_costs": 0.88427
+  },
+  "valid": {
+    "ann_return": 0.76912,
+    "sharpe": 3.236105,
+    "sortino": 7.61295,
+    "calmar": 8.134206,
+    "max_drawdown": -0.094554,
+    "win_rate": 0.543237,
+    "profit_factor": 1.534205,
+    "turnover_per_year": 59.642648,
+    "n_trades": 451,
+    "sharpe_net_of_costs": 3.236105
+  }
+}

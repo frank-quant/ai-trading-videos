@@ -1,0 +1,32 @@
+{
+  "strategy_name": "XSMomRev",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.99
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "exit_buffer": 0.14,
+      "min_hold": 14,
+      "mom_window": 15,
+      "n_long": 5,
+      "n_short": 3,
+      "rev_weight": 0.7,
+      "rev_window": 2,
+      "vol_window": 42
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-31T17:01:29.984675+00:00"
+}

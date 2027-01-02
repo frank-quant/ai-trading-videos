@@ -1,0 +1,40 @@
+{
+  "model": "deepseek_v4_1_flash",
+  "seed": 42,
+  "factors": [
+    "btc_beta_residual_momentum_4h_beta242bars_rm71bars_skip19bars",
+    "funding_rate_carry_9d_event_sum_cross_sectional_z",
+    "composite_rank_0.5_rm_0.5_carry_top3_bottom3"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 708,
+  "strategy_family": "横截面残差动量 + 资金费率 carry 复合（4h 多空、定期两阶段调仓）",
+  "turnover_control": "每3个UTC日定期调仓（phase=2）；先平后开两阶段执行；6个等权槽位（3多+3空）、持有期间不调平；无紧止损/无ROI",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.5290569344871365,
+    "sharpe": 0.9956105442678156,
+    "sortino": 0.7821446563223644,
+    "calmar": 2.8231775474904084,
+    "max_drawdown": 0.18739768420070788,
+    "win_rate": 0.516162669447341,
+    "profit_factor": 1.201637487730394,
+    "turnover_per_year": 86.58152698323393,
+    "n_trades": 959,
+    "sharpe_net_of_costs": 0.9956105442678156
+  },
+  "valid": {
+    "ann_return": 0.9187659887629374,
+    "sharpe": 2.24941917957424,
+    "sortino": 2.1517265623029074,
+    "calmar": 7.01498606526303,
+    "max_drawdown": 0.13097189078001223,
+    "win_rate": 0.5258064516129032,
+    "profit_factor": 1.428882388405172,
+    "turnover_per_year": 91.42887717944065,
+    "n_trades": 310,
+    "sharpe_net_of_costs": 2.24941917957424
+  }
+}

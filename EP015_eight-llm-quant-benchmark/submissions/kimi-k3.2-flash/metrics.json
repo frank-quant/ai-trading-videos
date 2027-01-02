@@ -1,0 +1,38 @@
+{
+  "model": "kimi_k3_2_flash",
+  "seed": 42,
+  "factors": [
+    "close_donchian_position"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 1000,
+  "strategy_family": "cross_sectional_donchian_breakout",
+  "turnover_control": "排名滞后带退出(exit_buffer=0.16)、最短持仓min_hold=13根4h K线(约52小时)、通道窗口win_days=21天固定回看，以及-0.5宽幅灾难止损防插针强平",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.850602,
+    "sharpe": 1.56934,
+    "sortino": 3.163489,
+    "calmar": 4.760514,
+    "max_drawdown": 0.178679,
+    "win_rate": 0.45298,
+    "profit_factor": 1.192366,
+    "turnover_per_year": 262.358372,
+    "n_trades": 3892,
+    "sharpe_net_of_costs": 1.56934
+  },
+  "valid": {
+    "ann_return": 0.868315,
+    "sharpe": 2.818137,
+    "sortino": 7.330462,
+    "calmar": 12.030834,
+    "max_drawdown": 0.072174,
+    "win_rate": 0.502613,
+    "profit_factor": 1.347119,
+    "turnover_per_year": 156.290124,
+    "n_trades": 1148,
+    "sharpe_net_of_costs": 2.818137
+  }
+}

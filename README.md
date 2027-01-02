@@ -27,6 +27,7 @@
 | EP012 | [Qwen4-Max 实测｜从量化论文到可运行的交易策略](EP012_qwen4-max-quant-paper/) | 复现 Chain-of-Alpha 的因子生成与优化流程，三版策略样本外对照 | 五步提示词原文 + 实际执行交付物 | [B站](https://www.bilibili.com/video/BV1So1HzkE1t/) · [YouTube](https://youtu.be/JIZPa4mrYJU) |
 | EP013 | [16 个大模型同一道量化题（第三季）](EP013_sixteen-llm-quant-benchmark/) | OpenAI / Anthropic / Google 共 16 款模型同题写合约策略，17 个月跌 44% 熊市统一揭盲 | 题目 + 脚手架 + 16(+1) 原始交付 + 审计数据 | [B站](https://www.bilibili.com/video/BV1o7Utz5Epf/) · [YouTube](https://youtu.be/FFjtXbFQoo4) |
 | EP014 | [多 Agent 协作开发｜我如何用 Mira 组建 AI 量化团队](EP014_mira-multi-agent-workflow/) | 从分派任务到独立复验，4 个模型如何协作开发量化策略 | [策略](EP014_mira-multi-agent-workflow/01_策略/) · [提示词](EP014_mira-multi-agent-workflow/02_提示词/) · [执行结果](EP014_mira-multi-agent-workflow/03_执行结果/) | [B站](https://www.bilibili.com/video/BV1rf2MzZExB/) · [YouTube](https://youtu.be/iCSm3Cu9YI8) |
+| EP015 | [8 款国产大模型同一道量化题](EP015_eight-llm-quant-benchmark/) | 沿用 EP013 的 17 个月样本外测试，8 款中 3 款盈利，MiniMax M4 收益 +21.48% | 统一考题 + 8 份答卷 + 逐笔交易 + [24 模型合榜](EP015_eight-llm-quant-benchmark/results/EP015_中美24模型合榜.csv) | 待发布 |
 
 ## 每期目录里有什么
 
@@ -59,6 +60,7 @@
 | EP012 | 五步提示词、候选账本、策略代码、已保存模型与三版揭盲明细 | Claude Code / Qwen4-Max | 跟做需同口径行情，查看交付物可直接打开 | [配套资料](EP012_qwen4-max-quant-paper/) |
 | EP013 | 统一考题 + 脚手架 + 16 模型(+1 对照)原始策略与文档 + 17 个月审计数据 | Freqtrade 容器（2026.6） | 镜像自带，查看交付与数据可直接打开 | [配套资料](EP013_sixteen-llm-quant-benchmark/) |
 | EP014 | 多 Agent 协作开发的 10 个策略、统一回测与截断检查 | 本机 Python | 看结果无需账号，完整复算需 [依赖](EP014_mira-multi-agent-workflow/04_复现工具/requirements.txt) 和同口径日线 | [复现说明](EP014_mira-multi-agent-workflow/04_复现工具/) |
+| EP015 | 8 份策略与配置、统一脚手架、逐月和逐笔明细、24 模型合榜 | Python 3.10+ / Freqtrade 容器（2026.6） | 查看结果无需环境，复跑需冻结镜像和同口径行情 | [复跑说明](EP015_eight-llm-quant-benchmark/) |
 
 宿主机那部分(EP004 / EP007):
 

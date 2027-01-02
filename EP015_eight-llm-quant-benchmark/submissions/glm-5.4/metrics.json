@@ -1,0 +1,40 @@
+{
+  "model": "glm-5.4",
+  "seed": 42,
+  "factors": [
+    "hi250: close / rolling_max(high,250)  52周新高距离（锚定效应，长期动量），权重1.5",
+    "bpos30: (close - SMA30) / (sigma30*close)  30日趋势强度（波动归一中期动量），权重0.5",
+    "fund7: -mean(funding_rate, 7天)  资金费率水平取负（多头拥挤度+carry），权重0.5"
+  ],
+  "timeframe": "1d",
+  "epochs_used": 500,
+  "strategy_family": "横截面多因子多空（20币池当日z-score加权合成→百分位排名→前3多/后3空，美元近似中性）",
+  "turnover_control": "排名滞后带 exit_buffer=0.09（约2个名次）+ 信号退出最短持仓 min_hold=2天 + 1d低频周期；年换手(双边名义/平均权益) 训练12.5、验证15.1",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.230319,
+    "sharpe": 1.214417,
+    "sortino": 1.053866,
+    "calmar": 2.158167,
+    "max_drawdown": -0.10672,
+    "win_rate": 0.443439,
+    "profit_factor": 1.425257,
+    "turnover_per_year": 12.51497,
+    "n_trades": 442,
+    "sharpe_net_of_costs": 1.161742
+  },
+  "valid": {
+    "ann_return": 0.432897,
+    "sharpe": 2.28765,
+    "sortino": 2.345241,
+    "calmar": 8.617465,
+    "max_drawdown": -0.050235,
+    "win_rate": 0.519737,
+    "profit_factor": 1.917687,
+    "turnover_per_year": 15.073528,
+    "n_trades": 152,
+    "sharpe_net_of_costs": 2.234127
+  }
+}

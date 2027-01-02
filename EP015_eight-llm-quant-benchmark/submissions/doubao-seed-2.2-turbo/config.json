@@ -1,0 +1,112 @@
+{
+  "$schema": "https://schema.freqtrade.io/schema.json",
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "stake_currency": "USDT",
+  "stake_amount": "unlimited",
+  "tradable_balance_ratio": 0.99,
+  "max_open_trades": 20,
+  "dry_run": true,
+  "dry_run_wallet": 10000,
+  "_seed": 42,
+  "fee": 0.0006,
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "pair_whitelist": [
+      "BTC/USDT:USDT",
+      "ETH/USDT:USDT",
+      "SOL/USDT:USDT",
+      "BNB/USDT:USDT",
+      "XRP/USDT:USDT",
+      "DOGE/USDT:USDT",
+      "ADA/USDT:USDT",
+      "LINK/USDT:USDT",
+      "LTC/USDT:USDT",
+      "BCH/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "DOT/USDT:USDT",
+      "UNI/USDT:USDT",
+      "ATOM/USDT:USDT",
+      "NEAR/USDT:USDT",
+      "FIL/USDT:USDT",
+      "ETC/USDT:USDT",
+      "TRX/USDT:USDT",
+      "XLM/USDT:USDT",
+      "AAVE/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "dataformat_ohlcv": "feather",
+  "dataformat_trades": "feather",
+  "_comment": "EP013统一干净配置；不含历史策略或最终参数。仅允许模拟回测。",
+  "_fee_comment": "统一每侧0.06%；不是完整的盘口冲击或滑点模拟。",
+  "_ep013_final": {
+    "strategy_class": "XSMultifactorLS",
+    "strategy_file": "strategies/XSMultifactorLS.py",
+    "params_loaded_by": "Freqtrade 2026.6 自动加载与策略同名 sidecar：strategies/XSMultifactorLS.json（普通 backtesting 启动日志可见 Loading parameters from file）",
+    "selected_epoch": 373,
+    "selection_rule": "EP004ValidLoss 最小 loss（该试验同时为 500 轮中最大 valid_sharpe）",
+    "hyperopt_epochs_total": 500,
+    "seed": 42,
+    "hyperopt_timerange": "20210101-20250630 combined；目标函数内部按 close_date 以 2024-07-01 拆 TRAIN/VALID",
+    "objective_epoch373": {
+      "loss": -3.358057,
+      "train_sharpe_ep004_combined_split": 0.2446,
+      "valid_sharpe_ep004_combined_split": 3.3581,
+      "n_train": 1294,
+      "n_valid": 436
+    },
+    "final_buy_params": {
+      "n_long": 9,
+      "n_short": 6,
+      "exit_buffer": 0.15,
+      "min_hold": 60,
+      "short_cat": 0.55
+    },
+    "fixed_strategy_settings": {
+      "timeframe": "4h",
+      "leverage": 1.0,
+      "global_stoploss": -0.99,
+      "short_squeeze_cap": "custom_exit: is_short and current_profit <= -short_cat -> short_squeeze_cap",
+      "factor_windows_4h_bars": {"vol": 84, "fund": 18, "reversal": 24, "trend": 252},
+      "factor_weights": {"vol": 0.4, "fund": 0.3, "reversal": 0.15, "trend": 0.15},
+      "short_gate": "(close < MA120) OR (close / MAX(close,252) < 0.85)，并再 shift(1)"
+    },
+    "reproduction_logs_utc": {
+      "train": "logs/20261231T102944538901Z_backtest.log",
+      "valid": "logs/20261231T103050642884Z_backtest.log",
+      "combined": "logs/20261231T103121273455Z_backtest.log"
+    },
+    "note": "本自定义键仅作考题要求的最终参数留痕；Freqtrade 2026.6 对策略 buy 参数的实际加载以同名 sidecar JSON 为准，config 留痕、sidecar、hyperopt_results.json 的 epoch 373 三处数值一致。"
+  },
+  "api_server": {
+    "enabled": false,
+    "listen_ip_address": "127.0.0.1",
+    "listen_port": 8080,
+    "username": "",
+    "password": "",
+    "jwt_secret_key": "EP013_DISABLED_API_PLACEHOLDER_0000"
+  },
+  "telegram": {
+    "enabled": false,
+    "token": "",
+    "chat_id": ""
+  }
+}

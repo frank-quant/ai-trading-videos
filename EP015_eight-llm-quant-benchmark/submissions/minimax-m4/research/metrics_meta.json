@@ -1,0 +1,8 @@
+{
+  "model": "MiniMax-M4",
+  "factors": ["risk_adjusted_momentum", "funding_rate_carry"],
+  "timeframe": "4h",
+  "epochs_used": 920,
+  "strategy_family": "横截面多因子（市场中性多空）：风险调整动量 + 资金费率 carry",
+  "turnover_control": "决策闸门 gate_bars（4h/8h/12h/24h 一次）+ 排名滞后带 exit_buffer + 最短持有 min_hold"
+}

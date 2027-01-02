@@ -1,0 +1,145 @@
+﻿slug,vendor,model,month,is_terminal_settlement_bucket,n_trades,pnl_usdt,ret_pct,long_pnl_usdt,short_pnl_usdt,win_rate_pct,market_ret_pct
+minimax_m4,minimax,MiniMax M4,2025-07,False,40,-402.09,-4.02,506.12,-908.22,27.5,26.48
+minimax_m4,minimax,MiniMax M4,2025-08,False,31,46.26,0.46,390.43,-344.17,48.4,4.87
+minimax_m4,minimax,MiniMax M4,2025-09,False,31,215.84,2.16,-11.71,227.55,58.1,0.57
+minimax_m4,minimax,MiniMax M4,2025-10,False,37,782.29,7.82,-6.78,789.07,54.1,-16.54
+minimax_m4,minimax,MiniMax M4,2025-11,False,28,371.03,3.71,-292.33,663.36,64.3,-14.93
+minimax_m4,minimax,MiniMax M4,2025-12,False,34,47.0,0.47,-538.5,585.5,50.0,-10.21
+minimax_m4,minimax,MiniMax M4,2026-01,False,38,148.56,1.49,96.59,51.97,47.4,-13.69
+minimax_m4,minimax,MiniMax M4,2026-02,False,33,-43.85,-0.44,-759.68,715.83,36.4,-9.28
+minimax_m4,minimax,MiniMax M4,2026-03,False,42,334.0,3.34,206.62,127.38,52.4,-3.39
+minimax_m4,minimax,MiniMax M4,2026-04,False,42,-104.26,-1.04,-63.3,-40.96,31.0,2.77
+minimax_m4,minimax,MiniMax M4,2026-05,False,37,-21.13,-0.21,48.82,-69.95,51.4,3.18
+minimax_m4,minimax,MiniMax M4,2026-06,False,25,690.99,6.91,-128.89,819.88,72.0,-20.93
+minimax_m4,minimax,MiniMax M4,2026-07,False,46,105.42,1.05,144.99,-39.57,47.8,4.17
+minimax_m4,minimax,MiniMax M4,2026-08,False,41,-285.69,-2.86,363.1,-648.79,41.5,18.83
+minimax_m4,minimax,MiniMax M4,2026-09,False,41,-224.78,-2.25,665.29,-890.06,46.3,32.4
+minimax_m4,minimax,MiniMax M4,2026-10,False,46,541.4,5.41,48.19,493.2,54.3,-16.15
+minimax_m4,minimax,MiniMax M4,2026-11,False,34,-186.53,-1.87,-991.77,805.24,44.1,-24.13
+minimax_m4,minimax,MiniMax M4,2026-12,True,12,134.04,1.34,-108.69,242.73,66.7,-0.43
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-07,False,125,571.24,5.71,1401.82,-830.58,45.6,26.48
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-08,False,80,-249.66,-2.5,63.98,-313.64,40.0,4.87
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-09,False,67,474.04,4.74,272.49,201.55,56.7,0.57
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-10,False,95,-414.87,-4.15,-537.23,122.36,44.2,-16.54
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-11,False,88,428.66,4.29,-579.73,1008.39,46.6,-14.93
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2025-12,False,70,-405.34,-4.05,-493.55,88.21,34.3,-10.21
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-01,False,120,253.39,2.53,-292.82,546.21,46.7,-13.69
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-02,False,93,-555.99,-5.56,-966.54,410.56,43.0,-9.28
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-03,False,61,-4.02,-0.04,-228.46,224.44,45.9,-3.39
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-04,False,79,-213.57,-2.14,68.62,-282.19,39.2,2.77
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-05,False,98,234.72,2.35,119.16,115.57,41.8,3.18
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-06,False,91,495.51,4.96,-507.23,1002.75,52.7,-20.93
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-07,False,62,223.9,2.24,325.49,-101.59,35.5,4.17
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-08,False,83,-0.24,-0.0,992.18,-992.42,42.2,18.83
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-09,False,101,854.1,8.54,1942.16,-1088.06,48.5,32.4
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-10,False,99,-546.06,-5.46,-1037.53,491.46,38.4,-16.15
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-11,False,148,-369.22,-3.69,-1497.75,1128.54,44.6,-24.13
+kimi_k3_2_flash,moonshot,Kimi K3.2 Flash,2026-12,True,15,206.51,2.07,117.68,88.82,86.7,-0.43
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-07,False,27,-847.55,-8.48,81.74,-929.29,40.7,26.48
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-08,False,28,-99.68,-1.0,-79.12,-20.56,42.9,4.87
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-09,False,28,-216.4,-2.16,-289.08,72.68,46.4,0.57
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-10,False,27,575.54,5.76,-71.79,647.33,44.4,-16.54
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-11,False,29,458.16,4.58,-235.03,693.19,48.3,-14.93
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2025-12,False,23,-201.41,-2.01,-455.47,254.06,39.1,-10.21
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-01,False,27,1143.4,11.43,646.16,497.23,66.7,-13.69
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-02,False,30,97.69,0.98,-772.15,869.84,46.7,-9.28
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-03,False,35,641.39,6.41,-142.7,784.09,57.1,-3.39
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-04,False,28,80.06,0.8,226.9,-146.84,42.9,2.77
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-05,False,31,464.29,4.64,733.95,-269.66,54.8,3.18
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-06,False,20,-342.46,-3.42,-1307.22,964.76,55.0,-20.93
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-07,False,34,590.3,5.9,78.21,512.09,50.0,4.17
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-08,False,29,-1024.14,-10.24,545.87,-1570.01,48.3,18.83
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-09,False,25,-116.0,-1.16,948.23,-1064.23,52.0,32.4
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-10,False,24,-140.22,-1.4,-998.14,857.92,50.0,-16.15
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-11,False,28,-138.32,-1.38,-1359.21,1220.89,46.4,-24.13
+deepseek_v4_1_flash,deepseek,DeepSeek-V4.1-Flash,2026-12,True,7,40.58,0.41,-8.72,49.3,42.9,-0.43
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-07,False,38,301.59,3.02,1038.42,-736.82,47.4,26.48
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-08,False,40,-402.24,-4.02,-89.45,-312.79,37.5,4.87
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-09,False,36,485.02,4.85,348.98,136.04,50.0,0.57
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-10,False,59,-509.49,-5.09,-627.56,118.07,44.1,-16.54
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-11,False,37,-424.53,-4.25,-729.16,304.63,35.1,-14.93
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2025-12,False,37,240.64,2.41,-230.54,471.18,48.6,-10.21
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-01,False,48,-231.17,-2.31,-170.93,-60.24,37.5,-13.69
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-02,False,42,-261.16,-2.61,-1162.18,901.02,38.1,-9.28
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-03,False,43,234.7,2.35,224.67,10.04,58.1,-3.39
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-04,False,43,-353.55,-3.54,-125.31,-228.24,39.5,2.77
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-05,False,39,-40.67,-0.41,-79.45,38.78,46.2,3.18
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-06,False,42,-127.06,-1.27,-444.9,317.84,50.0,-20.93
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-07,False,40,4.29,0.04,-5.3,9.59,40.0,4.17
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-08,False,34,-51.18,-0.51,258.56,-309.74,50.0,18.83
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-09,False,47,1176.09,11.76,1497.5,-321.41,55.3,32.4
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-10,False,51,357.31,3.57,103.67,253.64,39.2,-16.15
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-11,False,51,-697.73,-6.98,-1397.96,700.23,43.1,-24.13
+kimi_k3_1_pro,moonshot,Kimi K3.1 Pro,2026-12,True,14,50.16,0.5,17.24,32.93,64.3,-0.43
+glm_5_4,zhipu,GLM-5.4,2025-07,False,9,-118.47,-1.18,139.43,-257.9,55.6,26.48
+glm_5_4,zhipu,GLM-5.4,2025-08,False,10,-177.22,-1.77,-205.12,27.9,20.0,4.87
+glm_5_4,zhipu,GLM-5.4,2025-09,False,7,-169.95,-1.7,77.48,-247.43,28.6,0.57
+glm_5_4,zhipu,GLM-5.4,2025-10,False,10,-268.53,-2.69,-192.34,-76.19,20.0,-16.54
+glm_5_4,zhipu,GLM-5.4,2025-11,False,16,-7.47,-0.07,-314.7,307.23,43.8,-14.93
+glm_5_4,zhipu,GLM-5.4,2025-12,False,17,294.71,2.95,-6.95,301.66,58.8,-10.21
+glm_5_4,zhipu,GLM-5.4,2026-01,False,14,-116.51,-1.17,-38.75,-77.76,50.0,-13.69
+glm_5_4,zhipu,GLM-5.4,2026-02,False,15,86.27,0.86,-208.49,294.75,46.7,-9.28
+glm_5_4,zhipu,GLM-5.4,2026-03,False,11,27.28,0.27,-37.52,64.8,63.6,-3.39
+glm_5_4,zhipu,GLM-5.4,2026-04,False,6,64.1,0.64,0.0,64.1,50.0,2.77
+glm_5_4,zhipu,GLM-5.4,2026-05,False,11,-139.82,-1.4,-116.57,-23.25,54.5,3.18
+glm_5_4,zhipu,GLM-5.4,2026-06,False,6,110.75,1.11,-196.33,307.09,66.7,-20.93
+glm_5_4,zhipu,GLM-5.4,2026-07,False,15,-58.61,-0.59,-212.81,154.19,26.7,4.17
+glm_5_4,zhipu,GLM-5.4,2026-08,False,11,-255.96,-2.56,-91.95,-164.01,36.4,18.83
+glm_5_4,zhipu,GLM-5.4,2026-09,False,15,410.68,4.11,1157.02,-746.34,40.0,32.4
+glm_5_4,zhipu,GLM-5.4,2026-10,False,18,-548.15,-5.48,-425.16,-122.99,27.8,-16.15
+glm_5_4,zhipu,GLM-5.4,2026-11,False,16,343.26,3.43,-323.66,666.92,62.5,-24.13
+glm_5_4,zhipu,GLM-5.4,2026-12,True,8,-124.29,-1.24,-154.08,29.79,37.5,-0.43
+hy4,tencent,Hy4,2025-07,False,33,102.96,1.03,1067.52,-964.57,45.5,26.48
+hy4,tencent,Hy4,2025-08,False,37,325.92,3.26,253.98,71.94,59.5,4.87
+hy4,tencent,Hy4,2025-09,False,40,-48.8,-0.49,-111.08,62.28,37.5,0.57
+hy4,tencent,Hy4,2025-10,False,37,-58.56,-0.59,-562.17,503.61,45.9,-16.54
+hy4,tencent,Hy4,2025-11,False,35,-163.73,-1.64,-769.14,605.42,48.6,-14.93
+hy4,tencent,Hy4,2025-12,False,38,-681.45,-6.81,-937.72,256.27,36.8,-10.21
+hy4,tencent,Hy4,2026-01,False,35,-118.93,-1.19,40.65,-159.58,42.9,-13.69
+hy4,tencent,Hy4,2026-02,False,30,-709.62,-7.1,-1338.63,629.01,33.3,-9.28
+hy4,tencent,Hy4,2026-03,False,42,-224.11,-2.24,-183.12,-40.98,40.5,-3.39
+hy4,tencent,Hy4,2026-04,False,38,-111.59,-1.12,-69.58,-42.01,47.4,2.77
+hy4,tencent,Hy4,2026-05,False,41,-29.36,-0.29,98.04,-127.39,46.3,3.18
+hy4,tencent,Hy4,2026-06,False,31,154.84,1.55,-358.95,513.8,58.1,-20.93
+hy4,tencent,Hy4,2026-07,False,31,258.07,2.58,202.4,55.66,51.6,4.17
+hy4,tencent,Hy4,2026-08,False,47,267.43,2.67,858.2,-590.77,51.1,18.83
+hy4,tencent,Hy4,2026-09,False,40,651.11,6.51,1339.14,-688.03,42.5,32.4
+hy4,tencent,Hy4,2026-10,False,41,190.37,1.9,-210.88,401.24,41.5,-16.15
+hy4,tencent,Hy4,2026-11,False,35,-362.12,-3.62,-1164.47,802.34,45.7,-24.13
+hy4,tencent,Hy4,2026-12,True,14,-259.21,-2.59,-396.4,137.19,50.0,-0.43
+qwen4_max,alibaba,Qwen4-Max,2025-07,False,21,-543.27,-5.43,784.13,-1327.4,47.6,26.48
+qwen4_max,alibaba,Qwen4-Max,2025-08,False,24,-280.2,-2.8,-288.2,8.01,41.7,4.87
+qwen4_max,alibaba,Qwen4-Max,2025-09,False,22,568.93,5.69,429.87,139.06,54.5,0.57
+qwen4_max,alibaba,Qwen4-Max,2025-10,False,23,176.98,1.77,-371.3,548.29,47.8,-16.54
+qwen4_max,alibaba,Qwen4-Max,2025-11,False,30,-1355.02,-13.55,-1048.3,-306.72,30.0,-14.93
+qwen4_max,alibaba,Qwen4-Max,2025-12,False,26,-9.99,-0.1,-360.05,350.05,46.2,-10.21
+qwen4_max,alibaba,Qwen4-Max,2026-01,False,27,283.61,2.84,236.64,46.97,63.0,-13.69
+qwen4_max,alibaba,Qwen4-Max,2026-02,False,21,-184.79,-1.85,-874.97,690.18,33.3,-9.28
+qwen4_max,alibaba,Qwen4-Max,2026-03,False,28,-153.62,-1.54,-151.69,-1.93,42.9,-3.39
+qwen4_max,alibaba,Qwen4-Max,2026-04,False,24,115.85,1.16,180.44,-64.59,54.2,2.77
+qwen4_max,alibaba,Qwen4-Max,2026-05,False,27,-183.78,-1.84,-139.45,-44.33,37.0,3.18
+qwen4_max,alibaba,Qwen4-Max,2026-06,False,27,474.42,4.74,-338.7,813.12,59.3,-20.93
+qwen4_max,alibaba,Qwen4-Max,2026-07,False,23,369.28,3.69,263.03,106.25,56.5,4.17
+qwen4_max,alibaba,Qwen4-Max,2026-08,False,27,-544.32,-5.44,189.81,-734.13,48.1,18.83
+qwen4_max,alibaba,Qwen4-Max,2026-09,False,22,250.84,2.51,694.66,-443.81,36.4,32.4
+qwen4_max,alibaba,Qwen4-Max,2026-10,False,33,713.96,7.14,301.03,412.93,57.6,-16.15
+qwen4_max,alibaba,Qwen4-Max,2026-11,False,25,-522.54,-5.23,-1220.15,697.61,44.0,-24.13
+qwen4_max,alibaba,Qwen4-Max,2026-12,True,14,-159.5,-1.6,-254.92,95.42,50.0,-0.43
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-07,False,23,1082.55,10.83,1715.97,-633.42,60.9,26.48
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-08,False,34,-1036.98,-10.37,-350.98,-686.0,32.4,4.87
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-09,False,31,-56.72,-0.57,59.59,-116.31,41.9,0.57
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-10,False,34,-545.08,-5.45,-840.49,295.41,44.1,-16.54
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-11,False,33,-454.03,-4.54,-590.61,136.58,45.5,-14.93
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2025-12,False,37,131.55,1.32,-642.33,773.88,56.8,-10.21
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-01,False,31,-597.68,-5.98,-245.82,-351.85,35.5,-13.69
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-02,False,40,-93.47,-0.93,-970.1,876.63,40.0,-9.28
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-03,False,39,-9.48,-0.09,4.05,-13.53,56.4,-3.39
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-04,False,35,46.97,0.47,13.99,32.98,54.3,2.77
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-05,False,35,90.85,0.91,207.03,-116.18,48.6,3.18
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-06,False,30,-117.13,-1.17,-628.55,511.42,53.3,-20.93
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-07,False,36,-0.56,-0.01,43.7,-44.26,52.8,4.17
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-08,False,37,-774.61,-7.75,93.22,-867.82,43.2,18.83
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-09,False,29,518.78,5.19,1289.49,-770.71,51.7,32.4
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-10,False,33,24.4,0.24,-271.3,295.7,54.5,-16.15
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-11,False,34,-402.5,-4.02,-1125.82,723.32,47.1,-24.13
+doubao_seed_2_2_turbo,bytedance,Doubao-Seed-2.2-Turbo,2026-12,True,20,-8.73,-0.09,-252.48,243.75,45.0,-0.43

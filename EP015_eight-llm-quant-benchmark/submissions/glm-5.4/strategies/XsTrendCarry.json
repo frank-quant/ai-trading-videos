@@ -1,0 +1,33 @@
+{
+  "strategy_name": "XsTrendCarry",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.99
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "n_side": 3,
+      "exit_buffer": 0.09,
+      "min_hold": 2,
+      "w_hi": 1.5,
+      "w_bpos": 0.5,
+      "w_fund": 0.5,
+      "bpos_window": 30,
+      "fund_window": 7
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-31 08:05:55.093926+00:00",
+  "_note": "由 hyperopt 自动生成后手动改为最终选定参数（第2轮第56次试验），与 config.json 的 strategy_parameters 及策略类默认值一致。"
+}

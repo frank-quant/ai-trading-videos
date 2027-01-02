@@ -1,0 +1,29 @@
+{
+  "strategy_name": "XSDonchianBreakout",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "stoploss": {
+      "stoploss": -0.5
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 20
+    },
+    "buy": {
+      "exit_buffer": 0.16,
+      "min_hold": 13,
+      "n_long": 6,
+      "n_short": 5,
+      "win_days": 21
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-30T10:58:01.841273+00:00"
+}

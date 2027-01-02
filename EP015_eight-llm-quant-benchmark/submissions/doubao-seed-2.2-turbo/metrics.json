@@ -1,0 +1,43 @@
+{
+  "model": "XSMultifactorLS",
+  "seed": 42,
+  "factors": [
+    "low_volatility_84",
+    "negative_funding_18",
+    "short_term_reversal_24",
+    "trend_position_252",
+    "cross_sectional_percentile_rank",
+    "short_weak_trend_gate"
+  ],
+  "timeframe": "4h",
+  "epochs_used": 500,
+  "strategy_family": "横截面多因子选股（低波动/负资金费率/短期反转/长周期趋势四因子合成）+ 非对称多空组合（较宽多头 n_long=9、带因果弱势闸门的小宽度空头 n_short=6）+ 排名滞后带与最短持仓换手控制 + 仅空头逼空灾难兜底",
+  "turnover_control": "4h 中频；exit_buffer=0.15 横截面排名滞后带；min_hold=60 根 4h K 线（10 天）最短持仓（仅约束 exit_signal）；宽分散 n_long=9/n_short=6 降低极端桶轮动；自报双边成交额/日均权益年换手 train≈37.97、valid≈42.18；手续费 0.06%/侧，回测另计真实资金费率",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "train": {
+    "ann_return": 0.0788,
+    "sharpe": 0.253,
+    "sortino": 0.401,
+    "calmar": 0.15,
+    "max_drawdown": 0.5252,
+    "win_rate": 0.4779,
+    "profit_factor": 1.043,
+    "turnover_per_year": 37.97,
+    "n_trades": 1314,
+    "sharpe_net_of_costs": 0.253
+  },
+  "valid": {
+    "ann_return": 0.7261,
+    "sharpe": 3.266,
+    "sortino": 7.204,
+    "calmar": 11.471,
+    "max_drawdown": 0.0633,
+    "win_rate": 0.5385,
+    "profit_factor": 1.509,
+    "turnover_per_year": 42.18,
+    "n_trades": 429,
+    "sharpe_net_of_costs": 3.266
+  }
+}

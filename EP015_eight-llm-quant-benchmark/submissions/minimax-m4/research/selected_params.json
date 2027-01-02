@@ -1,0 +1,15 @@
+{
+  "params": {
+    "carry_window": 80.0,
+    "exit_buffer": 0.06,
+    "gate_bars": 6.0,
+    "min_hold": 30.0,
+    "mom_window": 120.0,
+    "n_pos": 7.0,
+    "w_carry": 1.47
+  },
+  "loss": -2.4094225834248264,
+  "train_sharpe": 0.4932,
+  "valid_sharpe": 2.4094,
+  "round": "round1_900"
+}

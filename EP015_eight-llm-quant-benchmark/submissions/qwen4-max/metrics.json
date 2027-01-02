@@ -1,0 +1,42 @@
+{
+  "model": "qwen-code",
+  "seed": 42,
+  "factors": [
+    "risk_adjusted_momentum_15d",
+    "short_term_reversal_2d",
+    "realized_vol_42d",
+    "cross_sectional_rank"
+  ],
+  "timeframe": "1d",
+  "epochs_used": 1600,
+  "strategy_family": "cross_sectional_long_short",
+  "turnover_control": "日频调仓 + exit_buffer=0.14 排名滞后带 + min_hold=14天最短持仓；平均持仓约16天，单边换手约20倍/年",
+  "fee_bps": 6,
+  "slippage_bps": 0,
+  "funding_included": true,
+  "_metric_convention": "独立回测口径：TRAIN=20210101-20240701、VALID=20240701-20250630 各自从10000重启。日收益按平仓日归集profit_abs/10000、无交易日补0；sharpe=mean/std(ddof=1)*sqrt(365)，与EP004ValidLoss一致。profit_abs已含双边手续费与资金费（全量逐笔重算最大误差5e-9），故sharpe_net_of_costs=sharpe。ann_return=mean(daily)*365；sortino下行偏差=sqrt(mean(min(r,0)^2))；max_drawdown为初始钱包+累计已平仓盈亏日频净值最大回撤；turnover_per_year=sum(stake_amount)/10000/年数（单边入场名义额）。联合回测拆分口径另见run.md（train sharpe 1.396667、valid sharpe 2.426998，与搜索记录精确一致）。",
+  "train": {
+    "ann_return": 0.352045,
+    "sharpe": 1.396667,
+    "sortino": 2.552924,
+    "calmar": 3.716057,
+    "max_drawdown": -0.094736,
+    "win_rate": 0.533618,
+    "profit_factor": 1.296378,
+    "turnover_per_year": 19.8767,
+    "n_trades": 937,
+    "sharpe_net_of_costs": 1.396667
+  },
+  "valid": {
+    "ann_return": 0.656965,
+    "sharpe": 2.448413,
+    "sortino": 7.002361,
+    "calmar": 8.203487,
+    "max_drawdown": -0.080084,
+    "win_rate": 0.534161,
+    "profit_factor": 1.660828,
+    "turnover_per_year": 20.004,
+    "n_trades": 322,
+    "sharpe_net_of_costs": 2.448413
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "ann_return": 0.57277,
+  "sharpe": 1.924177,
+  "sortino": 6.59753,
+  "calmar": 5.53886,
+  "max_drawdown": -0.103409,
+  "win_rate": 0.509479,
+  "profit_factor": 1.50199,
+  "turnover_per_year": 25.4336,
+  "n_trades": 422,
+  "sharpe_net_of_costs": 1.924177,
+  "_n_days": 365,
+  "_n_long": 236,
+  "_n_short": 186,
+  "_profit_abs_total": 5727.6969,
+  "_funding_fees_total": -178.1163
+}

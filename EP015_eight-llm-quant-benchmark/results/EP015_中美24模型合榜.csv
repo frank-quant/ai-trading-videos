@@ -1,0 +1,25 @@
+﻿rank_24_ret,rank_24_sharpe_mtm,rank_24_ret_to_mdd_mtm,cohort,model,slug,strategy,timeframe,profit_total_pct,profit_excl_force_pct,sharpe_mtm,max_drawdown_mtm_pct,ret_to_mdd_mtm,alpha_annual_pct,beta,win_months_17,n_trades,funding_fees_usdt,cost_cny
+1,3,3,EP013御三家,Gemini 4 Neon,gemini_4_neon,XSMomCarry4h,4h,23.93,22.04,1.038,8.97,2.67,19.1,0.126,10,1626,19.5,13.64
+2,2,1,EP015国产,MiniMax M4,minimax_m4,XSCarryMomentum,4h,21.48,20.14,1.231,5.94,3.61,13.91,-0.011,10,638,249.29,38.8
+3,5,5,EP013御三家,GPT-6.1 Sol,gpt_6_1_sol,VolatilityTrend,4h,15.06,-1.35,0.549,13.08,1.15,9.79,-0.127,6,158,-101.01,5.05
+4,1,2,EP013御三家,GPT-6.2 Astra,gpt_6_2_astra,CarryPullback,4h,15.05,12.27,1.302,4.52,3.33,8.97,-0.051,11,575,232.32,24.47
+5,4,4,EP013御三家,GPT-6.3 Astra,gpt_6_3_astra,RegimeSwing,4h,9.98,9.98,0.822,8.35,1.2,8.13,0.046,9,829,-90.66,22.86
+6,6,6,EP015国产,Kimi K3.2 Flash,kimi_k3_2_flash,XSDonchianBreakout,4h,9.83,7.77,0.503,13.54,0.73,10.19,0.103,8,1575,-164.14,7.31
+7,7,7,EP015国产,DeepSeek-V4.1-Flash,deepseek_v4_1_flash,Ep013XSResidualCarry,4h,9.65,8.63,0.394,14.44,0.67,9.5,0.02,8,480,401.42,10.08
+8,8,8,EP013御三家,Claude Fable 5.2,claude_fable_5_2,XSTrendCarry,1h,3.31,1.24,0.211,11.03,0.3,1.87,-0.015,8,683,164.43,131.8
+9,10,9,EP013御三家,GPT-6.2 Sol,gpt_6_2_sol,RelativeStrengthRefinement,1d,-0.72,-6.7,0.008,12.07,-0.06,-0.96,-0.046,8,155,-36.71,6.67
+10,11,11,EP013御三家,GPT-6 Luna,gpt_6_luna,EP013CrossTrend,4h,-2.18,-2.82,-0.009,14.91,-0.15,4.47,0.204,10,577,-129.94,0.24
+11,9,10,EP015国产,Kimi K3.1 Pro,kimi_k3_1_pro,XSRiskAdjustedMomentum,4h,-2.49,-2.99,0.021,19.73,-0.13,6.03,0.25,7,741,-125.6,26.8
+12,16,22,EP015国产,GLM-5.4,glm_5_4,XsTrendCarry,1d,-6.48,-5.24,-0.492,8.04,-0.81,-5.78,-0.065,7,215,67.63,48.66
+13,12,12,EP015国产,Hy4,hy4,XSBreakoutFunding,1d,-8.17,-5.58,-0.255,25.93,-0.31,0.59,0.223,7,645,86.18,3.53
+14,15,14,EP015国产,Qwen4-Max,qwen4_max,XSMomRev,1d,-9.83,-10.62,-0.449,18.26,-0.54,-3.55,0.121,8,444,-60.05,22.94
+15,13,13,EP013御三家,Gemini 4 Carbon,gemini_4_carbon,RegimeCarryXSRP,4h,-11.8,-12.49,-0.257,29.18,-0.4,-2.74,0.138,9,629,101.45,79.94
+16,18,15,EP013御三家,Gemini 4 Argon,gemini_4_argon,ArgonXSMultiFactor,4h,-12.4,-12.46,-0.593,20.87,-0.59,-5.12,0.138,6,747,-91.65,17.78
+17,17,16,EP013御三家,Claude Opus 5.5,claude_opus_5_5,ResidualMomentumLS,4h,-16.12,-15.38,-0.563,26.27,-0.61,-5.88,0.204,5,872,-101.6,46.52
+18,19,21,EP013御三家,GPT-6 Sol,gpt_6_sol,EP013RelativeTrend,4h,-16.52,-17.34,-0.614,21.39,-0.77,-5.95,0.208,8,1076,-83.53,3.21
+19,14,18,EP013御三家,GPT-6.1 Terra,gpt_6_1_terra,DualTrend,1d,-21.32,-25.51,-0.296,30.0,-0.71,-9.12,0.061,4,164,-147.76,0.87
+20,20,17,EP015国产,Doubao-Seed-2.2-Turbo,doubao_seed_2_2_turbo,XSMultifactorLS,4h,-22.02,-21.93,-0.756,34.47,-0.64,-11.12,0.183,6,591,55.85,9.23
+21,21,19,EP013御三家,Claude Haiku 5.5,claude_haiku_5_5,XSVolAdjMomLS,1d,-25.74,-26.91,-0.932,34.19,-0.75,-12.48,0.282,3,198,-111.93,0.6
+22,22,24,EP013御三家,Gemini 4 Hydrogen,gemini_4_hydrogen,XSMultiFactorDaily,1d,-26.51,-25.63,-0.955,29.24,-0.91,-14.11,0.241,4,707,-52.62,7.5
+23,24,23,EP013御三家,Claude Fable 5.1,claude_fable_5_1,XSTrendLS,4h,-29.68,-29.76,-1.388,33.13,-0.9,-22.79,0.03,4,467,-88.43,106.73
+24,23,20,EP013御三家,Claude Sonnet 5.5,claude_sonnet_5_5,XSTrendRevLS,4h,-32.23,-31.26,-1.213,42.61,-0.76,-19.09,0.244,5,687,-50.31,6.68
